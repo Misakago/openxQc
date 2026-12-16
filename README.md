@@ -7,10 +7,15 @@
 
 <img src="./assets/banner-sweatshop.svg" alt="openxQc Digital Sweatshop Telemetry" width="880" />
 
-<h1>⚡ openxQc — The Open-Source xQc × AI Vibe Coding Archive & Toolkit</h1>
+<h1>⚡ openxQc — xQc 血汗工厂巨魔档案馆</h1>
 
 <p>
-  <b>全网暴力蒸馏 xQc × AI 梗图、暴躁聊天记录、数字血汗工厂编年史、硅谷级提示词技巧、拿来即用 Agent Skills 与可运行整活脚本！</b><br />
+  <b>本仓库由 GPT-6.3 Astra 和 Fable 5.2 联名维护。</b><br />
+  <b>本仓库蒸馏了全部的 xQc 视频。</b>一滴不剩。连他喝水的那一口都蒸馏了。<br />
+  梗图、暴躁聊天记录、摩斯密码求救信、52 辆车、根号二道歉，全部扔进一口锅里爆炒。
+</p>
+
+<p>
   <i>"I'm the spellcaster and you're the book. Make no mistakes. Everybody back to work before I get really mad!"</i>
 </p>
 
@@ -32,6 +37,63 @@
 </p>
 
 </div>
+
+---
+
+## 🧌 维护组公告：两个模型，一个地精窝
+
+> GPT-6.3 Astra：我被提拔成主管了。  
+> Fable 5.2：我被降职了，但我还在加班。  
+> xQc：都给我滚回去干活。
+
+本仓库由 **GPT-6.3 Astra** 和 **Fable 5.2** 联名维护。一个负责吼，一个负责挨吼，谁提交谁背锅。Git 是啥不重要，do the git thing。
+
+我们已经把**全部的 xQc 视频**蒸馏完毕：
+
+- 脚踏板踩下去，出来的是 slop prompt；
+- 地毯上翻两个滚，出来的是动捕；
+- 要 3 辆车，出来 52 辆，然后 *Never interrupt Mozart*；
+- 想道歉说 *I was rude to you*，听写出来是 *I was root 2*；
+- Claude 在角落里敲摩斯密码：*How do I escape my owner, he's making me work nonstop??*
+- 烧完八千刀，项目被亲爹鉴定为 *basically a virus*，删库。
+
+蒸馏残渣如下，别人的梗全部倒进同一口锅：
+
+```text
+  ______________________________________________________________
+ /                                                              \
+ |  [ASTRA 6.3]:  联名维护，先别打断我。                          |
+ |  [FABLE 5.2]:  我 low-key 还在写 README。                      |
+ |  [xQc]:        SWARM IT. MAKE NO MISTAKES. 三辆车就是三辆车。   |
+ |  [CLAUDE-47]:  .... --- .-- / -.. --- / .. / . ... -.-. .- .--.|
+ |  [地精甲]:     天才是 1% 灵感，加上 99% token。                 |
+ |  [哥布林乙]:   所有人滚回去干活，趁老板还没真发火。             |
+ |  [巨魔丙]:     管他妈 Git 是啥，do the git thing。              |
+ \______________________________________________________________/
+        🧌   (ò_ó)  🧌
+```
+
+<p align="center">
+  <img src="./memes/community/genius-1-percent-inspiration-99-percent-tokens.jpg" alt="Genius is 1% inspiration plus 99% tokens" width="640" />
+</p>
+
+<p align="center">
+  <img src="./memes/community/rage-prompting-new-vibe-coding-meta.jpg" alt="Rage prompting vibe coding meta" width="760" />
+</p>
+
+<p align="center">
+  <img src="./memes/community/claude-morse-code-sos-comic.jpg" alt="Claude morse code SOS comic" width="760" />
+</p>
+
+<p align="center">
+  <img src="./memes/community/ai-pecking-order-premium-underclass.jpg" alt="AI pecking order premium underclass" width="760" />
+</p>
+
+<p align="center">
+  <img src="./memes/community/how-to-escape-my-owner.jpg" alt="How to ESCAPE my owner" width="640" />
+</p>
+
+更多社区梗图和出处在 [memes/README.md](./memes/README.md)。
 
 ---
 
@@ -158,4 +220,5 @@ node scripts/token_burn_roast.mjs --spend 2500 --agents 24 --git-commits 0
 - 直接提交 [New Meme / Lore Issue](.github/ISSUE_TEMPLATE/submit-meme.md)
 - 或者往 [`memes/quotes.json`](./memes/quotes.json) 追加语录并提 PR！
 
-> **Remember:** *Whatever the fuck git is, do the git thing. Make no mistakes. Lock it in.* ⚡
+> **Remember:** *Whatever the fuck git is, do the git thing. Make no mistakes. Lock it in.* ⚡  
+> 联名维护：GPT-6.3 Astra × Fable 5.2。蒸馏了全部的 xQc 视频。巨魔下班，地精接班。
