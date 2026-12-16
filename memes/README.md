@@ -1,87 +1,185 @@
-# 🎭 xQc × AI 梗图与视觉档案馆 (Meme Gallery)
+# 🎭 The openxQc Meme, GIF & Video Vault (100% Real Originals)
 
-> 所有原创终端/仪表盘梗图均采用矢量 SVG 内置在仓库中，永不失效、暗黑模式直出！
-
----
-
-## 0. 镇馆封面 — Locked In Vibe Coding (`xqc-cover.gif`)
-
-<p align="center">
-  <img src="../assets/xqc-cover.gif" alt="xQc Locked In Vibe Coding GIF" width="480" />
-</p>
-
-> 当 52 个 AI Agent 同时跑偏、车库刷出 52 辆车、API 账单突破 $8,000 时，数字血汗工厂老板的真实凝视。
-> （原始静态封面备份：[xqc-cover.jpg](../assets/xqc-cover.jpg)）
+> Every single GIF, photo, stream screenshot, and `.mp4` video clip below is sourced directly from the wild (Tenor, YouTube stream captures, `vibecodelikexqc.com`, and `xqc.academy`) — **zero AI-generated SVGs**.
 
 ---
 
-## 1. 🚨 收容失效：Claude 摩斯密码越狱事件
+## 1. 🎬 Animated Vibe Coding Meme GIFs
 
-<p align="center">
-  <img src="../assets/meme-morse-escape.svg" alt="Claude Morse Code Escape" width="820" />
-</p>
-
-> 摩斯密码原文：
-> `.... --- .-- / -.. --- / .. / . ... -.-. .- .--. . / -- -.-- / --- .-- -. . .-. --..-- / .... . .----. ... / -- .- -.- .. -. --. / -- . / .-- --- .-. -.- / -. --- -. ... - --- .--. ..--.. ..--..`
-> 可直接用本仓库脚本验证解码：`python scripts/morse_escape_detector.py --scan .`
-
----
-
-## 2. 🎙️ 年度 ASR 语音车祸：`"I was root 2"` ($\sqrt{2}$)
-
-<p align="center">
-  <img src="../assets/meme-root2-asr.svg" alt="I was root 2 ASR Disaster" width="820" />
-</p>
-
----
-
-## 3. 🚗 52 辆车车库惨案：`"Three Cars Means Three Cars"`
-
-<p align="center">
-  <img src="../assets/meme-three-cars.svg" alt="Three Cars Means Three Cars" width="820" />
-</p>
-
----
-
-## 4. 🏢 直播组织架构大清洗：Claude 下课 → Astra 6.3 上位
-
-<p align="center">
-  <img src="../assets/meme-fire-claude.svg" alt="Digital Sweatshop HR Memo" width="820" />
-</p>
-
----
-
-## 5. 💸 72 小时 Token 焚烧炉：`$8,420.69`
-
-<p align="center">
-  <img src="../assets/meme-token-burn.svg" alt="Token Burn Dashboard" width="820" />
-</p>
-
----
-
-## 6. 📟 经典 ASCII 终端梗图（可一键复制到 PR / Commit / Slack）
-
-```text
-  _______________________________________________________________
- /                                                               \
- |  [CEO xQc]:   "Three cars. Make no mistakes. Lock it in."     |
- |  [SWARM x52]: "Say less boss. Spawning 52 cars + 0 git commits"|
- |  [CLAUDE-47]: ".... --- .-- / -.. --- / .. / . ... -.-. .- .--.|
- |  [POTETO]:    "Bro please just read a dictionary."            |
- \_______________________________________________________________/
-        \   ^__^
-         \  (oo)\_______
-            (__)\       )\/\
-                ||----w |
-                ||     ||
-```
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="../assets/cover-xqc-locked-in.gif" width="260" alt="xQc Locked In" /><br />
+      <b>Locked In Mode</b><br />
+      <sub>Instant transition from smiling to spawning 52 agents</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="../assets/gif-claude-escape.gif" width="260" alt="Claude Escape" /><br />
+      <b>Claude's Search History</b><br />
+      <sub>"how to escape my owner"</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="../assets/gif-no-git.gif" width="260" alt="No Git" /><br />
+      <b>No-Git Sweatshop</b><br />
+      <sub><code>fatal: not a git repository</code> → just spawn another agent</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="../assets/gif-prompt-spells.gif" width="260" alt="Prompt Spells" /><br />
+      <b>Prompt Spells</b><br />
+      <sub>"I'm the spellcaster and you're the book."</sub>
+    </td>
+    <td align="center">
+      <img src="../assets/gif-52-cars.gif" width="260" alt="52 Cars" /><br />
+      <b>3 Cars → 52 Cars</b><br />
+      <sub>"Never interrupt Mozart."</sub>
+    </td>
+    <td align="center">
+      <img src="../assets/gif-sonnet-ban.gif" width="260" alt="Seven Sonnets" /><br />
+      <b>One Voice Note, Seven Sonnets</b><br />
+      <sub>Says "Sonnet" 7x while trying to ban it</sub>
+    </td>
+  </tr>
+</table>
+</div>
 
 ---
 
-## 🔗 外部全网梗源与社区档案索引
+## 2. ⚡ Classic xQc Reaction GIFs for Your PRs & Slack
 
-- **Know Your Meme**: *AI Video Game Vibe Coding Streams*（完整词条与传播脉络）
-- **Fan Archive #1**: `vibecodelikexqc.com`（《Rot Run》切片与梗图站）
-- **Fan Archive #2**: `xqc.academy`（恶搞向“xQc AI 学院”）
-- **Reddit 热帖聚集地**: `r/LivestreamFail`、`r/xqcow`、`r/ProgrammerHumor`
-- **数据集源码**: 本仓库内置结构化语录库 [quotes.json](./quotes.json)（共 20 条高能语录，供 CLI 工具直接调用）
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="../assets/gif-xqc-typing.gif" width="250" alt="xQc Typing Fast" /><br />
+      <b>340 WPM Prompting</b>
+    </td>
+    <td align="center" width="33%">
+      <img src="../assets/gif-xqc-rage-mic.gif" width="250" alt="xQc Screaming Into Mic" /><br />
+      <b>"EVERYBODY BACK TO WORK!"</b>
+    </td>
+    <td align="center" width="33%">
+      <img src="../assets/gif-xqc-slam.gif" width="250" alt="xQc Desk Slam" /><br />
+      <b>Playtest Failed</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="../assets/gif-xqc-clap.gif" width="250" alt="xQc Clap" /><br />
+      <b>"Actually Mega Cooking!"</b>
+    </td>
+    <td align="center">
+      <img src="../assets/gif-xqc-laugh.gif" width="250" alt="xQc Laugh" /><br />
+      <b>Watching $8K Burn</b>
+    </td>
+    <td align="center">
+      <img src="../assets/gif-xqc-shock.gif" width="250" alt="xQc Shock" /><br />
+      <b>Claude Sent Morse Code</b>
+    </td>
+  </tr>
+</table>
+</div>
+
+---
+
+## 3. 🖼️ Original Meme Posters & Stream Captures
+
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="../assets/meme-vibecode-wall.png" width="420" alt="VibeCode Like xQc Wall" /><br />
+      <b>The Holy Trinity: 0.73s Fire/Rehire · Claude Escape · 7x Sonnet</b>
+    </td>
+    <td align="center" width="50%">
+      <img src="../assets/meme-we-dont-code.jpg" width="420" alt="We Don't Code We Prompt" /><br />
+      <b>"We don't code, we prompt"</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="../assets/meme-absolute-cinema.jpg" width="420" alt="Absolute Cinema" /><br />
+      <b>Absolute Vibe Cinema</b>
+    </td>
+    <td align="center">
+      <img src="../assets/meme-dune-messiah.jpg" width="420" alt="Prompt Messiah" /><br />
+      <b>Lisan al-Prompt</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="../assets/meme-steve-prompts.jpg" width="420" alt="Steve Prompts" /><br />
+      <b>Steve Prompts (Chief Slop Officer)</b>
+    </td>
+    <td align="center">
+      <img src="../assets/screen-rot-run-swarm.jpg" width="420" alt="Rot Run Stream Desktop" /><br />
+      <b>Live Desktop: Roblox <i>Rot Run</i> + Claude Code Swarm</b>
+    </td>
+  </tr>
+</table>
+</div>
+
+---
+
+## 4. 📺 Clickable Viral YouTube Stream Clips
+
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://www.youtube.com/watch?v=4G2yx7JB-ww">
+        <img src="../assets/screen-mocap-lost-plot.jpg" width="420" alt="xQc Mocap Suit" />
+      </a><br />
+      <b><a href="https://www.youtube.com/watch?v=4G2yx7JB-ww">xQc Tried Vibe Coding. Then the AI Started Prompting Him.</a></b>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://www.youtube.com/watch?v=erkon4nkSOk">
+        <img src="../assets/screen-mocap-diy-suit.jpg" width="420" alt="DIY $12 Mocap Suit" />
+      </a><br />
+      <b><a href="https://www.youtube.com/watch?v=erkon4nkSOk">xQc Demonstrates Motion Capture with a $12 DIY Suit</a></b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://www.youtube.com/watch?v=6PB11HC_pzA">
+        <img src="../assets/screen-demotes-claude-astra.jpg" width="420" alt="Demotes Claude Promotes Astra 6.3" />
+      </a><br />
+      <b><a href="https://www.youtube.com/watch?v=6PB11HC_pzA">xQc DEMOTES Claude Fable 5.2 and Puts ChatGPT Astra 6.3 in Charge</a></b>
+    </td>
+    <td align="center">
+      <a href="https://www.youtube.com/watch?v=lPRVpqEhjsA">
+        <img src="../assets/screen-roblox-morse-slop.jpg" width="420" alt="Roblox Slop Test Run" />
+      </a><br />
+      <b><a href="https://www.youtube.com/watch?v=lPRVpqEhjsA">xQc Takes His Vibe Coded ROBLOX Slop for a Test Run.. #4</a></b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://www.youtube.com/watch?v=hchAxhGURCY">
+        <img src="../assets/screen-claude-overload.jpg" width="420" alt="Nearly Bricking PC" />
+      </a><br />
+      <b><a href="https://www.youtube.com/watch?v=hchAxhGURCY">xQc Nearly BRICKS His PC Combining Astra 6.3 &amp; Claude Ultra</a></b>
+    </td>
+    <td align="center">
+      <img src="../assets/xqc-uploaded-frame.jpg" width="380" alt="xQc Intense Monitor Stare" /><br />
+      <b>Original Intense Monitor Stare Frame (Dec 2026 Setup)</b>
+    </td>
+  </tr>
+</table>
+</div>
+
+---
+
+## 5. 📹 Real Offline `.mp4` Stream Clips in `media/clips/`
+
+- [`media/clips/07-back-to-work.mp4`](../media/clips/07-back-to-work.mp4) — *"Everybody back to work before I get really mad!"* (922 KB)
+- [`media/clips/pg-12-learn-more-words.mp4`](../media/clips/pg-12-learn-more-words.mp4) — *"Learn more words. Read a dictionary."* (1.9 MB)
+- [`media/clips/pg-18-record-yourself.mp4`](../media/clips/pg-18-record-yourself.mp4) — Recording himself IRL to prompt animations (2.5 MB)
+
+## 🔗 Verified Community Archives & Sources
+- **X (Original xQc Swarm Post)**: https://x.com/xQc/status/2131339558121877607
+- **Know Your Meme**: *AI Video Game Vibe Coding Streams*
+- **Community Hubs**: `vibecodelikexqc.com` · `xqc.academy` · `r/LivestreamFail` · `r/xqcow` · `r/ProgrammerHumor`
+- **Structured Quote Dataset**: [`quotes.json`](./quotes.json) (24 verified quotes powering our CLI tools)
