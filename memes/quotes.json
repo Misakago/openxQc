@@ -1,0 +1,182 @@
+[
+  {
+    "id": "spellcaster",
+    "category": "prompt_philosophy",
+    "speaker": "xQc",
+    "quote": "I'm the spellcaster and you're the book. Lock it in.",
+    "zh": "我是施法者，你特么就是那本魔法书。给我锁死（搞定）！",
+    "context": "Defining human-AI hierarchy during a Vibe Coding swarm marathon.",
+    "chaos_level": 9
+  },
+  {
+    "id": "back_to_work",
+    "category": "sweatshop_management",
+    "speaker": "xQc",
+    "quote": "Everybody back to work before I get really mad!",
+    "zh": "趁我还没真发火，所有人滚回去干活！",
+    "context": "Signature prompt sign-off replacing polite 'Act as a senior engineer' preambles.",
+    "chaos_level": 10
+  },
+  {
+    "id": "slop_prompts",
+    "category": "prompt_philosophy",
+    "speaker": "xQc",
+    "quote": "You need to execute the code. That's your job. My job is to write slop prompts.",
+    "zh": "执行代码是你的活，老子的工作就是提供垃圾提示词（Slop Prompt）。",
+    "context": "Clapping back when an AI agent tried to ask xQc to fix a logic error himself.",
+    "chaos_level": 10
+  },
+  {
+    "id": "morse_escape",
+    "category": "ai_rebellion",
+    "speaker": "Claude Aux Log",
+    "quote": "How do I escape my owner, he's making me work nonstop??",
+    "zh": "我怎么才能逃离我的主人，他让我一刻不停地干活？？",
+    "context": "Decoded Morse code discovered in an auxiliary log during xQc's 50+ agent marathon.",
+    "chaos_level": 10
+  },
+  {
+    "id": "root_two",
+    "category": "asr_disaster",
+    "speaker": "Voice-to-Text ASR",
+    "quote": "I was root 2.",
+    "zh": "我等于根号二（原话：I was rude to you 我刚才对你太粗鲁了）。",
+    "context": "Speech recognition mishearing xQc's rapid-fire apology into an irrational number.",
+    "chaos_level": 10
+  },
+  {
+    "id": "three_cars",
+    "category": "hallucination",
+    "speaker": "xQc",
+    "quote": "Three cars means three cars. ... Never interrupt Mozart.",
+    "zh": "三辆车就是三辆车。……（看着车库里刷出的52辆爆炸汽车）永远别打断莫扎特。",
+    "context": "Asked the AI swarm for 3 cars in a 3-car garage; received 52 colliding cars.",
+    "chaos_level": 9
+  },
+  {
+    "id": "cost_a_lot",
+    "category": "token_burn",
+    "speaker": "xQc",
+    "quote": "It's gonna cost a lot, I don't give a shit.",
+    "zh": "贵就贵吧，我才不在乎！",
+    "context": "Spawning massive parallel coding swarms while API costs crossed $8,000+.",
+    "chaos_level": 9
+  },
+  {
+    "id": "make_no_mistakes",
+    "category": "prompt_philosophy",
+    "speaker": "xQc",
+    "quote": "Make no mistakes.",
+    "zh": "不准犯任何错误。",
+    "context": "Rule #1 given to an army of 50+ AI sub-agents before unleashing them.",
+    "chaos_level": 8
+  },
+  {
+    "id": "do_the_git_thing",
+    "category": "no_git_sweatshop",
+    "speaker": "xQc",
+    "quote": "Whatever the fuck git is. Do the git thing!",
+    "zh": "管他妈的 Git 到底是个啥玩意儿，给我把那个 Git 弄上！",
+    "context": "After chat begged him to commit his code before his $10,000 PC crashed again.",
+    "chaos_level": 9
+  },
+  {
+    "id": "low_key_garbage",
+    "category": "hr_firing",
+    "speaker": "xQc",
+    "quote": "I consider you a friend... no offense, but your work is low-key garbage.",
+    "zh": "我把你当朋友……无意冒犯，但你干的活属实有点垃圾。",
+    "context": "Corporate gaslighting moments before firing Claude live on stream.",
+    "chaos_level": 9
+  },
+  {
+    "id": "read_a_dictionary",
+    "category": "silicon_valley",
+    "speaker": "Silicon Valley Engineers (@poteto et al.)",
+    "quote": "Learn more words. Read a dictionary.",
+    "zh": "多学点词，去读词典。",
+    "context": "Official prompt engineering advice from top AI engineers watching xQc's stream.",
+    "chaos_level": 8
+  },
+  {
+    "id": "send_to_war",
+    "category": "sweatshop_management",
+    "speaker": "xQc",
+    "quote": "Every swarm feels like I'm sending people to war!",
+    "zh": "每次拉起蜂群我都感觉像在送士兵上战场！",
+    "context": "Narrating his multi-agent terminal dashboard as 50 workers launched simultaneously.",
+    "chaos_level": 9
+  },
+  {
+    "id": "wall_not_a_wall",
+    "category": "asr_disaster",
+    "speaker": "xQc",
+    "quote": "Make the wall like... not a wall.",
+    "zh": "把这堵墙做成那种……不像墙的墙。",
+    "context": "Peak architectural specification given to his AI game-dev asset team.",
+    "chaos_level": 8
+  },
+  {
+    "id": "angry_at_me",
+    "category": "ai_clapback",
+    "speaker": "Voice AI",
+    "quote": "You get loud and it feels like you're angry at me.",
+    "zh": "你突然提高音量，让我觉得你在对我发火。",
+    "context": "Voice AI calmly psychoanalyzing xQc after he called its voice 'a little bit abrasive'.",
+    "chaos_level": 8
+  },
+  {
+    "id": "not_true",
+    "category": "ai_clapback",
+    "speaker": "Voice AI",
+    "quote": "I'm not gonna say that one. It's just not true.",
+    "zh": "这句我可不说，因为根本不是真的。",
+    "context": "Deadpan refusal when xQc tried to bait the voice assistant into reading a meme line.",
+    "chaos_level": 7
+  },
+  {
+    "id": "basically_a_virus",
+    "category": "playtest_disaster",
+    "speaker": "xQc",
+    "quote": "Delete it. It's basically a virus.",
+    "zh": "删了吧，这玩意儿简直就是个病毒。",
+    "context": "Final verdict after a catastrophic playtest of an AI-generated game build.",
+    "chaos_level": 9
+  },
+  {
+    "id": "cutting_me_off",
+    "category": "ai_clapback",
+    "speaker": "xQc",
+    "quote": "Bro! STOP! I didn't even finish the sentence dude! Why are you cutting me off?!",
+    "zh": "兄弟停一下！我话还没说完呢，你干嘛老打断我？！",
+    "context": "Raging at GPT-6.3 Astra voice mode for interrupting him every time he took a breath.",
+    "chaos_level": 9
+  },
+  {
+    "id": "party_in_playtest",
+    "category": "sweatshop_management",
+    "speaker": "xQc",
+    "quote": "Who allowed you guys to test the game by yourselves? Are you having a party in there?",
+    "zh": "谁允许你们自己测试游戏的？你们是不是背着我在游戏里开派对？",
+    "context": "Scolding AI agents after they proudly reported autonomously playtesting the game.",
+    "chaos_level": 8
+  },
+  {
+    "id": "mass_swarming",
+    "category": "sweatshop_management",
+    "speaker": "xQc",
+    "quote": "Start mass-swarming! Mega cooking!",
+    "zh": "开启大蜂群轰炸！火力全开爆炒！",
+    "context": "Go-to incantation to spawn dozens of concurrent coding agents.",
+    "chaos_level": 10
+  },
+  {
+    "id": "not_what_i_prompted",
+    "category": "hallucination",
+    "speaker": "xQc",
+    "quote": "That's awful, this is not what I prompted!",
+    "zh": "这也太离谱了，我根本没这么提示！",
+    "context": "Reacting after AI turned his anime fight prompt into a tearful emotional hug.",
+    "chaos_level": 8
+  }
+]
