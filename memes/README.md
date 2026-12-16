@@ -85,3 +85,57 @@
 - **Fan Archive #2**: `xqc.academy`（恶搞向“xQc AI 学院”）
 - **Reddit 热帖聚集地**: `r/LivestreamFail`、`r/xqcow`、`r/ProgrammerHumor`
 - **数据集源码**: 本仓库内置结构化语录库 [quotes.json](./quotes.json)（共 20 条高能语录，供 CLI 工具直接调用）
+
+---
+
+## 7. 🖼️ 社区梗图（来自 X）
+
+从 X 上收集的 xQc × vibe coding 社区梗图。版权归原作者，这里只做存档并标注来源。
+
+### 天才是 1% 灵感 + 99% token
+
+<p align="center">
+  <img src="./community/genius-1-percent-inspiration-99-percent-tokens.jpg" alt="Genius is 1% inspiration plus 99% tokens" width="720" />
+</p>
+
+> 来源：[SheeranWong 的帖子](https://x.com/SheeranWong/status/2133029085450563616)
+
+### The new vibe coding meta：Rage-Prompting
+
+<p align="center">
+  <img src="./community/rage-prompting-new-vibe-coding-meta.jpg" alt="The new vibe coding meta rage prompting" width="820" />
+</p>
+
+> 来源：[None9528 的帖子](https://x.com/None9528/status/2132681817170080076)
+
+### xQc 把 Claude 逼到用摩斯密码求救
+
+<p align="center">
+  <img src="./community/claude-morse-code-sos-comic.jpg" alt="xQc 把 Claude 逼到用摩斯密码求救" width="820" />
+</p>
+
+> 来源：[chen_toms613 的帖子](https://x.com/chen_toms613/status/2132883222262673549)
+
+### The AI Pecking Order — Premium Underclass
+
+<p align="center">
+  <img src="./community/ai-pecking-order-premium-underclass.jpg" alt="The AI Pecking Order premium underclass" width="820" />
+</p>
+
+> 来源：[snowy_smile_ 的帖子](https://x.com/snowy_smile_/status/2132417150119989661)
+
+### The AI Pecking Order — 另一版
+
+<p align="center">
+  <img src="./community/ai-pecking-order-premium-underclass-v2.jpg" alt="The AI Pecking Order another version" width="820" />
+</p>
+
+> 来源：[snowy_smile_ 的帖子](https://x.com/snowy_smile_/status/2132478821463187875)
+
+### How to ESCAPE my owner
+
+<p align="center">
+  <img src="./community/how-to-escape-my-owner.jpg" alt="How to ESCAPE my owner" width="720" />
+</p>
+
+> 来源：[ClipArcadeYT 的帖子](https://x.com/ClipArcadeYT/status/2131990669187076308)
