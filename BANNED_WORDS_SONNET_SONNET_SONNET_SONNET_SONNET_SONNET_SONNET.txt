@@ -1,0 +1,12 @@
+OFFICIAL BANNED WORD LIST — DICTATED LIVE BY xQc AT 340 WPM
+============================================================
+
+"Stop writing Sonnet! I NEVER say Sonnet! Ban the word Sonnet!
+If you see Sonnet anywhere, delete Sonnet — why does it keep
+saying Sonnet?! I literally hate the word Sonnet!"
+
+AUDIT RESULT:
+  Banned word           : "Sonnet"
+  Times spoken in ban   : 7 times in 20 seconds
+  Pink Elephant Status  : CRITICAL
+  Resolution            : Spawned 12 more Sonnet sub-agents by accident.
