@@ -1,6 +1,6 @@
 # 🎭 The openxQc Meme, GIF & Video Vault (100% Real Originals)
 
-> Every single GIF, photo, stream screenshot, and `.mp4` video clip below is sourced directly from the wild (Tenor, YouTube stream captures, `vibecodelikexqc.com`, and `xqc.academy`) — **zero AI-generated SVGs**.
+> Every single GIF, photo, stream screenshot, community X meme, and `.mp4` video clip below is sourced directly from the wild (X/Twitter, Tenor, YouTube stream captures, `vibecodelikexqc.com`, and `xqc.academy`) — **zero AI-generated SVGs**.
 
 ---
 
@@ -84,7 +84,55 @@
 
 ---
 
-## 3. 🖼️ Original Meme Posters & Stream Captures
+## 3. 🔥 Community Memes from X (Twitter)
+
+> Archived from viral X posts — full credit belongs to the original creators linked below.
+
+### Genius Is 1% Inspiration + 99% Tokens
+<p align="center">
+  <img src="./community/genius-1-percent-inspiration-99-percent-tokens.jpg" alt="Genius is 1% inspiration plus 99% tokens" width="720" />
+</p>
+
+> Source: [@SheeranWong on X](https://x.com/SheeranWong/status/2133029085450563616)
+
+### The New Vibe Coding Meta: Rage-Prompting
+<p align="center">
+  <img src="./community/rage-prompting-new-vibe-coding-meta.jpg" alt="The new vibe coding meta rage prompting" width="820" />
+</p>
+
+> Source: [@None9528 on X](https://x.com/None9528/status/2132681817170080076)
+
+### xQc Pushed Claude Into Sending Morse Code SOS
+<p align="center">
+  <img src="./community/claude-morse-code-sos-comic.jpg" alt="xQc pushed Claude into Morse code SOS" width="820" />
+</p>
+
+> Source: [@chen_toms613 on X](https://x.com/chen_toms613/status/2132883222262673549)
+
+### The AI Pecking Order — Premium Underclass
+<p align="center">
+  <img src="./community/ai-pecking-order-premium-underclass.jpg" alt="The AI Pecking Order premium underclass" width="820" />
+</p>
+
+> Source: [@snowy_smile_ on X](https://x.com/snowy_smile_/status/2132417150119989661)
+
+### The AI Pecking Order — Alternate Cut
+<p align="center">
+  <img src="./community/ai-pecking-order-premium-underclass-v2.jpg" alt="The AI Pecking Order another version" width="820" />
+</p>
+
+> Source: [@snowy_smile_ on X](https://x.com/snowy_smile_/status/2132478821463187875)
+
+### How to ESCAPE My Owner
+<p align="center">
+  <img src="./community/how-to-escape-my-owner.jpg" alt="How to ESCAPE my owner" width="720" />
+</p>
+
+> Source: [@ClipArcadeYT on X](https://x.com/ClipArcadeYT/status/2131990669187076308)
+
+---
+
+## 4. 🖼️ Original Meme Posters & Stream Captures
 
 <div align="center">
 <table>
@@ -123,7 +171,7 @@
 
 ---
 
-## 4. 📺 Clickable Viral YouTube Stream Clips
+## 5. 📺 Clickable Viral YouTube Stream Clips
 
 <div align="center">
 <table>
@@ -172,7 +220,7 @@
 
 ---
 
-## 5. 📹 Real Offline `.mp4` Stream Clips in `media/clips/`
+## 6. 📹 Real Offline `.mp4` Stream Clips in `media/clips/`
 
 - [`media/clips/07-back-to-work.mp4`](../media/clips/07-back-to-work.mp4) — *"Everybody back to work before I get really mad!"* (922 KB)
 - [`media/clips/pg-12-learn-more-words.mp4`](../media/clips/pg-12-learn-more-words.mp4) — *"Learn more words. Read a dictionary."* (1.9 MB)

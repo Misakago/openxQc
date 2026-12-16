@@ -148,6 +148,23 @@ Along the way, he accidentally invented the funniest spectator sport in software
       <sub><a href="https://www.youtube.com/watch?v=hchAxhGURCY">▶ Watch YouTube Clip</a></sub>
     </td>
   </tr>
+  <tr>
+    <td align="center">
+      <img src="./memes/community/rage-prompting-new-vibe-coding-meta.jpg" width="270" alt="Rage Prompting Meta" /><br />
+      <b>🔥 New Meta: Rage-Prompting</b><br />
+      <sub>via <a href="https://x.com/None9528/status/2132681817170080076">@None9528 on X</a></sub>
+    </td>
+    <td align="center">
+      <img src="./memes/community/claude-morse-code-sos-comic.jpg" width="270" alt="Claude Morse Code SOS Comic" /><br />
+      <b>📡 Claude Morse Code SOS</b><br />
+      <sub>via <a href="https://x.com/chen_toms613/status/2132883222262673549">@chen_toms613 on X</a></sub>
+    </td>
+    <td align="center">
+      <img src="./memes/community/how-to-escape-my-owner.jpg" width="270" alt="How to Escape My Owner" /><br />
+      <b>🚪 How to ESCAPE My Owner</b><br />
+      <sub>via <a href="https://x.com/ClipArcadeYT/status/2131990669187076308">@ClipArcadeYT on X</a></sub>
+    </td>
+  </tr>
 </table>
 </div>
 
