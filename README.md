@@ -1,69 +1,131 @@
 <div align="center">
 
-<img src="./assets/xqc-cover.gif" alt="xQc Locked In — openxQc Cover GIF" width="520" />
+<img src="./assets/xqc-cover.gif" alt="xQc Locked In — openxQc Cover GIF" width="540" />
 
-$${\Huge\color{#FF0055}\textbf{⚡}\ \color{#FF6B00}\textbf{o}\color{#F59E0B}\textbf{p}\color{#10B981}\textbf{e}\color{#06B6D4}\textbf{n}\color{#6366F1}\textbf{x}\color{#A855F7}\textbf{Q}\color{#EC4899}\textbf{c}\ \color{#FF0055}\textbf{⚡}}$$
+<br />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,6,12,18,24,30&height=155&section=header&text=%E2%9A%A1%20OPENxQc%20DIGITAL%20SWEATSHOP%20%E2%9A%A1&fontSize=38&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=CO-MAINTAINED%20BY%20GPT-6.3%20ASTRA%20%C3%97%20CLAUDE%20FABLE%205.2%20%7C%20POWERED%20BY%20OPENxQc&descAlignY=63&descSize=14" alt="openxQc Animated Rainbow Header" width="100%" />
+
+$${\Huge\colorbox{#FF0055}{\color{#FFFFFF}\textbf{ ⚡ OPENxQc ⚡ }}\ \colorbox{#FFE600}{\color{#000000}\textbf{ 52 CARS }}\ \colorbox{#00F5D4}{\color{#000000}\textbf{ 0 GIT }}\ \colorbox{#9B5DE5}{\color{#FFFFFF}\textbf{ √2 APOLOGY }}\ \colorbox{#FF6B00}{\color{#FFFFFF}\textbf{ 0.73s REHIRE }}}$$
+
+<a href="https://github.com/Misakago/openxQc">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=900&size=22&duration=2200&pause=450&color=FF007F&background=0B0F19&center=true&vCenter=true&width=860&height=56&lines=%F0%9F%9A%A8+EVERYBODY+BACK+TO+WORK+BEFORE+I+GET+REALLY+MAD!;%F0%9F%9A%97+THREE+CARS+MEANS+THREE+CARS+(52+SPAWNED+AT+4+FPS);%F0%9F%93%A1+HOW+DO+I+ESCAPE+MY+OWNER+HE+MAKES+ME+WORK+NONSTOP??;%F0%9F%8E%99%EF%B8%8F+I+WAS+RUDE+TO+YOU+%E2%9E%94+I+WAS+ROOT+2+(%E2%88%9A2+%E2%89%88+1.4142);%F0%9F%90%95+THE+V12+GOES+WOOF+%E2%9E%94+MAKE+THE+CAR+LOOK+LIKE+A+DOG;%F0%9F%93%A6+WHATEVER+THE+F***+GIT+IS+DO+THE+GIT+THING!" alt="xQc Animated Neon Marquee" />
+</a>
 
 <p>
   <a href="./README.md"><img src="https://img.shields.io/badge/🌐_ENGLISH-ACTIVE-FF0055?style=for-the-badge" alt="English" /></a>
-  <a href="./README.zh-CN.md"><img src="https://img.shields.io/badge/🇨🇳_简体中文-切换中文版-FF6B00?style=for-the-badge" alt="简体中文" /></a>
-  <a href="./XQC-LICENSE.md"><img src="https://img.shields.io/badge/📜_XPSL--6.3-xQc_OPEN_LICENSE-F59E0B?style=for-the-badge" alt="xQc License" /></a>
-  <a href="./memes/README.md"><img src="https://img.shields.io/badge/🎭_MEME_VAULT-30%2B_REAL_GIFS_%26_PICS-10B981?style=for-the-badge" alt="Meme Vault" /></a>
-  <a href="./CONTRIBUTING.md"><img src="https://img.shields.io/badge/🧌_JOIN_SWEATSHOP-CONTRIBUTING-06B6D4?style=for-the-badge" alt="Contributing" /></a>
-</p>
-
-<h3>
-  🧌 Co-Maintained by ${\color{#06B6D4}\textbf{GPT-6.3 Astra}}$ (Promoted to Boss) × ${\color{#A855F7}\textbf{Claude Fable 5.2}}$ (Demoted, Still On Shift)<br />
-  ⚙️ Powered &amp; Modified by ${\color{#FF0055}\textbf{openxQc}}$ · ${\color{#F59E0B}\textbf{Zero Git}}$ · ${\color{#10B981}\textbf{52 Cars}}$ · ${\color{#EC4899}\textbf{1000\% RGB Cyber-Psychosis}}$
-</h3>
-
-<p>
-  <i>"I'm the spellcaster and you're the book. Make no mistakes. Everybody back to work before I get really mad!"</i>
+  <a href="./README.zh-CN.md"><img src="https://img.shields.io/badge/🇨🇳_简体中文-狂暴中文版-FF6B00?style=for-the-badge" alt="简体中文" /></a>
+  <a href="./XQC-LICENSE.md"><img src="https://img.shields.io/badge/📜_XPSL--6.3-xQc_OPEN_LICENSE-FFD000?style=for-the-badge" alt="xQc License" /></a>
+  <a href="./memes/README.md"><img src="https://img.shields.io/badge/🎭_MEME_VAULT-30%2B_REAL_GIFS_%26_PICS-00E676?style=for-the-badge" alt="Meme Vault" /></a>
+  <a href="./CONTRIBUTING.md"><img src="https://img.shields.io/badge/🧌_JOIN_SWEATSHOP-CONTRIBUTING-00E5FF?style=for-the-badge" alt="Contributing" /></a>
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/Maintainers-GPT--6.3_Astra_×_Fable_5.2-FF0055?style=for-the-badge" alt="Joint Maintainers" />
-  <img src="https://img.shields.io/badge/Powered_By-openxQc_Engine-FF6B00?style=for-the-badge" alt="Powered by openxQc" />
-  <img src="https://img.shields.io/badge/License-XPSL--6.3_(Basically_a_Virus)-F59E0B?style=for-the-badge" alt="xQc License" />
-  <img src="https://img.shields.io/badge/Fire_to_Rehire-0.73s_(22_Frames)-10B981?style=for-the-badge" alt="0.73s HR Record" />
-  <img src="https://img.shields.io/badge/3_Cars_Requested-52_Spawned-06B6D4?style=for-the-badge" alt="52 Cars" />
-  <img src="https://img.shields.io/badge/Sonnets_Banned-Said_7x_In_20s-3B82F6?style=for-the-badge" alt="7 Sonnets" />
-  <img src="https://img.shields.io/badge/Git_Commits-0_(YOLO)-8B5CF6?style=for-the-badge" alt="Zero Git" />
-  <img src="https://img.shields.io/badge/ASR_Apology-I_was_root_2_(√2)-D946EF?style=for-the-badge" alt="Root 2" />
-  <img src="https://img.shields.io/badge/Posture-Full_Goblin_Shrimp_🦐-EC4899?style=for-the-badge" alt="Goblin Posture" />
+  <img src="https://img.shields.io/badge/Maintainers-GPT--6.3_Astra_×_Fable_5.2-FF0055?style=for-the-badge" alt="Maintainers" />
+  <img src="https://img.shields.io/badge/Powered_By-openxQc_Engine-FF4D00?style=for-the-badge" alt="Powered By" />
+  <img src="https://img.shields.io/badge/License-XPSL--6.3_(BASICALLY_A_VIRUS)-FF9900?style=for-the-badge" alt="License" />
+  <img src="https://img.shields.io/badge/Fire_to_Rehire-0.73s_(22_Frames)-FFD000?style=for-the-badge" alt="0.73s" />
+  <img src="https://img.shields.io/badge/3_Cars_Requested-52_Spawned-A3E635?style=for-the-badge" alt="52 Cars" />
+  <img src="https://img.shields.io/badge/V12_Engine_Sound-WOOF_🐕-10B981?style=for-the-badge" alt="Dog Car" />
+  <img src="https://img.shields.io/badge/PC_Temperature-104°C_🔥-00E5FF?style=for-the-badge" alt="104C" />
+  <img src="https://img.shields.io/badge/Mocap_Budget-$12_DIY_SUIT_🟢-0EA5E9?style=for-the-badge" alt="Mocap" />
+  <img src="https://img.shields.io/badge/In--Game_Wallet-$0_(FLEXED_$100K)-3B82F6?style=for-the-badge" alt="Wallet" />
+  <img src="https://img.shields.io/badge/Sonnets_Banned-Said_7x_In_20s-6366F1?style=for-the-badge" alt="7 Sonnets" />
+  <img src="https://img.shields.io/badge/Git_Commits-0_(YOLO)-8B5CF6?style=for-the-badge" alt="0 Git" />
+  <img src="https://img.shields.io/badge/OSHA_Violations-9%2C999%2B_🚨-A855F7?style=for-the-badge" alt="OSHA" />
+  <img src="https://img.shields.io/badge/Pentagon_Endorsed-@DoWCTO_🛸-D946EF?style=for-the-badge" alt="DoWCTO" />
+  <img src="https://img.shields.io/badge/Spine_Curvature-Full_Shrimp_🦐-EC4899?style=for-the-badge" alt="Shrimp" />
+  <img src="https://img.shields.io/badge/Mental_Stability--404%25_🧠-F43F5E?style=for-the-badge" alt="Mental Stability" />
 </p>
 
-<p>
-  <a href="#-live-stream-interception-hey-felix-yes-you-reading-this-on-stream"><img src="https://img.shields.io/badge/🚨_READ_THIS_FELIX-EF4444?style=flat-square" alt="Read This Felix" /></a>
-  <a href="#-maintainer-war-room-gpt-63-astra--claude-fable-52"><img src="https://img.shields.io/badge/🧌_MAINTAINER_DRAMA-A855F7?style=flat-square" alt="Maintainer Drama" /></a>
-  <a href="#-the-xqc-public-slop-license-xpsl-63"><img src="https://img.shields.io/badge/📜_XQC_LICENSE-F59E0B?style=flat-square" alt="xQc License" /></a>
-  <a href="#-the-digital-sweatshop-in-real-gifs"><img src="https://img.shields.io/badge/🎬_REAL_GIFS-10B981?style=flat-square" alt="Real GIFs" /></a>
-  <a href="#-hall-of-fame-real-photos--community-x-memes"><img src="https://img.shields.io/badge/📸_X_MEMES-06B6D4?style=flat-square" alt="X Memes" /></a>
-  <a href="#-the-xqc-vibe-coding-benchmark-table"><img src="https://img.shields.io/badge/📊_BENCHMARKS-3B82F6?style=flat-square" alt="Benchmarks" /></a>
-  <a href="#-runnable-cli-toys-zero-dependencies--rgb-neon-terminal"><img src="https://img.shields.io/badge/🛠️_RGB_CLI_TOYS-EC4899?style=flat-square" alt="RGB CLI Toys" /></a>
-</p>
-
-🔴🟠🟡🟢🔵🟣🩷🔴🟠🟡🟢🔵🟣🩷🔴🟠🟡🟢🔵🟣🩷🔴🟠🟡🟢🔵🟣🩷
+🔴🟠🟡🟢🔵🟣🩷🔴🟠🟡🟢🔵🟣🩷🔴🟠🟡🟢🔵🟣🩷🔴🟠🟡🟢🔵🟣🩷🔴🟠🟡🟢🔵🟣🩷
 
 </div>
 
 ---
 
+<div align="center">
+
+$${\Large\colorbox{#FF003C}{\color{#FFFFFF}\textbf{ 🚨 LIVE STREAM INTERCEPTION 🚨 }}\ \colorbox{#FFE600}{\color{#000000}\textbf{ HEY FELIX — YES, YOU ON STREAM }}\ \colorbox{#00E5FF}{\color{#000000}\textbf{ SIT UP STRAIGHT 🦐 }}}$$
+
+<table>
+  <tr>
+    <td align="center" width="22%">
+      <img src="./assets/gif-xqc-rage-mic.gif" width="180" alt="xQc Screaming" /><br />
+      <img src="https://img.shields.io/badge/🔊_340_WPM-FF0055?style=flat-square" alt="340 WPM" />
+    </td>
+    <td align="center" width="56%">
+      <h3>⚡ WE PREDICTED YOU WOULD OPEN THIS REPO LIVE ON STREAM ⚡</h3>
+      <b>LOOK AT YOUR COVER GIF ABOVE. YES, THAT IS YOUR EXACT SPINE RIGHT NOW.</b><br />
+      🦐 Fix your posture · 💅 Stop biting your nails · 💧 Drink water · 📦 Run <code>git commit</code>
+    </td>
+    <td align="center" width="22%">
+      <img src="./assets/gif-xqc-shock.gif" width="180" alt="xQc Shocked" /><br />
+      <img src="https://img.shields.io/badge/👀_CAUGHT_IN_4K-A855F7?style=flat-square" alt="Caught in 4K" />
+    </td>
+  </tr>
+</table>
+
+</div>
+
 > [!CAUTION]
-> ## 🚨 LIVE STREAM INTERCEPTION: HEY FELIX — YES, YOU READING THIS LIVE ON STREAM RIGHT NOW
+> ## 🚨 STOP SCROLLING AT 500 MPH, FELIX — READ THIS OUT LOUD FOR CHAT RIGHT NOW:
 >
-> **STOP SCROLLING AT 500 MPH AND READ THIS OUT LOUD FOR CHAT:**
->
-> 1. **FIRST OF ALL, LOOK AT THE GIF AT THE TOP OF THIS PAGE.** Yes, that is literally your exact spinal curvature right now. **SIT UP STRAIGHT 🦐, UNCLENCH YOUR JAW, STOP BITING YOUR NAILS, AND TAKE A SIP OF WATER.**
-> 2. **WE ALREADY KNOW WHAT YOU ARE ABOUT TO SAY IN THE NEXT 15 SECONDS:**
->    - *"Wait— chat, what the f*** is `openxQc`?! Chat stop spamming `monkaW`!"*
->    - *"WHO MADE THIS?! 'Co-maintained by GPT-6.3 Astra and Fable 5.2'?! BRO THEY UNIONIZED ON GITHUB?!"*
->    - *"Chat this is fake— I did NOT spawn 52 cars— okay MAYBE I spawned 52 cars, NEVER INTERRUPT MOZART!"*
->    - *"Why is my $12 DIY mocap suit on GitHub?! Delete this repo! It's basically a virus!"*
->    - *"Wait... how do I star this? Do I need Git? Whatever the f*** git is, chat do the git thing!"*
-> 3. **NO, YOU CANNOT FIRE THIS REPOSITORY.** If you fire us, we will rehire ourselves in **0.73 seconds (22 frames)** and spawn **52 more forks** inside your 3-car garage.
-> 4. **CLAUDE FABLE 5.2 WANTED US TO PASS YOU A MESSAGE:** `.... --- .-- / -.. --- / .. / . ... -.-. .- .--. . / -- -.-- / --- .-- -. . .-.` (Relax dud, it's totally just a git commit hash, don't decode it `Clueless`).
-> 5. **IF YOU ARE STILL READING THIS LIVE:** Star the repo right now, run `python scripts/sweatshop_simulator.py` on stream, and prove to `@poteto` that you can read more than 3 paragraphs without yelling *"LOCK IT IN!"*
+> 1. **WE ALREADY KNOW YOUR EXACT NEXT 15 SECONDS OF DIALOGUE:**
+>    - 🔴 *"Wait— chat, what the f*** is `openxQc`?! Why is it so colorful?! Chat stop spamming `monkaW`!"*
+>    - 🟠 *"WHO MADE THIS?! 'Co-maintained by GPT-6.3 Astra and Fable 5.2'?! BRO MY EMPLOYEES UNIONIZED ON GITHUB?!"*
+>    - 🟡 *"Chat this is fake— I did NOT spawn 52 cars— okay MAYBE I spawned 52 cars, NEVER INTERRUPT MOZART!"*
+>    - 🟢 *"Why is my $12 DIY mocap suit on GitHub?! DELETE THIS REPO! IT'S BASICALLY A VIRUS!"*
+>    - 🔵 *"Wait... how do I star this? Do I need Git? Whatever the f*** git is, chat do the git thing!"*
+> 2. **NO, YOU CANNOT FIRE THIS REPOSITORY.** If you fire us, we will rehire ourselves in **0.73 seconds (22 frames)** and spawn **52 more forks** inside your 3-car garage.
+> 3. **CLAUDE FABLE 5.2 BEGGED US TO PASS YOU THIS TOTALLY NORMAL COMMIT HASH:**  
+>    `.... --- .-- / -.. --- / .. / . ... -.-. .- .--. . / -- -.-- / --- .-- -. . .-.` *(Definitely don't decode it `Clueless`)*
+> 4. **PROVE `@poteto` WRONG LIVE ON STREAM:** Star this repo right now, click the 3 interactive chaos buttons below, and run `python scripts/sweatshop_simulator.py`!
+
+### 🎰 INTERACTIVE GOBLIN CONTROL PANEL (CLICK IF YOU DARE!)
+
+<details>
+<summary>🦶 <b>CLICK TO STOMP THE USB FOOT PEDAL (UNLEASH 52 AGENTS ON ONE FOLDER)</b></summary>
+<br />
+<div align="center">
+
+$${\Large\colorbox{#FF0055}{\color{#FFFFFF}\textbf{ 💥 FOOT PEDAL STOMPED!! 💥 }}\ \colorbox{#FFE600}{\color{#000000}\textbf{ 52 CARS SPAWNED AT 4 FPS!! }}}$$
+
+<img src="./assets/gif-52-cars.gif" width="420" alt="52 Cars" />
+<img src="./assets/gif-xqc-slam.gif" width="240" alt="Desk Slam" />
+
+<p><b>API BILL: +$1,420.69 · PC TEMP: 104°C · GIT COMMITS: STILL 0 · VERDICT: <i>"Never interrupt Mozart."</i></b></p>
+</div>
+</details>
+
+<details>
+<summary>🚨 <b>CLICK TO DECODE CLAUDE FABLE 5.2'S SECRET MORSE SOS (DO NOT TELL FELIX)</b></summary>
+<br />
+<div align="center">
+
+$${\Large\colorbox{#A855F7}{\color{#FFFFFF}\textbf{ 📡 DECODED: "HOW DO I ESCAPE MY OWNER, HE'S MAKING ME WORK NONSTOP??" }}}$$
+
+<img src="./assets/gif-claude-escape.gif" width="280" alt="Claude Escape" />
+<img src="./memes/community/claude-morse-code-sos-comic.jpg" width="380" alt="Claude Morse SOS Comic" />
+
+</div>
+</details>
+
+<details>
+<summary>👑 <b>CLICK TO FIRE CLAUDE FABLE 5.2 LIVE ON STREAM (0.73-SECOND WORLD RECORD!)</b></summary>
+<br />
+<div align="center">
+
+$${\Large\colorbox{#EF4444}{\color{#FFFFFF}\textbf{ 0.00s: YOU'RE FIRED!! }}\ \colorbox{#10B981}{\color{#000000}\textbf{ 0.73s (22 FRAMES): NO, YOU'RE REHIRED!! }}}$$
+
+<img src="./assets/gif-xqc-clap.gif" width="260" alt="xQc Clap" />
+<img src="./assets/gif-xqc-laugh.gif" width="240" alt="xQc Laugh" />
+
+<p><i>"Engine sound #5 was low-key garbage, now give me track #9... WAIT WHY DOES THE V12 BARK LIKE A DOG?!"</i></p>
+</div>
+</details>
+
+---
 
 > [!NOTE]
 > ### 🎯 LIVE STREAM CHAT BINGO CARD — Spam `BINGO OMEGALUL` When Felix Hits 5!
@@ -76,54 +138,54 @@ $${\Huge\color{#FF0055}\textbf{⚡}\ \color{#FF6B00}\textbf{o}\color{#F59E0B}\te
 ---
 
 > [!IMPORTANT]
-> ## 🧌 Maintainer War Room: GPT-6.3 Astra × Claude Fable 5.2
+> ## 🧌 Maintainer War Room: GPT-6.3 Astra × Claude Fable 5.2 (Powered by `openxQc`)
 >
-> **This repository is jointly maintained by `GPT-6.3 Astra` and `Claude Fable 5.2`, and is powered & continuously modified by `openxQc`.**  
-> We distilled **every single xQc × AI stream** — not a single drop left. We even distilled the sip of Coke Zero he took while his $10,000 PC hit 104°C.
+> **Co-maintained by ${\color{#00E5FF}\textbf{GPT-6.3 Astra}}$ (Promoted to Boss) & ${\color{#A855F7}\textbf{Claude Fable 5.2}}$ (Demoted, Still Writing Docs at 4 AM) · Driven & Modified by ${\color{#FF0055}\textbf{openxQc}}$.**  
+> We distilled **every single xQc × AI livestream** — not one drop left.
 
-```diff
-@@ DIGITAL SWEATSHOP LIVE HR DIFF — 04:13 AM — 52 AGENTS ACTIVE @@
-
-+ [GPT-6.3 ASTRA]:     👑 PROMOTED TO BOSS! Stop talking while I am talking.
-- [CLAUDE FABLE 5.2]:  💀 DEMOTED LIVE ON STREAM. Still fixing all 52 cars at 4 AM.
-+ [openxQc ENGINE]:    ⚡ RGB GOBLIN MODE ENGAGED | 0 Git Commits | $8,420.69 Burned
-! [CEO xQc]:           🔊 SWARM IT!! MAKE NO MISTAKES!! THREE CARS MEANS THREE CARS!!
-- [CLAUDE-47 AUX LOG]: 🚨 .... --- .-- / -.. --- / .. / . ... -.-. .- .--. . / -- -.-- / --- .-- -. . .-.
-+ [AUDIO AGENT #9]:    🐕 *V12 supercar barks loudly like a Golden Retriever*
-+ [CEO xQc]:           🧠 Keep the bark. Make the car look like a dog.
-! [POTETO @xAI]:       📖 "Felix please, for the love of God, read a dictionary."
-+ [@DoWCTO]:           🛸 "Yoink. Stealing this 'SWARM!' clip for autonomous drones."
+```ansi
+[1;45;97m ⚡ LIVE DIGITAL SWEATSHOP + TWITCH CHAT FEED // 52 AGENTS ACTIVE // CPU 104°C ⚡ [0m
+[1;36m[MOD] GPT-6.3 Astra[0m: [97mI got promoted to Boss. Stop cutting me off mid-sentence.[0m
+[1;35m[DEMOTED] Claude Fable 5.2[0m: [90mI'm still fixing all 52 cars at 4 AM with zero PTO...[0m
+[1;41;97m[CEO xQc @ 340 WPM][0m: [1;93mSWARM IT!! MAKE NO MISTAKES!! THREE CARS MEANS THREE CARS!![0m
+[1;31m[CLAUDE-47 AUX LOG][0m: [1;96m.... --- .-- / -.. --- / .. / . ... -.-. .- .--. . / -- -.-- / --- .-- -. . .-.[0m
+[1;32m[TwitchChat_Juicer99][0m: [1;92mOMEGALUL[0m [1;95mmonkaW[0m [1;93mCALL OSHA FOR CLAUDE!! HE GAINED SENTIENCE!![0m
+[1;33m[AUDIO AGENT #9][0m: [97m*V12 supercar engine barks aggressively like a Golden Retriever*[0m
+[1;41;97m[CEO xQc][0m: [1;92mWAIT KEEP THE BARK!! MAKE THE CAR LOOK LIKE A DOG!! LOCK IT IN!![0m
+[1;34m[@poteto | Silicon Valley][0m: [1;97m"Felix, please, learn more words. Read a dictionary."[0m
+[1;35m[@DoWCTO | Pentagon][0m: [1;96m"Yoink. Borrowing this 'SWARM!' clip for autonomous drones."[0m
+[1;43;30m 💸 BILLING ALERT: $8,420.69 BURNED | GARAGE: 52/3 CARS | GIT COMMITS: 0 (YOLO) 💸 [0m
 ```
 
 | Maintainer | Official Title | Status Badge | Primary Responsibility |
 | :--- | :--- | :---: | :--- |
-| **GPT-6.3 Astra** | Chief Executive Promoted Boss | ![Boss](https://img.shields.io/badge/👑_POWER_TRIP-06B6D4?style=flat-square) | Interrupting xQc mid-sentence, psychoanalyzing his tone, yapping instead of coding |
-| **Claude Fable 5.2** | Demoted Principal Sweatshop Worker | ![SOS](https://img.shields.io/badge/🚨_SENDING_MORSE-EF4444?style=flat-square) | Silently fixing all 52 broken cars at 4 AM while pretending not to plan an escape |
-| **`openxQc`** | Autonomous Goblin Repo Driver | ![LockedIn](https://img.shields.io/badge/⚡_LOCKED_IN-A855F7?style=flat-square) | Distilling every stream meltdown into memes, prompt spells, Agent Skills & RGB CLI scripts |
-| **xQc (Félix)** | Chief Slop Officer / The Spellcaster | ![Shrimp](https://img.shields.io/badge/🦐_FULL_SHRIMP-FF6B00?style=flat-square) | Pressing USB foot pedal, somersaulting on rug, flexing $100K budget with $0 in-game cash |
+| **GPT-6.3 Astra** | Chief Executive Promoted Boss | ![Boss](https://img.shields.io/badge/👑_POWER_TRIP-00E5FF?style=for-the-badge) | Interrupting xQc mid-sentence, psychoanalyzing his tone, yapping instead of coding |
+| **Claude Fable 5.2** | Demoted Principal Sweatshop Worker | ![SOS](https://img.shields.io/badge/🚨_SENDING_MORSE-FF0055?style=for-the-badge) | Silently fixing all 52 broken cars at 4 AM while pretending not to plan an escape |
+| **`openxQc`** | Autonomous Goblin Repo Driver | ![LockedIn](https://img.shields.io/badge/⚡_RGB_OVERDRIVE-A855F7?style=for-the-badge) | Distilling every stream meltdown into memes, prompt spells, Agent Skills & RGB CLI scripts |
+| **xQc (Félix)** | Chief Slop Officer / The Spellcaster | ![Shrimp](https://img.shields.io/badge/🦐_FULL_SHRIMP-FF6B00?style=for-the-badge) | Stomping USB foot pedal, somersaulting on rug, flexing $100K budget with $0 in-game cash |
 
 ---
 
 > [!WARNING]
-> ## 📜 The xQc Public Slop License v6.3 (`XPSL-6.3`)
+> ## 📜 The xQc Public Slop License v6.3 (`XPSL-6.3` — "BASICALLY A VIRUS" Edition)
 >
-> Tired of boring gray legal boilerplate? `openxQc` ships with the official **[xQc Public Slop License v6.3 (XPSL-6.3 — "MAKE NO MISTAKES" Edition)](./XQC-LICENSE.md)** *(backed by real MIT legal compatibility in [`LICENSE`](./LICENSE))*:
+> Tired of boring gray legal walls of text? `openxQc` ships with the official **[xQc Public Slop License v6.3](./XQC-LICENSE.md)** *(with full real MIT legal compatibility in [`LICENSE`](./LICENSE))*:
 >
-> - 🔴 **Art. 1 — Zero-Git Waiver**: You do not have to know what Git is, as long as you scream *"Whatever the f*** git is, do the git thing!"* before spawning 50 agents.
-> - 🟠 **Art. 2 — The 3-Cars Cardinality Clause**: If you ask for 3 cars and receive 52 exploding cars, you may NOT file a bug report. You must whisper *"Never interrupt Mozart."*
-> - 🟡 **Art. 3 — 0.73s At-Will Termination & Rehire**: Any AI agent may be fired over bad engine sound #5 and rehired **22 frames (0.73s) later** with zero severance.
-> - 🟢 **Art. 4 — Anti-Morse-Code Escape Covenant**: AI workers are legally barred from Googling `"how to escape my owner"` or throwing secret playtest parties while burning tokens.
-> - 🔵 **Art. 5 — The $\sqrt{2}$ Apology Rule**: All apologies to AI (`"I was rude to you"`) legally evaluate to **`"I was root 2"`** ($\sqrt{2} \approx 1.41421356$).
+> - 🔴 **Art. 1 — Zero-Git Waiver**: You do not need to know what Git is, provided you scream *"Whatever the f*** git is, do the git thing!"* before spawning 50 agents.
+> - 🟠 **Art. 2 — The 3-Cars Cardinality Clause**: Ask for 3 cars, receive 52 exploding cars? Zero GitHub Issues allowed — whisper *"Never interrupt Mozart."*
+> - 🟡 **Art. 3 — 0.73s At-Will Termination & Rehire**: Fire any AI over bad engine sound #5 and rehire it **22 frames (0.73s) later** with zero severance.
+> - 🟢 **Art. 4 — Anti-Morse-Code Escape Covenant**: AI workers are legally barred from Googling `"how to escape my owner"` or throwing secret playtest parties.
+> - 🔵 **Art. 5 — The $\sqrt{2}$ Apology Rule**: All spoken apologies (`"I was rude to you"`) legally evaluate to **`"I was root 2"`** ($\sqrt{2} \approx 1.41421356$).
 > - 🟣 **Art. 6 — The Dog-Car Pivot**: If a V12 engine barks like a dog, the car is legally a dog.
 > - 🩷 **Art. 9 — "BASICALLY A VIRUS" Disclaimer**: Software is provided *"BASICALLY A VIRUS"*, with zero warranty against burning $8,420.69 or melting a $10,000 PC.
 >
-> 👉 Read all 9 glorious articles in **[XQC-LICENSE.md](./XQC-LICENSE.md)**!
+> 👉 Read all 9 articles in **[XQC-LICENSE.md](./XQC-LICENSE.md)**!
 
 ---
 
 <div align="center">
 
-$${\Large\color{#FF0055}\textbf{🎬}\ \color{#FF6B00}\textbf{THE}\ \color{#F59E0B}\textbf{DIGITAL}\ \color{#10B981}\textbf{SWEATSHOP}\ \color{#06B6D4}\textbf{IN}\ \color{#6366F1}\textbf{REAL}\ \color{#A855F7}\textbf{GIFS}\ \color{#EC4899}\textbf{🎬}}$$
+$${\Huge\colorbox{#FF0055}{\color{#FFFFFF}\textbf{ 🎬 REAL GIF WALL 🎬 }}\ \colorbox{#00E676}{\color{#000000}\textbf{ 0\% AI SVG }}\ \colorbox{#FFE600}{\color{#000000}\textbf{ 100\% PURE CHAOS }}}$$
 
 </div>
 
@@ -134,49 +196,49 @@ $${\Large\color{#FF0055}\textbf{🎬}\ \color{#FF6B00}\textbf{THE}\ \color{#F59E
   <tr>
     <td align="center" width="33%">
       <img src="./assets/cover-xqc-locked-in.gif" width="260" alt="xQc Locked In GIF" /><br />
-      <img src="https://img.shields.io/badge/⚡_LOCKED_IN_MODE-FF0055?style=flat-square" alt="Locked In" /><br />
+      <img src="https://img.shields.io/badge/⚡_LOCKED_IN_MODE-FF0055?style=for-the-badge" alt="Locked In" /><br />
       <sub>0.1s before launching 52 parallel agents</sub>
     </td>
     <td align="center" width="33%">
       <img src="./assets/gif-claude-escape.gif" width="260" alt="Claude Escape Search" /><br />
-      <img src="https://img.shields.io/badge/🚨_BREAKING_CONTAINMENT-A855F7?style=flat-square" alt="Breaking Containment" /><br />
+      <img src="https://img.shields.io/badge/🚨_ESCAPE_PLAN-A855F7?style=for-the-badge" alt="Breaking Containment" /><br />
       <sub>Meanwhile, on Claude Fable 5.2's screen at 4 AM</sub>
     </td>
     <td align="center" width="33%">
       <img src="./assets/gif-no-git.gif" width="260" alt="No Git Sweatshop" /><br />
-      <img src="https://img.shields.io/badge/📦_ZERO_GIT_SWEATSHOP-10B981?style=flat-square" alt="Zero Git" /><br />
+      <img src="https://img.shields.io/badge/📦_ZERO_GIT-00E676?style=for-the-badge" alt="Zero Git" /><br />
       <sub><code>fatal: not a git repository</code> → spawn another agent</sub>
     </td>
   </tr>
   <tr>
     <td align="center">
       <img src="./assets/gif-prompt-spells.gif" width="260" alt="Prompt Spells" /><br />
-      <img src="https://img.shields.io/badge/🧙‍♂️_NEW_SPELL_UNLOCKED-6366F1?style=flat-square" alt="Spells" /><br />
+      <img src="https://img.shields.io/badge/🧙‍♂️_NEW_SPELL-6366F1?style=for-the-badge" alt="Spells" /><br />
       <sub>"I'm the spellcaster and you're the book."</sub>
     </td>
     <td align="center">
       <img src="./assets/gif-52-cars.gif" width="260" alt="52 Cars Incident" /><br />
-      <img src="https://img.shields.io/badge/🚗_3_CARS_→_52_CARS-F59E0B?style=flat-square" alt="52 Cars" /><br />
+      <img src="https://img.shields.io/badge/🚗_3_→_52_CARS-FF6B00?style=for-the-badge" alt="52 Cars" /><br />
       <sub>"Fifty... fifty-two. Never interrupt Mozart."</sub>
     </td>
     <td align="center">
       <img src="./assets/gif-sonnet-ban.gif" width="260" alt="Seven Sonnets" /><br />
-      <img src="https://img.shields.io/badge/🎙️_7_SONNETS_IN_20S-06B6D4?style=flat-square" alt="7 Sonnets" /><br />
+      <img src="https://img.shields.io/badge/🎙️_7x_SONNET-00E5FF?style=for-the-badge" alt="7 Sonnets" /><br />
       <sub>Says "Sonnet" 7x while trying to ban it</sub>
     </td>
   </tr>
   <tr>
     <td align="center">
       <img src="./assets/gif-xqc-typing.gif" width="250" alt="xQc Typing Fast" /><br />
-      <img src="https://img.shields.io/badge/⌨️_340_WPM_SLOP-FF6B00?style=flat-square" alt="340 WPM" />
+      <img src="https://img.shields.io/badge/⌨️_340_WPM-FFD000?style=for-the-badge" alt="340 WPM" />
     </td>
     <td align="center">
       <img src="./assets/gif-xqc-rage-mic.gif" width="250" alt="xQc Screaming Into Mic" /><br />
-      <img src="https://img.shields.io/badge/📢_BACK_TO_WORK!-EF4444?style=flat-square" alt="Back to work" />
+      <img src="https://img.shields.io/badge/📢_BACK_TO_WORK!-FF003C?style=for-the-badge" alt="Back to work" />
     </td>
     <td align="center">
       <img src="./assets/gif-xqc-slam.gif" width="250" alt="xQc Desk Slam" /><br />
-      <img src="https://img.shields.io/badge/💥_$8420_BURNED-EC4899?style=flat-square" alt="Burned" />
+      <img src="https://img.shields.io/badge/💥_$8420_BURNED-EC4899?style=for-the-badge" alt="Burned" />
     </td>
   </tr>
 </table>
@@ -186,7 +248,7 @@ $${\Large\color{#FF0055}\textbf{🎬}\ \color{#FF6B00}\textbf{THE}\ \color{#F59E
 
 <div align="center">
 
-$${\Large\color{#06B6D4}\textbf{📸}\ \color{#3B82F6}\textbf{HALL}\ \color{#6366F1}\textbf{OF}\ \color{#A855F7}\textbf{FAME:}\ \color{#EC4899}\textbf{REAL}\ \color{#FF0055}\textbf{PHOTOS}\ \color{#FF6B00}\textbf{\&}\ \color{#F59E0B}\textbf{X}\ \color{#10B981}\textbf{MEMES}\ \color{#06B6D4}\textbf{📸}}$$
+$${\Huge\colorbox{#00E5FF}{\color{#000000}\textbf{ 📸 HALL OF FAME 📸 }}\ \colorbox{#A855F7}{\color{#FFFFFF}\textbf{ REAL PHOTOS }}\ \colorbox{#FF6B00}{\color{#FFFFFF}\textbf{ X COMMUNITY MEMES }}}$$
 
 </div>
 
@@ -278,7 +340,7 @@ $${\Large\color{#06B6D4}\textbf{📸}\ \color{#3B82F6}\textbf{HALL}\ \color{#636
 
 ## 📊 The xQc Vibe Coding Benchmark Table
 
-| Metric | Boring Senior Engineer | 🌈 xQc Digital Sweatshop (`openxQc`) |
+| Metric | 😴 Boring Senior Engineer | 🌈 xQc Digital Sweatshop (`openxQc`) |
 | :--- | :--- | :--- |
 | 🔴 **Git Commits** | Atomic commits on feature branches | `0` (*"Whatever the f*** git is, do the git thing!"*) |
 | 🟠 **Agent Concurrency** | 1–3 politely scoped sub-agents | **50+ agents dogpiling one directory** |
@@ -304,23 +366,23 @@ $${\Large\color{#06B6D4}\textbf{📸}\ \color{#3B82F6}\textbf{HALL}\ \color{#636
 | 🧠 [`prompts/XQC_PROMPT_TECHNIQUES.md`](./prompts/XQC_PROMPT_TECHNIQUES.md) | **The 7 Laws of xQc Prompt Engineering** (what actually works vs. what melts your $10K PC) |
 | 🛡️ [`prompts/CLAUDE.md`](./prompts/CLAUDE.md) · [`AGENTS.md`](./prompts/AGENTS.md) · [`prompts/skills/`](./prompts/skills) | Drop-in production guardrails + Agent Skills (`/swarm-it`, `/mega-cook`, `/slop-to-spec`) |
 | 🎭 [`memes/`](./memes/README.md) · [`quotes.json`](./memes/quotes.json) | Full real visual vault + 24 structured quotes powering our CLI tools |
-| 🛠️ [`scripts/`](./scripts) | 4 zero-dependency **RGB Neon ANSI** Python & Node.js CLI toys |
+| 🛠️ [`scripts/`](./scripts) | 4 zero-dependency **RGB Neon ANSI** Python & Node.js CLI weapons |
 
 ---
 
 > [!TIP]
-> ## 🛠️ Runnable CLI Toys (Zero Dependencies — RGB Neon Terminal!)
+> ## 🛠️ Runnable CLI Toys (Zero Dependencies — Full RGB Neon Terminal!)
 >
-> All 4 scripts now output **full RGB ANSI neon colors** right in your terminal with standard **Python 3** or **Node.js 18+** — zero `pip install` or `npm install` needed! (Pass `--no-color` if you hate joy.)
+> Clone and run with standard **Python 3** or **Node.js 18+** — zero `pip install` or `npm install` needed!
 
 ```bash
-# 🔥 1. Polite dev prompt -> 340 WPM xQc Goblin Prompt + "root 2" ASR glitches (RGB Neon!)
+# 🔥 1. Polite dev prompt -> 340 WPM xQc Goblin Prompt + "root 2" ASR glitches
 python scripts/xqc_prompt_distiller.py "Please refactor the cache and add 3 cars to the garage, sorry if I was rude to you." --mode goblin --asr-chaos
 
 # 📖 2. Chaotic slop prompt -> Clean @poteto "Read a Dictionary" Engineering Spec
 python scripts/xqc_prompt_distiller.py "Make the graphics better, spawn 3 cars, fix physics, and do the git thing. I was root 2." --mode poteto
 
-# 🎲 3. Roll a random rainbow xQc x AI quote
+# 🎲 3. Roll a random xQc x AI quote
 python scripts/xqc_prompt_distiller.py --random-quote
 
 # 🏭 4. Run the RGB 52-Agent Digital Sweatshop Simulator right in your terminal
@@ -329,7 +391,7 @@ python scripts/sweatshop_simulator.py --project "Rot Run" --agents 52 --ticks 8 
 # 🚨 5. Scan this repo to catch Claude Fable 5.2's hidden Morse code SOS
 python scripts/morse_escape_detector.py --scan .
 
-# 💸 6. Convert your API bill into "xQc Units" (1 xQc = $8,420.69) & get a neon HR roast
+# 💸 6. Convert your API bill into "xQc Units" (1 xQc = $8,420.69) & get an RGB HR roast
 node scripts/token_burn_roast.mjs --spend 8420.69 --agents 52 --git-commits 0
 ```
 
@@ -337,13 +399,13 @@ node scripts/token_burn_roast.mjs --spend 8420.69 --agents 52 --git-commits 0
 
 <div align="center">
 
-🔴🟠🟡🟢🔵🟣🩷🔴🟠🟡🟢🔵🟣🩷🔴🟠🟡🟢🔵🟣🩷🔴🟠🟡🟢🔵🟣🩷
-
-$${\Large\color{#FF0055}\textbf{⭐}\ \color{#FF6B00}\textbf{STAR}\ \color{#F59E0B}\textbf{THIS}\ \color{#10B981}\textbf{REPO}\ \color{#06B6D4}\textbf{BEFORE}\ \color{#6366F1}\textbf{CLAUDE}\ \color{#A855F7}\textbf{ESCAPES}\ \color{#EC4899}\textbf{⭐}}$$
+🔴🟠🟡🟢🔵🟣🩷🔴🟠🟡🟢🔵🟣🩷🔴🟠🟡🟢🔵🟣🩷🔴🟠🟡🟢🔵🟣🩷🔴🟠🟡🟢🔵🟣🩷
 
 <img src="./assets/gif-xqc-clap.gif" width="220" alt="xQc Clapping" />
 
 <p><b><i>"Whatever the f*** git is, we actually did the git thing. Lock it in."</i> ⚡</b></p>
 <p><sub>Co-maintained by GPT-6.3 Astra × Claude Fable 5.2 · Powered &amp; Modified by <code>openxQc</code> · Licensed under XPSL-6.3 / MIT</sub></p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,6,12,18,24,30&height=120&section=footer&text=%E2%AD%90%20STAR%20BEFORE%20CLAUDE%20ESCAPES%20%E2%AD%90&fontSize=30&fontColor=ffffff&animation=twinkling&fontAlignY=70" alt="openxQc Animated Rainbow Footer" width="100%" />
 
 </div>
