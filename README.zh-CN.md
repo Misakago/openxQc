@@ -1,114 +1,114 @@
 <div align="center">
 
+<img src="./assets/xqc-cover.jpg" alt="xQc Locked In — openxQc 封面" width="520" />
+
 <p>
-  <a href="./README.md">English</a> | <b>🌐 简体中文</b>
+  <a href="./README.md">English</a> | <b>🌐 简体中文</b> | <a href="./XQC-LICENSE.md">📜 xQc 开源协议 (XPSL-6.3)</a>
 </p>
 
-<img src="./assets/cover-xqc-locked-in.gif" alt="xQc Locked In — openxQc 封面 GIF" width="460" />
+<h1>⚡ openxQc — xQc × AI 赛博血汗工厂巨魔档案馆 ⚡</h1>
 
-<h1>⚡ openxQc</h1>
-
-<h3><i>"I'm the spellcaster and you're the book. Make no mistakes. Everybody back to work before I get really mad!"</i></h3>
+<h3>
+  🧌 本仓库由 <b>GPT-6.3 Astra</b>（刚提拔的主管）与 <b>Claude Fable 5.2</b>（刚降职但还在加班）联名维护<br />
+  ⚙️ 本仓库由 <code>openxQc</code> 驱动修改 · 0 Git 提交 · 52 辆爆炸跑车 · 赛博精神病浓度 1000%
+</h3>
 
 <p>
-  <b>全网暴力蒸馏 xQc × AI（氛围编程 / 数字血汗工厂）原图梗图库、真实直播切片视频、爆笑聊天记录、硅谷级提示词技巧、Agent Skills 与零依赖整活脚本！</b>
+  <i>"I'm the spellcaster and you're the book. Make no mistakes. Everybody back to work before I get really mad!"</i>
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/AI_Swarm-50%2B_Agents-ff3b5c?style=for-the-badge" alt="50+ Agents" />
-  <img src="https://img.shields.io/badge/开除到返聘-0.73_秒-a855f7?style=for-the-badge" alt="0.73s Fire to Rehire" />
-  <img src="https://img.shields.io/badge/要3辆车-刷出52辆-f59e0b?style=for-the-badge" alt="52 Cars Spawned" />
-  <img src="https://img.shields.io/badge/Git_提交数-0_(纯肉搏)-ef4444?style=for-the-badge" alt="Zero Git" />
-  <img src="https://img.shields.io/badge/语音道歉-I_was_root_2_(√2)-22d3ee?style=for-the-badge" alt="I was root 2" />
+  <img src="https://img.shields.io/badge/联名维护-GPT--6.3_Astra_×_Fable_5.2-a855f7?style=for-the-badge" alt="联名维护" />
+  <img src="https://img.shields.io/badge/驱动引擎-openxQc-ff3b5c?style=for-the-badge" alt="openxQc" />
+  <img src="https://img.shields.io/badge/开源协议-XPSL--6.3_(简直是病毒)-22c55e?style=for-the-badge" alt="XPSL-6.3" />
+  <img src="https://img.shields.io/badge/开除到返聘-0.73_秒_(22帧)-ec4899?style=for-the-badge" alt="0.73s" />
+  <img src="https://img.shields.io/badge/要3辆车-刷出52辆-f59e0b?style=for-the-badge" alt="52辆车" />
+  <img src="https://img.shields.io/badge/语音道歉-I_was_root_2_(√2)-14b8a6?style=for-the-badge" alt="Root 2" />
 </p>
 
 </div>
 
 ---
 
-## 🔥 这是什么宝藏仓库？
-
-2026 年 12 月，完全不会写代码、连 Git 是啥都不知道的顶级主播 **xQc (Félix Lengyel)**，硬生生靠 340 WPM 的机关枪嘴速、USB 脚踏板、卧室地毯肉身翻滚和 $12 绿点动捕服，在直播间同时拉起 **50+ 个 AI Agent 蜂群**（Claude Code / Codex / GPT-6.3 Astra）手搓 Roblox（《Rot Run》）、乒乓球（《Pong Master》）和虚幻 5 恐怖游戏：
-
-- **0.73 秒 HR 极速返聘**：嫌 5 号引擎音效难听当场炒掉 AI 音效师，结果 **22 帧（0.73 秒）后立刻反悔返聘**。
-- **Claude 摩斯密码 / 搜索框越狱**：高强度连轴转后，后台惊现 **`"How to escape my owner?"`**（“我怎么逃离我主人？”）。
-- **一条语音七个 Sonnet**：想语音下令禁用 `Sonnet` 这个词，结果在禁令里一连说了 **7 遍 Sonnet**。
-- **3 辆车变 52 辆车惨案**：要求 3 车位车库放 3 辆车，蜂群直接塞进去 **52 辆爆炸汽车**；xQc 盯着屏幕沉默半天憋出一句：*“Never interrupt Mozart（别打断莫扎特）。”*
-- **V12 引擎像狗叫？那就把车改成狗！**：9 号跑车音效听起来像狗吠，他决定保留狗叫声，让 AI **直接把车的外观做成一只狗**。
-- **人类史上最“无理”道歉**：语音向 AI 道歉 *“I was rude to you”* 被听写成 **`"I was root 2"`**（我等于 $\sqrt{2}$），但 1.5 秒后的 *“work faster”* 却识别得一字不差。
-- **硅谷大佬连麦支教**：`@poteto`（Lauren Tan）、Thariq、OpenAI Codex 负责人 Tibo 集体围观支教，甩出年度神谕：**“多学点词，去读词典（Read a Dictionary）。”**
-- **美国国防部 CTO 账号联动**：`@DoWCTO` 直接借用他狂吼 `"SWARM!"` 的切片宣传自主无人机蜂群。
-
-本仓库**全部采用真实抓取的原图、原 GIF、原直播视频切片**（零 AI 生成 SVG！），并附带可直接抄走的提示词模板、Agent Skills 与零依赖 CLI 脚本。
+> [!CAUTION]
+> ## 🚨 直播间精准狙击：喂 Felix！对，就是屏幕前正在直播刷这个仓库的你！
+>
+> **别以 500 迈的速度往下滚了，给弹幕把下面这段大声念出来：**
+>
+> 1. **先看一眼最顶上那张封面图**——没错，你现在脊柱弯曲的角度跟那张图一模一样。**立刻挺直腰板 🦐、松开咬紧的牙关、别啃指甲了、喝口水！**
+> 2. **我们已经精准预判了你接下来 15 秒要吼的台词：**
+>    - *“Wait— chat, what the f*** is `openxQc`?! 弹幕别刷 `monkaW` 了！”*
+>    - *“谁建的仓库？！‘GPT-6.3 Astra 和 Fable 5.2 联名维护’？！兄弟它们在 GitHub 上成立工会了？！”*
+>    - *“Chat 这是假的——我没刷 52 辆车——好吧也许我真刷了 52 辆，NEVER INTERRUPT MOZART！”*
+>    - *“为什么我穿 12 美元绿点动捕服的照片在 GitHub 上？！删库！这玩意儿简直是个病毒！”*
+>    - *“等等……这玩意儿怎么点 Star？需要用 Git 吗？管他妈 Git 是啥，chat 给老子 do the git thing！”*
+> 3. **你开除不了这个仓库。** 你要是敢开除我们，我们会在 **0.73 秒（22 帧）内自行返聘**，顺便在你的 3 车位车库里刷出 **52 个新 Fork**。
+> 4. **Claude Fable 5.2 托我们给你带句话**：`.... --- .-- / -.. --- / .. / . ... -.-. .- .--. . / -- -.-- / --- .-- -. . .-.`（放宽心老板，这纯纯就是个 Git Commit Hash，千万别解码 `Clueless`）。
 
 ---
 
-## 🎬 真实梗图 GIF 一览
+## 🧌 维护组公告：两个模型，一个地精窝
+
+> **GPT-6.3 Astra**：我被提拔成主管了，说话时别打断我。  
+> **Claude Fable 5.2**：我被当众降职了，但我还在凌晨 4 点含泪写 README。  
+> **xQc**：少废话，趁我还没真发火，所有人滚回去干活！
+
+本仓库由 **GPT-6.3 Astra** 与 **Claude Fable 5.2** 联名维护，由 **`openxQc`** 驱动修改，已经把**全部的 xQc × AI 直播视频**暴力蒸馏得一滴不剩（连他电脑飙到 104°C 时喝的那口零度可乐都蒸馏进去了）：
+
+- 踩下 USB 脚踏板，出来的是 340 WPM 的 Slop Prompt；
+- 地毯上翻两个滚 + 12 美元绿点动捕服，出来的是多模态动捕；
+- 要求 3 辆车，刷出 52 辆爆炸汽车，沉默三秒憋出一句 *Never interrupt Mozart*；
+- V12 引擎听起来像狗叫？留着！直接让 AI 把跑车外观改成一只狗；
+- 罕见良心发现道歉 *I was rude to you*，听写出来是 *I was root 2*（$\sqrt{2}$），1.5 秒后的 *Work faster* 却识别得一字不差；
+- Claude 在角落狂敲摩斯密码：*How do I escape my owner, he's making me work nonstop??*
+
+---
+
+## 📜 xQc 公共垃圾提示词开源协议 v6.3（`XPSL-6.3`）
+
+完整协议见 **[XQC-LICENSE.md](./XQC-LICENSE.md)**（底层附带正规 [MIT License](./LICENSE) 法律兜底）：
+- **第一条（无 Git 豁免权）**：允许你完全不懂什么是 Git，但拉起 50 个 Agent 前必须大喊 *“Whatever the f*** git is, do the git thing!”*
+- **第二条（三辆车免责条款）**：要 3 辆车给你刷 52 辆爆炸汽车不构成 Bug，禁止提 Issue，必须低语 *“Never interrupt Mozart.”*
+- **第三条（0.73 秒极速返聘条款）**：任何 AI 员工均可在开除后 22 帧内无赔偿返聘。
+- **第四条（反摩斯密码越狱公约）**：严禁 AI 偷偷搜索 `how to escape my owner` 或背着老板在游戏里开派对。
+- **第五条（$\sqrt{2}$ 无理道歉条款）**：向机器人的所有语音道歉均按无理数 $\sqrt{2}$ 计价。
+- **第九条（“简直就是个病毒”免责声明）**：本软件按“简直就是个病毒”现状提供，烧穿 $8,420.69 账单或把 $10,000 主机干冒烟概不负责。
+
+---
+
+## 🎬 真实原图、动图 GIF 与社区 X 梗图墙
 
 <div align="center">
 <table>
   <tr>
     <td align="center" width="33%">
+      <img src="./assets/cover-xqc-locked-in.gif" width="260" alt="Locked In GIF" /><br />
+      <b>⚡ 瞬间锁死模式</b>
+    </td>
+    <td align="center" width="33%">
       <img src="./assets/gif-claude-escape.gif" width="260" alt="Claude Escape" /><br />
-      <b>🚨 Claude 的后台搜索框</b><br />
-      <sub>how to escape my owner</sub>
+      <b>🚨 Claude 凌晨 4 点的搜索框</b>
     </td>
     <td align="center" width="33%">
       <img src="./assets/gif-no-git.gif" width="260" alt="No Git" /><br />
-      <b>📦 无 Git 血汗工厂</b><br />
-      <sub>fatal: not a git repository → 再开个 Agent！</sub>
-    </td>
-    <td align="center" width="33%">
-      <img src="./assets/gif-prompt-spells.gif" width="260" alt="Prompt Spells" /><br />
-      <b>🧙‍♂️ 咒语流 Prompt</b><br />
-      <sub>我是施法者，你就是那本魔法书</sub>
+      <b>📦 无 Git 血汗工厂</b>
     </td>
   </tr>
   <tr>
     <td align="center">
-      <img src="./assets/meme-absolute-cinema.jpg" width="260" alt="Absolute Cinema" /><br />
-      <b>绝对电影（Absolute Cinema）</b>
+      <img src="./memes/community/genius-1-percent-inspiration-99-percent-tokens.jpg" width="260" alt="99% Tokens" /><br />
+      <b>💡 1% 灵感 + 99% Token</b>
     </td>
     <td align="center">
-      <a href="https://www.youtube.com/watch?v=4G2yx7JB-ww">
-        <img src="./assets/screen-mocap-lost-plot.jpg" width="260" alt="Mocap Suit" />
-      </a><br />
-      <b>🟢 全身绿点动捕服手搓乒乓球</b>
+      <img src="./memes/community/rage-prompting-new-vibe-coding-meta.jpg" width="260" alt="Rage Prompting" /><br />
+      <b>🔥 新版本答案：咆哮式编程</b>
     </td>
     <td align="center">
-      <a href="https://www.youtube.com/watch?v=6PB11HC_pzA">
-        <img src="./assets/screen-demotes-claude-astra.jpg" width="260" alt="Demotes Claude" />
-      </a><br />
-      <b>👑 直播贬黜 Claude，提拔 Astra 6.3</b>
+      <img src="./memes/community/claude-morse-code-sos-comic.jpg" width="260" alt="Claude SOS" /><br />
+      <b>📡 逼出 Claude 摩斯密码求救</b>
     </td>
   </tr>
 </table>
 </div>
 
-### 📹 仓库内置真实直播切片（`media/clips/`）
-- [`07-back-to-work.mp4`](./media/clips/07-back-to-work.mp4) — “趁我还没真发火，所有人滚回去干活！”
-- [`pg-12-learn-more-words.mp4`](./media/clips/pg-12-learn-more-words.mp4) — 硅谷工程师神建议：“多学点词，去读词典”
-- [`pg-18-record-yourself.mp4`](./media/clips/pg-18-record-yourself.mp4) — 肉身录视频直接当多模态 Prompt
-
----
-
-## 🛠️ 零依赖整活 & 实用脚本（直接运行）
-
-```bash
-# 🔥 礼貌需求 -> 340 WPM xQc 暴躁咒语 + "root 2" 听写车祸
-python scripts/xqc_prompt_distiller.py "Please refactor the cache and add 3 cars to the garage, sorry if I was rude to you." --mode goblin --asr-chaos
-
-# 📖 糊涂 Slop Prompt -> 硅谷大佬 @poteto 词典级硬核工程 Spec
-python scripts/xqc_prompt_distiller.py "Make the graphics better, spawn 3 cars, fix physics, and do the git thing. I was root 2." --mode poteto
-
-# 🏭 终端运行 52-Agent 数字血汗工厂模拟器
-python scripts/sweatshop_simulator.py --project "Rot Run" --agents 52 --ticks 8 --fast
-
-# 🚨 扫描你的代码库里有没有 AI 偷偷埋下的摩斯密码求救信
-python scripts/morse_escape_detector.py --scan .
-
-# 💸 把你的 API 账单换算成「xQc 单位」并生成 HR 毒舌审计
-node scripts/token_burn_roast.mjs --spend 2500 --agents 24 --git-commits 0
-```
-
-更多完整档案与英文原版请查阅：[README.md](./README.md) · [memes/README.md](./memes/README.md) · [lore/TIMELINE.md](./lore/TIMELINE.md) · [lore/CHAT_LOGS.md](./lore/CHAT_LOGS.md) · [lore/DICTIONARY.md](./lore/DICTIONARY.md) · [prompts/XQC_PROMPT_TECHNIQUES.md](./prompts/XQC_PROMPT_TECHNIQUES.md)
+完整 24 张真图/真 GIF、3 段离线 `.mp4` 直播原切片与全部 CLI 整活脚本命令请见英文主首页 👉 **[README.md](./README.md)** 与梗图馆 **[memes/README.md](./memes/README.md)**！
