@@ -211,8 +211,8 @@
       <b><a href="https://www.youtube.com/watch?v=hchAxhGURCY">xQc Nearly BRICKS His PC Combining Astra 6.3 &amp; Claude Ultra</a></b>
     </td>
     <td align="center">
-      <img src="../assets/xqc-uploaded-frame.jpg" width="380" alt="xQc Intense Monitor Stare" /><br />
-      <b>Original Intense Monitor Stare Frame (Dec 2026 Setup)</b>
+      <img src="../assets/xqc-cover.gif" width="380" alt="xQc Original Cover GIF" /><br />
+      <b>Original Repository Cover GIF (70 Frames, Untouched)</b>
     </td>
   </tr>
 </table>

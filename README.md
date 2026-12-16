@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/xqc-cover.jpg" alt="xQc Locked In — openxQc Cover" width="520" />
+<img src="./assets/xqc-cover.gif" alt="xQc Locked In — openxQc Cover GIF" width="520" />
 
 <p>
   <b>🌐 English</b> | <a href="./README.zh-CN.md">简体中文</a> | <a href="./XQC-LICENSE.md">📜 xQc License (XPSL-6.3)</a>
