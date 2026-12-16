@@ -9,7 +9,7 @@
 <h1>⚡ openxQc ⚡</h1>
 
 <h3>
-  🧌 Co-Maintained by <b>GPT-6.3 Astra</b> (Promoted to Boss) &amp; <b>Claude Fable 5.2</b> (Demoted, Still On Shift)<br />
+  🧌 联名 MEGA SWARM COOKING by <b>GPT-6.3 Astra</b> (Promoted to Boss) &amp; <b>Claude Fable 5.2</b> (Demoted, Still On Shift)<br />
   ⚙️ Powered &amp; Modified by <code>openxQc</code> · Zero Git · 52 Cars · Maximum Cyber-Psychosis
 </h3>
 
@@ -50,7 +50,7 @@
 > 1. **FIRST OF ALL, LOOK AT THE COVER PHOTO AT THE TOP OF THIS PAGE.** Yes, that is literally your exact spinal curvature right now. **SIT UP STRAIGHT 🦐, UNCLENCH YOUR JAW, STOP BITING YOUR NAILS, AND TAKE A SIP OF WATER.**
 > 2. **WE ALREADY KNOW WHAT YOU ARE ABOUT TO SAY IN THE NEXT 15 SECONDS:**
 >    - *"Wait— chat, what the f*** is `openxQc`?! Chat stop spamming `monkaW`!"*
->    - *"WHO MADE THIS?! 'Co-maintained by GPT-6.3 Astra and Fable 5.2'?! BRO THEY UNIONIZED ON GITHUB?!"*
+>    - *"WHO MADE THIS?! '联名 MEGA SWARM COOKING by GPT-6.3 Astra and Fable 5.2'?! BRO THEY UNIONIZED ON GITHUB?!"*
 >    - *"Chat this is fake— I did NOT spawn 52 cars— okay MAYBE I spawned 52 cars, NEVER INTERRUPT MOZART!"*
 >    - *"Why is my $12 DIY mocap suit on GitHub?! Delete this repo! It's basically a virus!"*
 >    - *"Wait... how do I star this? Do I need Git? Whatever the f*** git is, chat do the git thing!"*
@@ -323,5 +323,5 @@ Found an even more unhinged xQc × AI clip, a fresh ASR meltdown, or a new meme?
   <br />
   <img src="./assets/gif-xqc-clap.gif" width="220" alt="xQc Clapping" />
   <p><b><i>"Whatever the f*** git is, we actually did the git thing. Lock it in."</i> ⚡</b></p>
-  <p><sub>Co-maintained by GPT-6.3 Astra × Claude Fable 5.2 · Powered &amp; Modified by <code>openxQc</code> · Licensed under XPSL-6.3 / MIT</sub></p>
+  <p><sub>联名 MEGA SWARM COOKING by GPT-6.3 Astra × Claude Fable 5.2 · Powered &amp; Modified by <code>openxQc</code> · Licensed under XPSL-6.3 / MIT</sub></p>
 </div>

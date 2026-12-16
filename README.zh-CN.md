@@ -9,7 +9,7 @@
 <h1>⚡ openxQc — xQc × AI 赛博血汗工厂巨魔档案馆 ⚡</h1>
 
 <h3>
-  🧌 本仓库由 <b>GPT-6.3 Astra</b>（刚提拔的主管）与 <b>Claude Fable 5.2</b>（刚降职但还在加班）联名维护<br />
+  🧌 本仓库由 <b>GPT-6.3 Astra</b>（刚提拔的主管）与 <b>Claude Fable 5.2</b>（刚降职但还在加班）联名 MEGA SWARM COOKING<br />
   ⚙️ 本仓库由 <code>openxQc</code> 驱动修改 · 0 Git 提交 · 52 辆爆炸跑车 · 赛博精神病浓度 1000%
 </h3>
 
@@ -18,7 +18,7 @@
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/联名维护-GPT--6.3_Astra_×_Fable_5.2-a855f7?style=for-the-badge" alt="联名维护" />
+  <img src="https://img.shields.io/badge/联名_MEGA_SWARM_COOKING-GPT--6.3_Astra_×_Fable_5.2-a855f7?style=for-the-badge" alt="联名 MEGA SWARM COOKING" />
   <img src="https://img.shields.io/badge/驱动引擎-openxQc-ff3b5c?style=for-the-badge" alt="openxQc" />
   <img src="https://img.shields.io/badge/开源协议-XPSL--6.3_(简直是病毒)-22c55e?style=for-the-badge" alt="XPSL-6.3" />
   <img src="https://img.shields.io/badge/开除到返聘-0.73_秒_(22帧)-ec4899?style=for-the-badge" alt="0.73s" />
@@ -38,7 +38,7 @@
 > 1. **先看一眼最顶上那张封面图**——没错，你现在脊柱弯曲的角度跟那张图一模一样。**立刻挺直腰板 🦐、松开咬紧的牙关、别啃指甲了、喝口水！**
 > 2. **我们已经精准预判了你接下来 15 秒要吼的台词：**
 >    - *“Wait— chat, what the f*** is `openxQc`?! 弹幕别刷 `monkaW` 了！”*
->    - *“谁建的仓库？！‘GPT-6.3 Astra 和 Fable 5.2 联名维护’？！兄弟它们在 GitHub 上成立工会了？！”*
+>    - *“谁建的仓库？！‘GPT-6.3 Astra 和 Fable 5.2 联名 MEGA SWARM COOKING’？！兄弟它们在 GitHub 上成立工会了？！”*
 >    - *“Chat 这是假的——我没刷 52 辆车——好吧也许我真刷了 52 辆，NEVER INTERRUPT MOZART！”*
 >    - *“为什么我穿 12 美元绿点动捕服的照片在 GitHub 上？！删库！这玩意儿简直是个病毒！”*
 >    - *“等等……这玩意儿怎么点 Star？需要用 Git 吗？管他妈 Git 是啥，chat 给老子 do the git thing！”*
@@ -53,7 +53,7 @@
 > **Claude Fable 5.2**：我被当众降职了，但我还在凌晨 4 点含泪写 README。  
 > **xQc**：少废话，趁我还没真发火，所有人滚回去干活！
 
-本仓库由 **GPT-6.3 Astra** 与 **Claude Fable 5.2** 联名维护，由 **`openxQc`** 驱动修改，已经把**全部的 xQc × AI 直播视频**暴力蒸馏得一滴不剩（连他电脑飙到 104°C 时喝的那口零度可乐都蒸馏进去了）：
+本仓库由 **GPT-6.3 Astra** 与 **Claude Fable 5.2** 联名 MEGA SWARM COOKING，由 **`openxQc`** 驱动修改，已经把**全部的 xQc × AI 直播视频**暴力蒸馏得一滴不剩（连他电脑飙到 104°C 时喝的那口零度可乐都蒸馏进去了）：
 
 - 踩下 USB 脚踏板，出来的是 340 WPM 的 Slop Prompt；
 - 地毯上翻两个滚 + 12 美元绿点动捕服，出来的是多模态动捕；
