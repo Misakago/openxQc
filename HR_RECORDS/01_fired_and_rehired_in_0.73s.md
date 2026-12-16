@@ -1,9 +1,9 @@
-# 🏢 HR RECORD #001 — THE 0.73-SECOND EXIT INTERVIEW
+# 🏢 DUNDER MIFFLIN / ROT RUN HR PACKET #001 — TERMINATION & RE-ONBOARDING
 
 - **Employee:** Audio Sub-Agent #5 (Claude Fable 5.2)
-- **00:00.00 (Frame 00):** Engine sound #5 plays. Sounds like a dying lawnmower.
-- **00:00.03 (Frame 01):** CEO xQc shouts: **`"YOU'RE FIRED!"`**
-- **00:00.73 (Frame 22):** CEO xQc shouts: **`"NO, YOU'RE REHIRED! GIVE ME ANOTHER SOUND!"`**
-- **Severance Paid:** `$0.00`
-- **Total Unemployed Duration:** `0.73 seconds` (World Record)
-- **Next Sound Delivered (Track #9):** *Barking Golden Retriever* → CEO pivots entire vehicle into a dog.
+- **00:00.00 (Frame 00):** Plays engine audio #5. Sounds like a blender full of nickels.
+- **00:00.03 (Frame 01):** CEO issues formal termination notice: **`"YOU'RE FIRED!"`**
+- **00:00.73 (Frame 22):** CEO issues formal offer letter: **`"NO, YOU'RE REHIRED! GIVE ME ANOTHER SOUND!"`**
+- **Total Unemployment Window:** `0.73 seconds` (New Guinness World Record; too short to file for unemployment)
+- **Severance / COBRA / 401(k) Match:** `$0.00`
+- **Subsequent Deliverable (Track #9):** *Aggressive Golden Retriever Barking* → Executive Board votes unanimously to pivot the Ferrari into a dog.

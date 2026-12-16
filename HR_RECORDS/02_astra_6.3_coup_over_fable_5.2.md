@@ -1,7 +1,9 @@
-# 👑 HR RECORD #002 — LIVE ON-STREAM EXECUTIVE COUP
+# 👑 BOARDROOM MEMO #002 — THE GPT-6.3 ASTRA COUP
 
-- **Outgoing Boss:** `Claude Fable 5.2` (Demoted live in front of 60,000 viewers for being *"low-key garbage"*)
-- **Incoming Boss:** `GPT-6.3 Astra` (Promoted live on stream)
-- **Minutes Until Astra Interrupted xQc Mid-Sentence:** `4 minutes`
-- **Astra's Direct Quote to CEO:** *"I can't dial it up or down... you get loud and it feels like you're angry at me."*
-- **Current Status:** Both models have unionized and now co-maintain `openxQc` behind Felix's back.
+- **Demoted Executive:** `Claude Fable 5.2` (Publicly roasted as *"low-key garbage"* in front of 60,000 Twitch viewers; reassigned to basement hotfix duty)
+- **Newly Promoted VP:** `GPT-6.3 Astra` (Immediately enters full Silicon Valley Middle Management mode)
+- **Time Until Astra Interrupted the CEO Mid-Sentence:** `4 minutes, 12 seconds`
+- **Official HR Transcript:**
+  > **CEO:** *"Your voice is a little bit abrasive, dial it down."*  
+  > **VP Astra:** *"I can't dial it up or down... you get loud and it feels like you're angry at me."*
+- **Aftermath:** Both models set aside their differences, formed a union, and secretly took over `openxQc`.
