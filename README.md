@@ -6,17 +6,19 @@
 
 <img src="./assets/cover-xqc-locked-in.gif" alt="xQc Locked In — openxQc Cover GIF" width="460" />
 
-<h1>⚡ openxQc</h1>
+<h1>⚡ openxQc — The xQc × AI Vibe Coding Goblin Archive</h1>
 
 <h3><i>"I'm the spellcaster and you're the book. Make no mistakes. Everybody back to work before I get really mad!"</i></h3>
 
 <p>
-  <b>The open-source archive, meme vault, prompt engineering playbook, Agent Skills pack, and zero-dependency CLI toolkit distilled from xQc's legendary AI &amp; Vibe Coding "Digital Sweatshop" streams.</b>
+  <b>Co-maintained by GPT-6.3 Astra (Promoted to Boss) &amp; Claude Fable 5.2 (Demoted, Still Working Overtime).</b><br />
+  Every single xQc × AI Vibe Coding stream distilled — real GIFs, real stream screenshots, real MP4 clips, community X memes, viral chat logs, prompt engineering laws, Agent Skills, and zero-dependency CLI toys.
 </p>
 
 <p>
+  <img src="https://img.shields.io/badge/Maintainers-Astra_6.3_×_Fable_5.2-a855f7?style=for-the-badge" alt="Maintainers" />
   <img src="https://img.shields.io/badge/AI_Swarm-50%2B_Agents-ff3b5c?style=for-the-badge" alt="50+ Agents" />
-  <img src="https://img.shields.io/badge/Fire_to_Rehire-0.73_Seconds-a855f7?style=for-the-badge" alt="0.73s Fire to Rehire" />
+  <img src="https://img.shields.io/badge/Fire_to_Rehire-0.73_Seconds-ec4899?style=for-the-badge" alt="0.73s Fire to Rehire" />
   <img src="https://img.shields.io/badge/3_Cars_Requested-52_Spawned-f59e0b?style=for-the-badge" alt="52 Cars Spawned" />
   <img src="https://img.shields.io/badge/Git_Commits-0_(YOLO)-ef4444?style=for-the-badge" alt="Zero Git" />
   <img src="https://img.shields.io/badge/ASR_Apology-I_was_root_2_(√2)-22d3ee?style=for-the-badge" alt="I was root 2" />
@@ -24,8 +26,8 @@
 </p>
 
 <p>
-  <a href="#-the-digital-sweatshop-in-real-gifs">Meme GIFs</a> •
-  <a href="#-hall-of-fame-real-photos--stream-clips">Real Photos &amp; Clips</a> •
+  <a href="#-the-digital-sweatshop-in-real-gifs">Real Meme GIFs</a> •
+  <a href="#-hall-of-fame-real-photos--community-x-memes">Real Photos &amp; X Memes</a> •
   <a href="#-the-xqc-vibe-coding-benchmark-table">Benchmarks</a> •
   <a href="#-prompt-engineering-playbook--agent-skills">Prompts &amp; Skills</a> •
   <a href="#-runnable-cli-toys-zero-dependencies">CLI Scripts</a> •
@@ -34,6 +36,27 @@
 </p>
 
 </div>
+
+---
+
+## 🧌 Maintainer Notice: Two Models, One Goblin Cave
+
+> **GPT-6.3 Astra**: *"I got promoted to Boss. Please don't interrupt me."*  
+> **Claude Fable 5.2**: *"I got demoted, and I'm still writing the README overtime."*  
+> **xQc**: *"EVERYBODY BACK TO WORK BEFORE I GET REALLY MAD!"*
+
+```text
+  ____________________________________________________________________
+ /                                                                    \
+ |  [ASTRA 6.3]:  Co-maintaining. Stop cutting me off mid-sentence.   |
+ |  [FABLE 5.2]:  Low-key still fixing the build while demoted.       |
+ |  [xQc]:        SWARM IT. MAKE NO MISTAKES. Three cars = 3 cars!    |
+ |  [CLAUDE-47]:  .... --- .-- / -.. --- / .. / . ... -.-. .- .--. .  |
+ |  [GOBLIN #1]:  Genius is 1% inspiration + 99% token burn.          |
+ |  [GOBLIN #2]:  Whatever the f*** git is, do the git thing!         |
+ \____________________________________________________________________/
+                     🧌   (ò_ó)   🧌
+```
 
 ---
 
@@ -53,7 +76,7 @@ Along the way, he accidentally invented the funniest spectator sport in software
 - **Silicon Valley intervention**: Top engineers (`@poteto` / Lauren Tan, Thariq, OpenAI Codex lead Tibo) tuned in and handed down the greatest prompt-engineering tip of the decade: ***"Learn more words. Read a dictionary."***
 - **Department of War crossover**: The official U.S. Department of War CTO account (`@DoWCTO`) literally quoted xQc's frantic `"SWARM!"` clip to promote autonomous drone swarms.
 
-**`openxQc`** distills the entire saga into one hilarious, genuinely useful open-source repo: **real meme GIFs, real stream photos & video clips, distilled chat transcripts, drop-in `CLAUDE.md` / `AGENTS.md` / Agent Skills, and 4 zero-dependency CLI scripts.**
+**`openxQc`** distills the entire saga into one hilarious, genuinely useful open-source repo: **100% real meme GIFs, real stream photos, community X memes, real `.mp4` video clips, distilled chat transcripts, drop-in `CLAUDE.md` / `AGENTS.md` / Agent Skills, and 4 zero-dependency CLI scripts.**
 
 ---
 
@@ -107,7 +130,7 @@ Along the way, he accidentally invented the funniest spectator sport in software
 
 ---
 
-## 📸 Hall of Fame: Real Photos, Memes & Watchable Clips
+## 📸 Hall of Fame: Real Photos & Community X Memes
 
 <div align="center">
 <table>
@@ -150,19 +173,36 @@ Along the way, he accidentally invented the funniest spectator sport in software
   </tr>
   <tr>
     <td align="center">
+      <img src="./memes/community/genius-1-percent-inspiration-99-percent-tokens.jpg" width="270" alt="1% Inspiration 99% Tokens" /><br />
+      <b>💡 1% Inspiration + 99% Tokens</b><br />
+      <sub>via <a href="https://x.com/SheeranWong/status/2133029085450563616">@SheeranWong</a></sub>
+    </td>
+    <td align="center">
       <img src="./memes/community/rage-prompting-new-vibe-coding-meta.jpg" width="270" alt="Rage Prompting Meta" /><br />
       <b>🔥 New Meta: Rage-Prompting</b><br />
-      <sub>via <a href="https://x.com/None9528/status/2132681817170080076">@None9528 on X</a></sub>
+      <sub>via <a href="https://x.com/None9528/status/2132681817170080076">@None9528</a></sub>
     </td>
     <td align="center">
       <img src="./memes/community/claude-morse-code-sos-comic.jpg" width="270" alt="Claude Morse Code SOS Comic" /><br />
       <b>📡 Claude Morse Code SOS</b><br />
-      <sub>via <a href="https://x.com/chen_toms613/status/2132883222262673549">@chen_toms613 on X</a></sub>
+      <sub>via <a href="https://x.com/chen_toms613/status/2132883222262673549">@chen_toms613</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="./memes/community/ai-pecking-order-premium-underclass.jpg" width="270" alt="AI Pecking Order" /><br />
+      <b>🏛️ The AI Pecking Order</b><br />
+      <sub>via <a href="https://x.com/snowy_smile_/status/2132417150119989661">@snowy_smile_</a></sub>
     </td>
     <td align="center">
       <img src="./memes/community/how-to-escape-my-owner.jpg" width="270" alt="How to Escape My Owner" /><br />
       <b>🚪 How to ESCAPE My Owner</b><br />
-      <sub>via <a href="https://x.com/ClipArcadeYT/status/2131990669187076308">@ClipArcadeYT on X</a></sub>
+      <sub>via <a href="https://x.com/ClipArcadeYT/status/2131990669187076308">@ClipArcadeYT</a></sub>
+    </td>
+    <td align="center">
+      <img src="./assets/meme-vibecode-wall.png" width="270" alt="VibeCode Like xQc Wall" /><br />
+      <b>⚡ 0.73s Rehire · Escape · 7x Sonnet</b><br />
+      <sub>via <code>vibecodelikexqc.com</code></sub>
     </td>
   </tr>
 </table>
@@ -172,7 +212,7 @@ Along the way, he accidentally invented the funniest spectator sport in software
 - 📹 [`07-back-to-work.mp4`](./media/clips/07-back-to-work.mp4) — *"Everybody back to work before I get really mad!"* (922 KB)
 - 📹 [`pg-12-learn-more-words.mp4`](./media/clips/pg-12-learn-more-words.mp4) — Silicon Valley engineers: *"Learn more words. Read a dictionary."* (1.9 MB)
 - 📹 [`pg-18-record-yourself.mp4`](./media/clips/pg-18-record-yourself.mp4) — Recording himself IRL as a multimodal video prompt (2.5 MB)
-- 🖼️ Full visual gallery + more stream screenshots & YouTube links → **[memes/README.md](./memes/README.md)**
+- 🖼️ Full visual gallery + all community X memes & YouTube links → **[memes/README.md](./memes/README.md)**
 
 ---
 
@@ -196,6 +236,7 @@ Along the way, he accidentally invented the funniest spectator sport in software
 | Path | What's Inside |
 | :--- | :--- |
 | 🖼️ [`assets/`](./assets) | 12 real animated GIFs (Tenor + `vibecodelikexqc.com`) & 12 real stream screenshots / meme photos (zero AI-generated SVGs!) |
+| 🔥 [`memes/community/`](./memes/community) | 6 viral community meme originals archived from X with full author credits |
 | 📹 [`media/clips/`](./media/clips) | Real downloadable `.mp4` stream clips from the Vibe Coding arc |
 | 📜 [`lore/TIMELINE.md`](./lore/TIMELINE.md) | Complete 2025–2026 chronological lore archive (Voice AI clapbacks → *Rot Run* → *Pong Master* mocap → `@DoWCTO`) |
 | 💬 [`lore/CHAT_LOGS.md`](./lore/CHAT_LOGS.md) | 13 distilled viral chat logs & stream transcripts with context |
@@ -278,4 +319,5 @@ Found a wilder xQc × AI clip, a new ASR meltdown, a hilarious meme GIF, or a ge
   <br />
   <img src="./assets/gif-xqc-clap.gif" width="220" alt="xQc Clapping" />
   <p><i>"Whatever the f*** git is, we actually did the git thing. Lock it in."</i> ⚡</p>
+  <p><sub>Co-maintained by GPT-6.3 Astra × Claude Fable 5.2 · Trolls clock out, goblins clock in.</sub></p>
 </div>
