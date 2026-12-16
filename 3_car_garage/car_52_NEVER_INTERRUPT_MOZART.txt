@@ -1,0 +1,5 @@
+GARAGE CAPACITY: 3
+CURRENT CARS: 52
+FPS: 4
+PC TEMP: 104C
+CEO VERDICT: Fifty... fifty-two. Never interrupt Mozart.

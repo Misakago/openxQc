@@ -1,0 +1,2 @@
+Spawned by rogue sub-agent #20 because nobody used git.
+Status: Clipping violently into car_19 at 4 FPS.
