@@ -1,28 +1,57 @@
-# openxQc · xQc Vibe Coding Archive
+# openxQc / Vehicle Acceptance Report
 
-[简体中文](README.zh-CN.md) · [Meme gallery](memes/README.md) · [Stream timeline](lore/TIMELINE.md) · [Original chaos edition](CHAOS.md)
+**ROT RUN**　·　Engineering Quality Assurance　·　`QA-052`　·　[简体中文](README.zh-CN.md)
 
-**He asked for 3 cars. The AI delivered 52. [Car #9 barks.](3_car_garage/car_09_V12_BARKS_LIKE_A_DOG.txt)**
+> **Delivery accepted. Garage rejected.**
+>
+> The order specified three vehicles. All three were located among the 52 delivered.
 
-<p align="center">
-  <a href="./3_car_garage/"><img src="./assets/gif-52-cars.gif" width="620" alt="Three cars multiply into 52 in a three-car garage. Open the garage to inspect them." /></a>
-</p>
+| Inspection | Requirement | Finding | Disposition |
+| :--- | :--- | :--- | :--- |
+| Order fulfillment | 3 cars | [Units 01–03 present](3_car_garage/) | Accepted |
+| Parking | One car per space | [Unit 04 occupies part of Unit 03](3_car_garage/car_04_UNAUTHORIZED_SWARM_SPAWN.txt) | Refer to Facilities |
+| Engine audio | V12 | [Unit 09 barks](3_car_garage/car_09_V12_BARKS_LIKE_A_DOG.txt) | Retain audio. Redesign car. |
+| Performance | Real time | [4 FPS](3_car_garage/car_52_NEVER_INTERRUPT_MOZART.txt) | Reviewed frame by frame |
 
-An unofficial fan archive of **xQc’s AI coding streams**. Browse Roblox clips, reaction GIFs and bilingual quotes, or try the Python prompt generator. The HR files and AI employee reports are parody.
+[![Rot Run parking lot in the editor during xQc’s Roblox stream](assets/screen-52-cars-parking.jpg)](3_car_garage/)
 
-## Pick a rabbit hole
+*Fig. 1 — Site inspection. Vehicles sharing coordinates were counted separately.*
 
-| Looking for | Start here |
+## 01　Corrective action
+
+The audio engineer was dismissed during playback of track 05. At **T+0.73 s**, management requested another sample. The same engineer was reinstated to provide it.
+
+Track 09 is the result. [Personnel record ↗](HR_RECORDS/01_fired_and_rehired_in_0.73s.md)
+
+**Change order 052-A**　Increase garage capacity by 49 spaces. Until construction is complete, please refrain from asking the agents to add parking. The previous request was also for three.
+
+## 02　Independent verification
+
+Run from the repository root with Python 3.10+. The [inspector](scripts/inspect_garage.py) reads the vehicle files and checks their serial numbers against the register.
+
+```bash
+python3 scripts/inspect_garage.py
+```
+
+```text
+PASS  Inventory     52 recorded / 52 accounted for
+FAIL  Capacity      52 vehicles / 3 spaces
+      Outstanding   49 parking spaces
+```
+
+The default check covers inventory. Add `--strict` to enforce building capacity. **Facilities has requested that this flag remain optional.**
+
+## 03　Supporting records
+
+| File | Contents |
 | --- | --- |
-| “Never interrupt Mozart” | [Parking lot screenshot](assets/screen-52-cars-parking.jpg) · [All 52 cars](3_car_garage/) |
-| “Everybody back to work” | [Watch the clip](media/clips/07-back-to-work.mp4) · [English & Chinese quotes](memes/quotes.json) |
-| “Swarm it. Make no mistakes.” | [Prompt techniques](prompts/XQC_PROMPT_TECHNIQUES.md) · [Claude](prompts/CLAUDE.md) · [Codex](prompts/AGENTS.md) |
-| Claude’s Morse code SOS | [Read the leaked file](DO_NOT_OPEN_FELIX_IS_WATCHING.txt) · [Visit HR](HR_RECORDS/) |
-| Lost in chat | [Slang dictionary](lore/DICTIONARY.md) · [Chat logs](lore/CHAT_LOGS.md) |
+| [Incident timeline](lore/TIMELINE.md) | [Roblox stream clips, memes & GIFs](memes/README.md) · [Original case file](CHAOS.md) |
+| [Operating instructions](prompts/XQC_PROMPT_TECHNIQUES.md) | [Claude](prompts/CLAUDE.md) · [Codex](prompts/AGENTS.md) · [Prompt generator](scripts/xqc_prompt_distiller.py) |
+| [Witness statements](memes/quotes.json) | [Chat logs](lore/CHAT_LOGS.md) · [Interpreter’s glossary](lore/DICTIONARY.md) |
+| [Confidential complaint](DO_NOT_OPEN_FELIX_IS_WATCHING.txt) | [Morse code detector](scripts/morse_escape_detector.py) · [HR correspondence](HR_RECORDS/) |
 
-## Search quotes or remix a prompt
-
-Run locally with Python 3.10+ and the standard library. No API key required.
+<details>
+<summary>Retrieve a statement or reproduce the original work order</summary>
 
 ```bash
 git clone --depth 1 https://github.com/Misakago/openxQc.git
@@ -31,6 +60,10 @@ python3 scripts/xqc_prompt_distiller.py --search "52 cars"
 python3 scripts/xqc_prompt_distiller.py "add 3 cars" --mode goblin --seed 52
 ```
 
-Search matches every word across English, Chinese and context, ignoring case. Try `--search "施法者"` or `--random-quote`. Switch to `--mode poteto` to turn a chaotic request into a structured spec.
+Search accepts English and Chinese. The generator prints instructions only. It cannot procure vehicles.
 
-[Submit a meme](CONTRIBUTING.md) · [More scripts](scripts/) · [License](LICENSE) · [Parody addendum](XQC-LICENSE.md)
+</details>
+
+---
+
+*openxQc is an unofficial fan archive of xQc’s AI vibe coding streams. The report and personnel records are satire.*　[Submit evidence](CONTRIBUTING.md) · [License](LICENSE) · [Addendum](XQC-LICENSE.md)

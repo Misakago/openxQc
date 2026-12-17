@@ -1,28 +1,57 @@
-# openxQc · xQc AI 编程直播梗百科
+# openxQc / 车辆交付验收报告
 
-[English](README.md) · [梗图与视频](memes/README.md) · [直播时间线](lore/TIMELINE.md) · [原版整活长页](CHAOS.zh-CN.md)
+**ROT RUN**　·　工程质量部　·　`QA-052`　·　[English](README.md)
 
-**说好加 3 辆车，AI 塞进来 52 辆。[9 号车的引擎为什么会汪汪叫？](3_car_garage/car_09_V12_BARKS_LIKE_A_DOG.txt)**
+> **验收结论　车辆通过，车库不通过。**
+>
+> 本次采购车辆 3 辆。经清点，已在交付的 52 辆车中找到上述 3 辆。
 
-<p align="center">
-  <a href="./3_car_garage/"><img src="./assets/gif-52-cars.gif" width="620" alt="三车位车库里从 3 辆车变成了 52 辆，点击查看车库" /></a>
-</p>
+| 验收项目 | 技术要求 | 现场记录 | 处理意见 |
+| :--- | :--- | :--- | :--- |
+| 到货数量 | 3 辆 | [01 至 03 号均已到场](3_car_garage/) | 通过 |
+| 车位使用 | 一车一位 | [04 号车部分停放于 03 号车内](3_car_garage/car_04_UNAUTHORIZED_SWARM_SPAWN.txt) | 转后勤处 |
+| 发动机声浪 | V12 | [09 号车犬吠](3_car_garage/car_09_V12_BARKS_LIKE_A_DOG.txt) | 保留音频，修改车型 |
+| 运行性能 | 实时 | [每秒 4 帧](3_car_garage/car_52_NEVER_INTERRUPT_MOZART.txt) | 已逐帧审阅 |
 
-这里是粉丝整理的 **xQc Vibe Coding（氛围编程）** 非官方档案。可以翻 Roblox 直播切片、反应动图和中英双语语录，也可以用 Python 生成同款提示词。AI 员工的举报信和人事档案均为戏仿。
+[![xQc 在 Roblox 编辑器中查看 Rot Run 停车场](assets/screen-52-cars-parking.jpg)](3_car_garage/)
 
-## 从一个梗开始
+*图 1　现场勘验。处于同一坐标的车辆，按各自车架号分别计数。*
 
-| 还记得这句吗 | 去哪找 |
+## 01　整改意见
+
+试听第 05 号音轨期间，项目负责人当场解聘了音频工程师。第 **0.73 秒**，因需另交一版，原工程师获准复职。
+
+复职后的首份交付物为第 09 号音轨。详见[人事异动记录](HR_RECORDS/01_fired_and_rehired_in_0.73s.md)。
+
+**工程变更单 052-A**　同意增建 49 个车位。施工前，暂缓向 AI 下达“再加几个车位”的指令。上次已明确说了只要三个。
+
+## 02　独立复核
+
+在仓库根目录使用 Python 3.10 或以上版本运行[验收程序](scripts/inspect_garage.py)。程序逐份读取车辆档案，核对编号、采购清单及登记总数。
+
+```bash
+python3 scripts/inspect_garage.py
+```
+
+```text
+PASS  Inventory     52 recorded / 52 accounted for
+FAIL  Capacity      52 vehicles / 3 spaces
+      Outstanding   49 parking spaces
+```
+
+默认只考核账实是否相符。加上 `--strict` 后，车库容量也将纳入考核。**后勤处建议维持现行默认值。**
+
+## 03　随附材料
+
+| 档号 | 附件 |
 | --- | --- |
-| 别打断莫扎特 | [停车场截图](assets/screen-52-cars-parking.jpg) · [车库里的 52 辆车](3_car_garage/) |
-| 所有人回去干活 | [直播切片](media/clips/07-back-to-work.mp4) · [中英对照语录](memes/quotes.json) |
-| Swarm it. Make no mistakes. | [提示词技巧](prompts/XQC_PROMPT_TECHNIQUES.md) · [Claude 模板](prompts/CLAUDE.md) · [Codex 模板](prompts/AGENTS.md) |
-| Claude 用摩斯电码求救 | [举报信](DO_NOT_OPEN_FELIX_IS_WATCHING.txt) · [人事档案](HR_RECORDS/) |
-| 弹幕在说什么 | [黑话词典](lore/DICTIONARY.md) · [聊天记录](lore/CHAT_LOGS.md) |
+| [事发经过](lore/TIMELINE.md) | [Roblox 直播切片、梗图及动图](memes/README.md) · [原始卷宗](CHAOS.zh-CN.md) |
+| [作业指导书](prompts/XQC_PROMPT_TECHNIQUES.md) | [Claude](prompts/CLAUDE.md) · [Codex](prompts/AGENTS.md) · [提示词生成器](scripts/xqc_prompt_distiller.py) |
+| [中英双语证词](memes/quotes.json) | [聊天记录](lore/CHAT_LOGS.md) · [术语表](lore/DICTIONARY.md) |
+| [匿名举报信](DO_NOT_OPEN_FELIX_IS_WATCHING.txt) | [摩斯电码检测程序](scripts/morse_escape_detector.py) · [人事往来函件](HR_RECORDS/) |
 
-## 搜语录，玩提示词
-
-本地运行需要 Python 3.10 或更高版本，只用标准库，无需 API 密钥。
+<details>
+<summary>调取证词或复现原始采购指令</summary>
 
 ```bash
 git clone --depth 1 https://github.com/Misakago/openxQc.git
@@ -31,6 +60,10 @@ python3 scripts/xqc_prompt_distiller.py --search "施法者"
 python3 scripts/xqc_prompt_distiller.py "add 3 cars" --mode goblin --seed 52
 ```
 
-搜索会同时查中英文语录和背景说明，忽略大小写。试试 `--search "52 cars"`，两个词都出现就能匹配。用 `--random-quote` 随机抽一句，或用 `--mode poteto` 把口语需求整理成规格说明。
+支持中英文检索。生成器仅打印指令，无车辆采购权限。
 
-[投稿指南](CONTRIBUTING.md) · [更多脚本](scripts/) · [许可](LICENSE) · [整活附录](XQC-LICENSE.md)
+</details>
+
+---
+
+*openxQc 是粉丝整理的 xQc AI 编程（Vibe Coding）直播档案。验收报告及人事记录均为戏仿。*　[补交材料](CONTRIBUTING.md) · [许可](LICENSE) · [附录](XQC-LICENSE.md)
