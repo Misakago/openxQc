@@ -2,6 +2,23 @@
 
 **ROT RUN**　·　Engineering Quality Assurance　·　`QA-052`　·　[简体中文](README.zh-CN.md)
 
+**[▶ Take over the garage](https://openxqc.pages.dev/?lang=en)** · [Department of Blame](https://openxqc.pages.dev/?lang=en#office) · [45 exhibits](https://openxqc.pages.dev/?lang=en#vault)
+
+<details>
+<summary>Authorize 49 tow trucks (projected reduction in parking violations: 100%)</summary>
+
+All trucks arrived. Exit blocked. We now have 101 vehicles.
+
+[Send 98 more](https://openxqc.pages.dev/?lang=en&fix=2) · [Roll back](https://openxqc.pages.dev/?lang=en&fix=1&roll=1)
+
+Each <code>--fix</code> dispatches another fleet. The simulation leaves the records untouched.
+
+```bash
+python3 scripts/inspect_garage.py --fix --fix --fix --rollback
+```
+
+</details>
+
 > **Delivery accepted. Garage rejected.**
 >
 > The order specified three vehicles. All three were located among the 52 delivered.

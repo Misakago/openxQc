@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>openxQc — 3 个车位，52 辆车 | xQc Vibe Coding Garage</title>
+  <meta
+    name="description"
+    content="xQc Vibe Coding 拖车模拟器。救救这个三车位车库。An unofficial xQc fan game. Three parking spaces. 52 cars. One barking V12."
+  />
+  <link rel="stylesheet" href="style.css" />
+  <header>
+    <strong><i>///</i> openxQc</strong>
+    <nav>
+      <button id="lang">EN</button
+      ><a href="https://github.com/Misakago/openxQc">GitHub ↗</a>
+    </nav>
+  </header>
+  <main>
+    <div class="jump">
+      <a href="#office" id="j1"></a><a href="#vault" id="j2"></a
+      ><a href="#quotes" id="j3"></a>
+    </div>
+    <div class="kicker">ROT RUN　 /　 GARAGE CONTROL　 <b>QA–052</b></div>
+    <h1 id="title">谁他妈又叫了拖车？</h1>
+    <p id="subtitle"></p>
+    <section>
+      <article>
+        <div class="bar">
+          <span><em>●</em> CAM 09　 /　 LIVE</span><span>4 FPS　▮▮▮▮</span>
+        </div>
+        <canvas
+          width="720"
+          height="432"
+          id="lot"
+          aria-label="Garage camera"
+        ></canvas>
+        <div class="bar"><span id="camera"></span><span id="round"></span></div>
+      </article>
+      <aside>
+        <div class="kicker" id="label"></div>
+        <div class="meter"><strong id="count"></strong> <small>/ 3</small></div>
+        <div class="hazard"></div>
+        <div id="status" role="status"></div>
+        <button id="fix"></button>
+        <div class="pair">
+          <button id="undo"></button><button id="dog"></button>
+        </div>
+      </aside>
+    </section>
+    <div class="actions">
+      <button id="reset"></button><button id="share"></button>
+    </div>
+    <h2 id="office"></h2>
+    <div id="cases" class="grid"></div>
+    <h2 id="quotes"></h2>
+    <div class="quote">
+      <div id="line"></div>
+      <button id="next"></button>
+    </div>
+    <h2 id="vault"></h2>
+    <div id="gallery" class="grid"></div>
+    <dialog id="modal">
+      <button id="close" aria-label="Close">✕</button>
+      <div id="media"></div>
+      <h2 id="subject"></h2>
+      <p id="result" role="status"></p>
+      <button id="decision"></button>
+    </dialog>
+    <footer>
+      openxQc　 /　 UNOFFICIAL FAN SIMULATOR　 ·　
+      <a href="https://github.com/Misakago/openxQc/tree/main/memes"
+        >MEME VAULT ↗</a
+      >
+    </footer>
+  </main>
+  <script src="data.js"></script>
+  <script src="garage.js"></script>
+</html>

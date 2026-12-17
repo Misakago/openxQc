@@ -2,6 +2,23 @@
 
 **ROT RUN**　·　工程质量部　·　`QA-052`　·　[English](README.md)
 
+**[▶ 在线接管车库](https://openxqc.pages.dev/)**　·　[跨部门甩锅中心](https://openxqc.pages.dev/#office)　·　[45 件呈堂证供](https://openxqc.pages.dev/#vault)
+
+<details>
+<summary>批准派遣 49 辆拖车（预计解决 100% 的违停问题）</summary>
+
+拖车均已到场。因出口堵塞，现有车辆 101 辆。
+
+[再派 98 辆](https://openxqc.pages.dev/?fix=2) · [紧急回滚](https://openxqc.pages.dev/?fix=1&roll=1)
+
+本地演练只读档案。每加一个 <code>--fix</code>，后勤处就再下单一次。
+
+```bash
+python3 scripts/inspect_garage.py --fix --fix --fix --rollback
+```
+
+</details>
+
 > **验收结论　车辆通过，车库不通过。**
 >
 > 本次采购车辆 3 辆。经清点，已在交付的 52 辆车中找到上述 3 辆。
