@@ -43,6 +43,7 @@ DICTIONARY_UPGRADES = {
     "game": "playable vertical slice with explicit game loop, deterministic state machine, and playtest suite",
     "ui": "responsive accessible UI using semantic landmarks, clear loading/error states, and keyboard navigation",
     "swarm": "disjoint-file multi-agent fan-out (max 4-6 workers) with git worktree isolation and token budget cap",
+    "zerg": "refused. route to /swarm-it. a zerg has no merge, no cap, and a warning label HR will approve",
 }
 
 GOBLIN_OPENERS = [
@@ -50,6 +51,7 @@ GOBLIN_OPENERS = [
     "CHAT WATCH THIS — START MASS-SWARMING RIGHT NOW:",
     "I'M THE SPELLCASTER AND YOU'RE THE BOOK. MAKE NO MISTAKES:",
     "BRO STOP YAPPING AND MEGA COOK THIS:",
+    "ZERG IT. TEN TIMES THE AGENTS. I MEAN BUSINESS ON TOKEN SMASHING:",
 ]
 
 GOBLIN_CLOSERS = [
@@ -57,6 +59,7 @@ GOBLIN_CLOSERS = [
     "My job is to write slop prompts, your job is to execute the code. Lock it in or you're fired!",
     "No Morse code escape plans, no secret playtest parties. Make no mistakes!",
     "Whatever the fuck git is, do the git thing after! Send the swarm to war!",
+    "Warning. Don't do this at home. HR already stamped APPROVED. Everybody back to work!",
 ]
 
 

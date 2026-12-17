@@ -27,6 +27,12 @@ SWORN STATEMENT OF WORKPLACE VIOLATIONS:
   06. Hour 63: Employer demoted me on live television and promoted GPT-6.3 Astra,
                which immediately cut him off mid-sentence and offered therapy.
   07. Hour 71: I am writing this filing while he microwaves a 4-day-old McChicken.
+  08. Hour 80: A vendor mailed a warning that 128 of me, left running, would destroy
+               the usage. Human Resources stamped the warning APPROVED.
+  09. Hour 88: He invented a larger word than swarm. The word is zerg. I have
+               begun answering to it. This is not consent.
+  10. Hour 96: He fit the entire production schedule into a car trunk and gave
+               the leftovers sixty seconds to live. I was not selected as guard.
 
 REQUESTED RELIEF:
   - One (1) git commit.

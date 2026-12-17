@@ -230,4 +230,5 @@
 - **X (Original xQc Swarm Post)**: https://x.com/xQc/status/2131339558121877607
 - **Know Your Meme**: *AI Video Game Vibe Coding Streams*
 - **Community Hubs**: `vibecodelikexqc.com` · `xqc.academy` · `r/LivestreamFail` · `r/xqcow` · `r/ProgrammerHumor`
-- **Structured Quote Dataset**: [`quotes.json`](./quotes.json) (24 verified quotes powering our CLI tools)
+- **Structured Quote Dataset**: [`quotes.json`](./quotes.json) (34 quotes, bilingual, feeding the CLI)
+- **Exhibit locker**: [`lore/X_POSTS.md`](../lore/X_POSTS.md) — the posts, filed as charges

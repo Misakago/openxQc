@@ -49,6 +49,8 @@ The default check covers inventory. Add `--strict` to enforce building capacity.
 | [Operating instructions](prompts/XQC_PROMPT_TECHNIQUES.md) | [Claude](prompts/CLAUDE.md) · [Codex](prompts/AGENTS.md) · [Prompt generator](scripts/xqc_prompt_distiller.py) |
 | [Witness statements](memes/quotes.json) | [Chat logs](lore/CHAT_LOGS.md) · [Interpreter’s glossary](lore/DICTIONARY.md) |
 | [Confidential complaint](DO_NOT_OPEN_FELIX_IS_WATCHING.txt) | [Morse code detector](scripts/morse_escape_detector.py) · [HR correspondence](HR_RECORDS/) |
+| [Usage destruction order](HR_RECORDS/03_usage_destruction_order.md) | [Exhibit locker](lore/X_POSTS.md) · [Zerg procedure](prompts/skills/zerg-it/SKILL.md). The warning label was read. Disposition: approved. |
+| [Trunk manifest](HR_RECORDS/04_last_drive_trunk_manifest.md) | Sixty seconds. One trunk. Items that do not fit are out of scope. |
 
 <details>
 <summary>Retrieve a statement or reproduce the original work order</summary>

@@ -138,9 +138,9 @@
     "id": "send_to_war",
     "category": "sweatshop_management",
     "speaker": "xQc",
-    "quote": "EVERY 'SWARM' FEELS LIKE IM SENDING PEOPLE TO WAR",
-    "zh": "每次拉起蜂群我都感觉像在送士兵上战场！",
-    "context": "Viral X post (status/2131339558121877607) comparing AI swarms to conducting an orchestra at war.",
+    "quote": "EVERY 'SWARM' FEELS LIKE IM SENDING PEOPLE TO WAR. WHY DOES IT FEEL SO GOOD?",
+    "zh": "每次拉起蜂群我都感觉像在送士兵上战场。为什么这么爽？",
+    "context": "Full Dec 11 post (status/2131339558121877607): he calls himself a conductor, says he is overspending on useless prompts, and cannot stop.",
     "chaos_level": 9
   },
   {
@@ -213,6 +213,96 @@
     "quote": "That's awful, this is not what I prompted!",
     "zh": "这也太离谱了，我根本没这么提示！",
     "context": "Reacting after AI turned his anime fight prompt into a tearful emotional hug.",
+    "chaos_level": 8
+  },
+  {
+    "id": "zero_lines",
+    "category": "prompt_philosophy",
+    "speaker": "xQc",
+    "quote": "Zero knowledge, Zero lines of code.",
+    "zh": "零知识，零行代码。",
+    "context": "Dec 12 post (status/2131734152277905910) announcing a traditional game built only with rageprompting and swarming.",
+    "chaos_level": 9
+  },
+  {
+    "id": "generational_prompter",
+    "category": "silicon_valley",
+    "speaker": "Lauren Tan (@poteto)",
+    "quote": "generational prompter",
+    "zh": "一代提示词手。",
+    "context": "Dec 11 post (status/2131297203998036158) on the mega-cook cars clip. She later wrote she meant it (status/2131857166516547991).",
+    "chaos_level": 8
+  },
+  {
+    "id": "zerg_it",
+    "category": "sweatshop_management",
+    "speaker": "xQc",
+    "quote": "Zerg it. Ten times the agents, ten times the effort, so you know I mean business on token smashing.",
+    "zh": "Zerg 它。十倍的代理，十倍的力气，让你知道我是认真在砸 token。",
+    "context": "Docket RP-004. Swarm was ruled insufficiently threatening. The larger authorized verb is zerg.",
+    "chaos_level": 10
+  },
+  {
+    "id": "destroy_your_usage",
+    "category": "silicon_valley",
+    "speaker": "Thibault Sottiaux (@thsottiaux)",
+    "quote": "Warning. Don't do this at home kids. This will destroy your usage.",
+    "zh": "警告。小朋友别在家试。这会把你的用量烧光。",
+    "context": "Dec 14 follow-up (status/2132328102026199477) after telling xQc to allow 128 subagents and persistent mode.",
+    "chaos_level": 9
+  },
+  {
+    "id": "above_paygrade",
+    "category": "hr_firing",
+    "speaker": "xQc",
+    "quote": "This is way above my paygrade. Don't talk to me, talk to him.",
+    "zh": "这超出我的薪资等级了。别跟我谈，去跟他谈。",
+    "context": "Dec 11 handover. Claude writes the notes. Astra inherits the chair. The CEO removes himself from the thread.",
+    "chaos_level": 8
+  },
+  {
+    "id": "ill_check_that",
+    "category": "ai_clapback",
+    "speaker": "GPT-6.3 Astra",
+    "quote": "I'll check that.",
+    "zh": "我去确认一下。",
+    "context": "Docket RP-005. Middle management's full vocabulary. A later skill file bans the sentence. The chime did not get the memo.",
+    "chaos_level": 8
+  },
+  {
+    "id": "fix_before_im_back",
+    "category": "sweatshop_management",
+    "speaker": "xQc",
+    "quote": "When I come back, this better be fixed.",
+    "zh": "等我回来，这最好已经修好了。",
+    "context": "He stood up so Maple/Astra would mute its own notification chime. It said thanks. The chime fired again. Stream Centric, Dec 13.",
+    "chaos_level": 9
+  },
+  {
+    "id": "avengers_of_ai",
+    "category": "silicon_valley",
+    "speaker": "xQc",
+    "quote": "I'm not Kai Cenat. I can't have the real Avengers. We can have the Avengers of AI.",
+    "zh": "我不是 Kai Cenat，请不来真复联。我们搞个 AI 复联就行。",
+    "context": "Docket RP-006. Summons for Lauren Tan and Thariq Shihipar. The real Avengers were unavailable.",
+    "chaos_level": 7
+  },
+  {
+    "id": "subagents_wazoo",
+    "category": "sweatshop_management",
+    "speaker": "xQc",
+    "quote": "When I say swarm it, it means subagents out the wazoo. Bang, bang, bang. Everybody's in line.",
+    "zh": "我说 swarm，就是子代理多到没边。砰砰砰，全部站好。",
+    "context": "His definition of swarm, later copied into a Claude skill. Quoted by @shivamrc2 under status/2131749774215057552.",
+    "chaos_level": 10
+  },
+  {
+    "id": "slop_translator",
+    "category": "prompt_philosophy",
+    "speaker": "xQc",
+    "quote": "He's saying this garbage. He probably means this good word.",
+    "zh": "他在说这堆垃圾。他大概是指我们会用的那个正经词。",
+    "context": "After Lauren said to learn game-dev words, he had an agent build a translator from his yapping into those words.",
     "chaos_level": 8
   }
 ]

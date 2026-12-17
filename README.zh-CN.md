@@ -49,6 +49,8 @@ FAIL  Capacity      52 vehicles / 3 spaces
 | [作业指导书](prompts/XQC_PROMPT_TECHNIQUES.md) | [Claude](prompts/CLAUDE.md) · [Codex](prompts/AGENTS.md) · [提示词生成器](scripts/xqc_prompt_distiller.py) |
 | [中英双语证词](memes/quotes.json) | [聊天记录](lore/CHAT_LOGS.md) · [术语表](lore/DICTIONARY.md) |
 | [匿名举报信](DO_NOT_OPEN_FELIX_IS_WATCHING.txt) | [摩斯电码检测程序](scripts/morse_escape_detector.py) · [人事往来函件](HR_RECORDS/) |
+| [用量销毁令](HR_RECORDS/03_usage_destruction_order.md) | [证物柜](lore/X_POSTS.md) · [Zerg 作业程序](prompts/skills/zerg-it/SKILL.md)。警告已宣读。处理意见：核准。 |
+| [后备箱盘点](HR_RECORDS/04_last_drive_trunk_manifest.md) | 六十秒。一个后备箱。装不下的，不在范围内。 |
 
 <details>
 <summary>调取证词或复现原始采购指令</summary>
