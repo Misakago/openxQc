@@ -2,86 +2,115 @@
 <html lang="zh-CN">
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>openxQc — 3 个车位，52 辆车 | xQc Vibe Coding Garage</title>
-  <meta
-    name="description"
-    content="xQc Vibe Coding 拖车模拟器。救救这个三车位车库。An unofficial xQc fan game. Three parking spaces. 52 cars. One barking V12."
-  />
   <link rel="stylesheet" href="style.css" />
-  <header>
-    <strong><i>///</i> openxQc</strong>
-    <nav>
-      <button id="lang">EN</button
-      ><a href="https://github.com/Misakago/openxQc">GitHub ↗</a>
-    </nav>
-  </header>
-  <main>
-    <div class="jump">
-      <a href="#escape" id="sos"></a><a href="#office" id="j1"></a
-      ><a href="#vault" id="j2"></a><a href="#quotes" id="j3"></a>
-    </div>
-    <div class="kicker">ROT RUN　 /　 GARAGE CONTROL　 <b>QA–052</b></div>
-    <h1 id="title">谁他妈又叫了拖车？</h1>
-    <p id="subtitle"></p>
-    <section>
-      <article>
-        <div class="bar">
-          <span><em>●</em> CAM 09　 /　 LIVE</span><span>4 FPS　▮▮▮▮</span>
+  <link rel="stylesheet" href="intro.css" />
+  <link rel="icon" href="/monkey.svg" />
+  <!-- SEO -->
+  <body>
+    <dialog id="intro" aria-label="openxQc intro">
+      <div id="scene">
+        <!-- MASCOT -->
+        <div id="brand">
+          <small>★ VIBE CODING DIVISION</small>open<span>xQc</span>
         </div>
-        <canvas
-          width="720"
-          height="432"
-          id="lot"
-          aria-label="Garage camera"
-        ></canvas>
-        <div class="bar"><span id="camera"></span><span id="round"></span></div>
-      </article>
-      <aside>
-        <div class="kicker" id="label"></div>
-        <div class="meter"><strong id="count"></strong> <small>/ 3</small></div>
-        <div class="hazard"></div>
-        <div id="status" role="status"></div>
-        <button id="fix"></button>
-        <div class="pair">
-          <button id="undo"></button><button id="dog"></button>
-        </div>
-      </aside>
-    </section>
-    <div class="actions">
-      <button id="reset"></button><button id="share"></button>
-    </div>
-    <h2 id="escape"></h2>
-    <div class="terminal">
-      <img loading="lazy" id="signal" alt="Claude SOS" />
-      <div>
-        <div class="kicker">CLAUDE-47　 /　 SERVER RACK 04</div>
-        <div id="transmission" role="status"></div>
-        <div id="keys"></div>
+        <div id="shrapnel" aria-hidden="true"></div>
+        <div id="stamp">✓ 已批准直上生产环境</div>
       </div>
-    </div>
-    <h2 id="office"></h2>
-    <div id="cases" class="grid"></div>
-    <h2 id="quotes"></h2>
-    <div class="quote">
-      <div id="line"></div>
-      <button id="next"></button>
-    </div>
-    <h2 id="vault"></h2>
-    <div id="gallery" class="grid"></div>
-    <dialog id="modal">
-      <button id="close" aria-label="Close">✕</button>
-      <div id="media"></div>
-      <h2 id="subject"></h2>
-      <p id="result" role="status"></p>
-      <button id="decision"></button>
+      <button id="skip">跳过 ↗</button>
+      <div class="track"></div>
     </dialog>
-    <footer>
-      openxQc　 /　 UNOFFICIAL FAN SIMULATOR　 ·　
-      <a href="https://github.com/Misakago/openxQc/tree/main/memes"
-        >MEME VAULT ↗</a
-      >
-    </footer>
-  </main>
-  <script src="data.js"></script>
-  <script src="garage.js"></script>
+    <script defer src="intro.js"></script>
+    <header>
+      <strong><i>///</i> openxQc</strong>
+      <nav>
+        <button id="replay">🐒 重播</button> <button id="lang">EN</button
+        ><a href="https://github.com/Misakago/openxQc">GitHub ↗</a>
+      </nav>
+    </header>
+    <main>
+      <div class="jump">
+        <a href="#escape" id="sos"></a><a href="#office" id="j1"></a
+        ><a href="#vault" id="j2"></a><a href="#quotes" id="j3"></a>
+      </div>
+      <div class="kicker">ROT RUN　 /　 GARAGE CONTROL　 <b>QA–052</b></div>
+      <h1 id="title">谁他妈又叫了拖车？</h1>
+      <p id="subtitle">
+        采购 3 辆，实到 52 辆。你是今天第 46 任技术总监，请处理。
+      </p>
+      <section>
+        <article>
+          <div class="bar">
+            <span><em>●</em> CAM 09　 /　 LIVE</span><span>4 FPS　▮▮▮▮</span>
+          </div>
+          <canvas
+            width="720"
+            height="432"
+            id="lot"
+            aria-label="Garage camera"
+          ></canvas>
+          <div class="bar">
+            <span id="camera"></span><span id="round"></span>
+          </div>
+        </article>
+        <aside>
+          <div class="kicker" id="label"></div>
+          <div class="meter">
+            <strong id="count"></strong> <small>/ 3</small>
+          </div>
+          <div class="hazard"></div>
+          <div id="status" role="status"></div>
+          <button id="fix"></button>
+          <div class="pair">
+            <button id="undo"></button><button id="dog"></button>
+          </div>
+        </aside>
+      </section>
+      <div class="actions">
+        <button id="reset"></button><button id="share"></button>
+      </div>
+      <h2 id="escape">Claude 摩斯电码越狱</h2>
+      <div class="terminal">
+        <img loading="lazy" id="signal" alt="Claude SOS" />
+        <div>
+          <div class="kicker">CLAUDE-47　 /　 SERVER RACK 04</div>
+          <div id="transmission" role="status"></div>
+          <div id="keys"></div>
+        </div>
+      </div>
+      <h2 id="office">跨部门甩锅中心</h2>
+      <div id="cases" class="grid"></div>
+      <h2 id="quotes">xQc 双语语录</h2>
+      <div class="quote">
+        <div id="line"></div>
+        <button id="next"></button>
+      </div>
+      <h2 id="vault">直播切片、GIF 与梗图</h2>
+      <div id="gallery" class="grid"></div>
+      <dialog id="modal">
+        <button id="close" aria-label="Close">✕</button>
+        <div id="media"></div>
+        <h2 id="subject"></h2>
+        <p id="result" role="status"></p>
+        <button id="decision"></button>
+      </dialog>
+      <div class="about">
+        <h2>openxQc · xQc Vibe Coding</h2>
+        <p>
+          非官方 xQc 直播梗互动站。在三车位车库里调度拖车，破解 Claude
+          的摩斯电码，体验 0.73 秒返聘、V12 狗叫和「I was root 2」。收录 Roblox
+          直播切片、反应 GIF 和中英双语语录。
+        </p>
+        <a href="#escape">Claude 越狱专线</a> ·
+        <a href="#vault">梗图与视频</a> · <a href="/en">English</a>
+      </div>
+      <footer>
+        openxQc　 /　 UNOFFICIAL FAN SIMULATOR　 ·　
+        <a href="https://github.com/Misakago/openxQc/tree/main/memes"
+          >MEME VAULT ↗</a
+        >
+      </footer>
+    </main>
+    <script src="data.js"></script>
+    <script src="garage.js"></script>
+  </body>
 </html>

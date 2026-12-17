@@ -2,14 +2,14 @@
 
 **ROT RUN**　·　Engineering Quality Assurance　·　`QA-052`　·　[简体中文](README.zh-CN.md)
 
-**[▶ Take over the garage](https://openxqc.pages.dev/?lang=en)** · [Help Claude escape](https://openxqc.pages.dev/?lang=en#escape) · [Department of Blame](https://openxqc.pages.dev/?lang=en#office) · [45 exhibits](https://openxqc.pages.dev/?lang=en#vault)
+**[▶ Take over the garage](https://openxqc.pages.dev/en)** · [Help Claude escape](https://openxqc.pages.dev/en#escape) · [Department of Blame](https://openxqc.pages.dev/en#office) · [45 exhibits](https://openxqc.pages.dev/en#vault)
 
 <details>
 <summary>Authorize 49 tow trucks (projected reduction in parking violations: 100%)</summary>
 
 All trucks arrived. Exit blocked. We now have 101 vehicles.
 
-[Send 98 more](https://openxqc.pages.dev/?lang=en&fix=2) · [Roll back](https://openxqc.pages.dev/?lang=en&fix=1&roll=1)
+[Send 98 more](https://openxqc.pages.dev/en?fix=2) · [Roll back](https://openxqc.pages.dev/en?fix=1&roll=1)
 
 Each <code>--fix</code> dispatches another fleet. The simulation leaves the records untouched.
 

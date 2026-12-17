@@ -1,0 +1,337 @@
+#intro {
+  position: fixed;
+  inset: 0;
+  z-index: 99;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  background: #d6ff2f;
+  color: #130e22;
+  overflow: hidden;
+  isolation: isolate;
+  cursor: pointer;
+}
+#intro[open] {
+  display: grid;
+  place-items: center;
+}
+#intro::before,
+#intro::after {
+  content: "";
+  position: absolute;
+  inset: -65%;
+  z-index: -2;
+  background: repeating-conic-gradient(
+    from 12deg,
+    #a7d800 0deg 4deg,
+    transparent 4.2deg 11deg,
+    #bce509 11.2deg 13deg,
+    transparent 13.2deg 20deg
+  );
+  animation: spin 30s linear infinite;
+}
+#intro::after {
+  inset: 0;
+  animation: none;
+  background: radial-gradient(#25162455 1.3px, transparent 1.6px) 0 0/7px 7px;
+  mask-image: radial-gradient(ellipse, transparent 25%, black);
+}
+#scene {
+  width: min(100vw, 185vh);
+  aspect-ratio: 1.86;
+  position: relative;
+  container-type: inline-size;
+  animation: slam 0.43s both;
+}
+.ape {
+  width: 59%;
+  position: absolute;
+  top: 1%;
+  left: 0;
+  overflow: visible;
+  filter: drop-shadow(0 10px #130e22);
+  animation: bounce 1.25s ease-in-out infinite;
+}
+#scarf,
+#head,
+#rifle,
+#flash {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+#head {
+  animation: nod 0.8s infinite alternate;
+}
+#scarf {
+  animation: wave 0.37s alternate infinite;
+  transform-origin: right;
+}
+#rifle {
+  animation: kick 0.38s ease-out infinite;
+  transform-origin: left;
+}
+#flash {
+  animation: blast 0.38s ease-out infinite;
+  transform-origin: left;
+}
+#brand {
+  position: absolute;
+  right: 4%;
+  top: 14%;
+  transform: rotate(-7deg) skew(-6deg);
+  font:
+    1000 14cqw/0.8 Arial,
+    sans-serif;
+  letter-spacing: -1.1cqw;
+  color: #fff9dc;
+  paint-order: stroke fill;
+  -webkit-text-stroke: 1.4cqw #130e22;
+  text-shadow: 0 1.2cqw #130e22;
+  animation: slam 0.48s 0.14s backwards;
+}
+#brand span {
+  display: block;
+  color: #ff444d;
+  font-size: 21cqw;
+  letter-spacing: -1.8cqw;
+}
+#brand small,
+#stamp {
+  display: block;
+  width: max-content;
+  background: #130e22;
+  color: #d6ff2f;
+  font: bold 1.55cqw monospace;
+  letter-spacing: 0.1em;
+  text-shadow: none;
+  -webkit-text-stroke: 0;
+  padding: 0.5em 1em;
+  margin: 0 0 1.2em 1em;
+}
+#stamp {
+  position: absolute;
+  bottom: 3%;
+  right: 7%;
+  transform: rotate(-5deg);
+  font-size: 2.1cqw;
+  color: #fff6bf;
+  box-shadow: 0.45em 0.45em #ff334e;
+  animation: slam 0.32s 1.35s backwards;
+}
+#skip {
+  position: absolute;
+  right: 4%;
+  top: 4%;
+  background: #130e22;
+  color: white;
+  border: none;
+  font: bold 14px monospace;
+  z-index: 4;
+}
+#intro .track {
+  position: absolute;
+  bottom: 0;
+  height: 9px;
+  background: #130e22;
+  left: 0;
+  width: 100%;
+  transform-origin: left;
+  animation: progress 4.5s linear both;
+}
+#replay {
+  background: var(--acid);
+  color: #161320;
+  border: 0;
+  font-size: 13px;
+  padding: 6px 10px;
+}
+#shrapnel {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: visible;
+}
+#shrapnel span {
+  position: absolute;
+  top: 50%;
+  left: 45%;
+  font: 1000 4.5cqw Arial;
+  animation: fly var(--life) var(--wait) infinite both;
+  will-change: transform;
+}
+#shrapnel .ticket {
+  font: bold 1.7cqw monospace;
+  padding: 0.3em;
+  background: #fff8d6;
+  border: 3px solid #130e22;
+  box-shadow: 4px 4px #130e22;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes slam {
+  0% {
+    scale: 1.9;
+    opacity: 0.3;
+  }
+  65% {
+    scale: 0.95;
+  }
+  85% {
+    scale: 1.03;
+  }
+  100% {
+    scale: 1;
+    opacity: 1;
+  }
+}
+@keyframes bounce {
+  50% {
+    translate: 0 -1.2%;
+  }
+}
+@keyframes nod {
+  to {
+    rotate: -6deg;
+    translate: 0 3%;
+  }
+}
+@keyframes wave {
+  to {
+    rotate: 9deg;
+  }
+}
+@keyframes kick {
+  0% {
+    translate: -2% -1%;
+    rotate: -3deg;
+  }
+  45%,
+  100% {
+    translate: 0 0;
+    rotate: 0deg;
+  }
+}
+@keyframes blast {
+  0% {
+    scale: 0.85;
+  }
+  25% {
+    scale: 1.32;
+  }
+  75%,
+  100% {
+    scale: 0.15;
+    opacity: 0;
+  }
+}
+@keyframes fly {
+  0% {
+    opacity: 0;
+    transform: scale(0.1);
+  }
+  10%,
+  78% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(var(--x), var(--y)) rotate(var(--r)) scale(1.5);
+  }
+}
+@keyframes progress {
+  from {
+    scale: 0 1;
+  }
+}
+#intro.exiting {
+  animation: out 0.26s both;
+}
+@keyframes out {
+  to {
+    clip-path: inset(50% 0);
+  }
+  from {
+    clip-path: inset(0);
+  }
+}
+@media (max-aspect-ratio: 1/1) {
+  #scene {
+    width: min(100vw, 61vh);
+    aspect-ratio: 0.62;
+  }
+  .ape {
+    width: 108%;
+    top: 34%;
+    left: -6%;
+  }
+  #brand {
+    top: 1%;
+    right: 11%;
+    font-size: 20cqw;
+  }
+  #brand span {
+    font-size: 29cqw;
+  }
+  #brand small {
+    font-size: 2.9cqw;
+    margin-bottom: 0.6em;
+  }
+  #stamp {
+    font-size: 4cqw;
+    bottom: 0;
+    right: 9%;
+  }
+  #shrapnel span {
+    font-size: 6cqw;
+    top: 54%;
+    left: 72%;
+  }
+  #shrapnel .ticket {
+    font-size: 3cqw;
+  }
+  #skip {
+    top: 1%;
+    right: 2%;
+    padding: 8px;
+  }
+}
+@media (max-width: 540px) {
+  header strong {
+    font-size: 20px;
+  }
+  header nav {
+    gap: 7px;
+  }
+  #replay {
+    font-size: 11px;
+    padding: 6px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #intro,
+  #intro *,
+  #intro:before {
+    animation: none !important;
+  }
+  #shrapnel {
+    display: none;
+  }
+}
+
+.about {
+  padding: 20px 0 32px;
+}
+.about a {
+  color: var(--acid);
+}
+body:has(#intro[open]) {
+  overflow: hidden;
+}

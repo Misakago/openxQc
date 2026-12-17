@@ -1,6 +1,6 @@
 const $ = (id) => document.getElementById(id),
   params = new URLSearchParams(location.search);
-let en = params.get("lang") === "en",
+let en = document.documentElement.lang === "en" || params.get("lang") === "en",
   n = Math.min(16, Math.max(0, parseInt(params.get("fix")) || 0)),
   eventId = "",
   rolled = params.has("roll");
@@ -227,17 +227,21 @@ $("reset").onclick = () => {
   render();
 };
 $("lang").onclick = () => {
-  en = !en;
-  render();
+  const target = new URL(location.href);
+  target.pathname = en ? "/" : "/en";
+  target.searchParams.delete("lang");
+  target.searchParams.set("fix", n);
+  if (rolled) target.searchParams.set("roll", "1");
+  else target.searchParams.delete("roll");
+  location.assign(target.href);
 };
 $("share").onclick = async () => {
   const link =
     location.origin +
-    location.pathname +
+    (en ? "/en" : "/") +
     "?fix=" +
     n +
-    (rolled ? "&roll=1" : "") +
-    (en ? "&lang=en" : "");
+    (rolled ? "&roll=1" : "");
   try {
     await navigator.clipboard.writeText(link);
     $("share").textContent = t(
