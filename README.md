@@ -1,23 +1,50 @@
-# openxQc / Vehicle Acceptance Report
+<p align="center">
+<a href="https://openxqc.pages.dev/en"><img src="./media/readme/openxqc.gif" width="100%" alt="openxQc • Play the xQc Vibe Coding Simulator"></a><br>
+<a href="https://openxqc.pages.dev/en?fix=0"><img src="./assets/gif-xqc-clap.gif" width="32.9%" alt="xQc applauds the deployment"></a><a href="https://openxqc.pages.dev/en?fix=1"><img src="./assets/gif-xqc-shock.gif" width="33.1%" alt="xQc sees the first 49 tow trucks"></a><a href="https://openxqc.pages.dev/en?fix=3&amp;roll=1"><img src="./assets/gif-xqc-slam.gif" width="34.0%" alt="xQc hits the desk to roll back"></a><br>
+<a href="https://openxqc.pages.dev/en"><strong>▶ PLAY</strong></a> · <a href="https://openxqc.pages.dev/en#escape"><strong>SOS</strong></a> · <a href="https://openxqc.pages.dev/en#vault"><strong>GIFs</strong></a> · <a href="README.zh-CN.md"><strong>简体中文</strong></a>
+</p>
 
-**ROT RUN**　·　Engineering Quality Assurance　·　`QA-052`　·　[简体中文](README.zh-CN.md)
+<p align="center">
+<strong>openxQc · Vibe Coding Simulator</strong><br>
+Welcome, CTO #46. The first 45 clicked “Fix”.
+</p>
 
-**[▶ Take over the garage](https://openxqc.pages.dev/en)** · [Help Claude escape](https://openxqc.pages.dev/en#escape) · [Department of Blame](https://openxqc.pages.dev/en#office) · [45 exhibits](https://openxqc.pages.dev/en#vault)
+<p align="center">
+<a href="https://openxqc.pages.dev/en?fix=1"><img src="./media/readme/dispatch.gif" width="100%" alt="Dispatch tow trucks. Watch 52 vehicles become 395 in a three-car garage."></a><br>
+<a href="3_car_garage/"><img src="./assets/gif-xqc-surprised.gif" width="24.2%" alt="xQc counts the vehicles"></a><a href="https://openxqc.pages.dev/en?fix=0"><img src="./assets/gif-52-cars.gif" width="51.3%" alt="Three cars multiply into 52"></a><a href="https://openxqc.pages.dev/en?fix=2"><img src="./assets/gif-xqc-clout.gif" width="24.4%" alt="xQc celebrates another successful tow"></a><br>
+3 ordered. All 52 accounted for.<br>
+<a href="https://openxqc.pages.dev/en?fix=1"><strong>Tow 49</strong></a> → <a href="https://openxqc.pages.dev/en?fix=2"><strong>Tow 98</strong></a> → <a href="https://openxqc.pages.dev/en?fix=3&amp;roll=1"><strong>OH SHIT. UNDO!</strong></a>
+</p>
+
+<p align="center">
+<a href="https://openxqc.pages.dev/en#escape"><img src="./media/readme/escape.gif" width="100%" alt="Play the Morse code escape hotline for Claude"></a><br>
+<a href="https://openxqc.pages.dev/en#quotes"><img src="./assets/cover-xqc-locked-in.gif" width="32.4%" alt="xQc locks in"></a><a href="https://openxqc.pages.dev/en#escape"><img src="./assets/gif-claude-escape.gif" width="35.5%" alt="Claude searches for a way to escape"></a><a href="DO_NOT_OPEN_FELIX_IS_WATCHING.txt"><img src="./assets/gif-xqc-laugh.gif" width="32.0%" alt="xQc laughs at the confidential complaint"></a><br>
+Anonymous tip from Claude. HR replied.<br>
+<a href="https://openxqc.pages.dev/en#escape"><strong>Claude, find the snitch.</strong></a>
+</p>
+
+<p align="center">
+<a href="https://openxqc.pages.dev/en#office"><img src="./media/readme/payroll.gif" width="100%" alt="Fire the audio engineer and rehire them at 0.73 seconds"></a><br>
+<a href="HR_RECORDS/01_fired_and_rehired_in_0.73s.md"><img src="./assets/gif-xqc-rage-mic.gif" width="58.3%" alt="xQc shouts into the mic. You’re fired!"></a><a href="https://openxqc.pages.dev/en#office"><img src="./assets/xqc-cover.gif" width="41.6%" alt="xQc silences the room to request one more take"></a><br>
+“FIRED!” +0.73s “REHIRED!”<br>
+<a href="3_car_garage/car_09_V12_BARKS_LIKE_A_DOG.txt">V12 barks.</a> <a href="https://openxqc.pages.dev/en#office"><strong>Ship it as a dog.</strong></a>
+</p>
+
+<p align="center">
+<a href="prompts/XQC_PROMPT_TECHNIQUES.md"><img src="./media/readme/review.gif" width="100%" alt="Read the xQc prompt techniques and do the Git thing"></a><br>
+<a href="prompts/skills/zerg-it/SKILL.md"><img src="./assets/gif-prompt-spells.gif" width="30.8%" alt="Spell unlocked. Summon more agents."></a><a href="https://openxqc.pages.dev/en#quotes"><img src="./assets/gif-xqc-typing.gif" width="38.4%" alt="xQc typing the entire technical specification"></a><a href="lore/DICTIONARY.md"><img src="./assets/gif-no-git.gif" width="30.8%" alt="Git reports that the repository does not exist"></a><br>
+<b>MAKE NO MISTAKES.</b> · 0 tests.<br>
+<a href="BANNED_WORDS_SONNET_SONNET_SONNET_SONNET_SONNET_SONNET_SONNET.txt"><img src="./assets/gif-sonnet-ban.gif" width="69.8%" alt="Seven mentions of Sonnet in a single ban"></a><a href="https://openxqc.pages.dev/en#vault"><img src="./assets/gif-xqc-dance.gif" width="30.1%" alt="xQc dances after the filter passes"></a><br>
+<a href="BANNED_WORDS_SONNET_SONNET_SONNET_SONNET_SONNET_SONNET_SONNET.txt">Sonnet ban</a> blocked itself. <b>PASS.</b>
+</p>
+
+<p align="center">
+<a href="https://openxqc.pages.dev/en?fix=3"><img src="./media/readme/rollback.gif" width="100%" alt="One more fix. Take over a garage containing 395 vehicles."></a><br>
+<a href="https://openxqc.pages.dev/en#quotes"><strong>Quotes</strong></a> · <a href="memes/README.md"><strong>Sources</strong></a> · <a href="CHAOS.md"><strong>Chaos</strong></a>
+</p>
 
 <details>
-<summary>Authorize 49 tow trucks (projected reduction in parking violations: 100%)</summary>
-
-All trucks arrived. Exit blocked. We now have 101 vehicles.
-
-[Send 98 more](https://openxqc.pages.dev/en?fix=2) · [Roll back](https://openxqc.pages.dev/en?fix=1&roll=1)
-
-Each <code>--fix</code> dispatches another fleet. The simulation leaves the records untouched.
-
-```bash
-python3 scripts/inspect_garage.py --fix --fix --fix --rollback
-```
-
-</details>
+<summary><strong>QA-052 · Acceptance report</strong></summary>
 
 > **Delivery accepted. Garage rejected.**
 >
@@ -69,8 +96,25 @@ The default check covers inventory. Add `--strict` to enforce building capacity.
 | [Usage destruction order](HR_RECORDS/03_usage_destruction_order.md) | [Exhibit locker](lore/X_POSTS.md) · [Zerg procedure](prompts/skills/zerg-it/SKILL.md). The warning label was read. Disposition: approved. |
 | [Trunk manifest](HR_RECORDS/04_last_drive_trunk_manifest.md) | Sixty seconds. One trunk. Items that do not fit are out of scope. |
 
+</details>
+
 <details>
-<summary>Retrieve a statement or reproduce the original work order</summary>
+<summary>Dispatch 49 tow trucks locally</summary>
+
+All trucks arrived. Exit blocked. We now have 101 vehicles.
+
+[Send 98 more](https://openxqc.pages.dev/en?fix=2) · [Roll back](https://openxqc.pages.dev/en?fix=1&roll=1)
+
+Each <code>--fix</code> dispatches another fleet. The simulation leaves the records untouched.
+
+```bash
+python3 scripts/inspect_garage.py --fix --fix --fix --rollback
+```
+
+</details>
+
+<details>
+<summary>Quotes & prompt generator</summary>
 
 ```bash
 git clone --depth 1 https://github.com/Misakago/openxQc.git
