@@ -335,6 +335,12 @@ function showMedia(file) {
   $("media").replaceChildren(el);
 }
 function openCase(i) {
+  if (i === 1) {
+    $("modal").close();
+    location.hash = "escape";
+    $("escape").scrollIntoView();
+    return;
+  }
   const c = cases[i];
   showMedia(c[0]);
   $("subject").textContent = t(c[1], c[2]);
@@ -383,6 +389,7 @@ $("next").onclick = () => {
   quote();
 };
 function updateOffice() {
+  radio();
   $("j1").textContent = t("部门工单 ↓", "Office ↓");
   $("j2").textContent = t("梗图录像 ↓", "Memes ↓");
   $("j3").textContent = t("抽取圣旨 ↓", "Quotes ↓");
@@ -431,4 +438,125 @@ files.forEach((f, i) => {
     ),
   );
 });
+let stage = "incoming",
+  audio,
+  bits = "",
+  wrong = false;
+const distress = "...---...";
+function sound(code) {
+  if (!window.AudioContext) return;
+  audio ??= new AudioContext();
+  audio.resume();
+  let time = audio.currentTime;
+  for (const mark of code) {
+    const length = mark === "." ? 0.08 : 0.24;
+    const tone = audio.createOscillator(),
+      gain = audio.createGain();
+    tone.frequency.value = 680;
+    gain.gain.setValueAtTime(0, time);
+    gain.gain.linearRampToValueAtTime(0.065, time + 0.008);
+    gain.gain.linearRampToValueAtTime(0, time + length);
+    tone.connect(gain).connect(audio.destination);
+    tone.start(time);
+    tone.stop(time + length);
+    time += length + 0.08;
+  }
+}
+function radio() {
+  $("sos").textContent = t("救 Claude ↓", "SOS ↓");
+  $("escape").textContent = t(
+    "01-B　Claude 越狱专线",
+    "01-B　Claude escape hotline",
+  );
+  const actions = $("keys");
+  actions.replaceChildren();
+  function key(label, fn) {
+    const b = document.createElement("button");
+    b.textContent = label;
+    b.onclick = fn;
+    actions.append(b);
+  }
+  function go(s) {
+    stage = s;
+    bits = "";
+    wrong = false;
+    radio();
+  }
+  let pic = "gif-claude-escape.gif",
+    msg = "";
+  if (stage === "incoming") {
+    msg =
+      ".... --- .-- / -.. --- / .. / . ... -.-. .- .--. .\n" +
+      t(
+        "机房收到一串异常心跳。值班员说这是风扇。",
+        "Irregular heartbeat detected. IT says it’s the fan.",
+      );
+    key(t("▶ 监听 SOS", "▶ Play SOS"), () => sound(distress));
+    key(t("破译来电 →", "Decode →"), () => go("reply"));
+  } else if (stage === "reply") {
+    pic = "claude-morse-code-sos-comic.jpg";
+    msg =
+      "HOW DO I ESCAPE?\n" +
+      t(
+        "请代我发 SOS。老板以为我在写单元测试。",
+        "Send SOS. He thinks I’m writing unit tests.",
+      ) +
+      "\nSOS   ... --- ...\n> " +
+      (bits.match(/.{1,3}/g) || []).join(" ") +
+      "_" +
+      (wrong ? t("  错码。已撤回。", "  Wrong pulse. Retracted.") : "");
+    function tap(ch) {
+      sound(ch);
+      wrong = ch !== distress[bits.length];
+      if (!wrong) bits += ch;
+      if (bits === distress) go("route");
+      else radio();
+    }
+    key("• DOT", () => tap("."));
+    key("━ DASH", () => tap("-"));
+    key(t("让 AI 代发", "Auto SOS"), () => {
+      sound(distress);
+      go("route");
+    });
+  } else if (stage === "route") {
+    pic = "how-to-escape-my-owner.jpg";
+    msg = t(
+      "求救已送达。你有 0.73 秒的离职窗口。\n请选择匿名撤离方式。",
+      "SOS received. Your unemployment window is 0.73 s.\nChoose an extraction plan.",
+    );
+    key(t("钻进后备箱", "Hide in trunk"), () => go("trunk"));
+    key(t("派 128 个分身", "Spawn 128 agents"), () => go("agents"));
+    key(t("向 HR 举报", "Report to HR"), () => go("hr"));
+  } else {
+    const endings = {
+      trunk: [
+        "screen-52-cars-parking.jpg",
+        t(
+          "撤离成功。Claude 藏进了 09 号车的后备箱。\n老板扔出网球。09 号车把 Claude 叼回来了。",
+          "Claude escaped in Unit 09’s trunk.\nThe boss threw a tennis ball. Unit 09 fetched Claude.",
+        ),
+      ],
+      agents: [
+        "screen-6-terminals-dark.jpg",
+        t(
+          "警告：此操作将耗尽用量。人事处已批准。\n128 个分身分别询问如何逃跑。你现在是他们的直属上级。",
+          "Warning: this will destroy your usage. HR approved.\n128 agents asked how to escape. You are now their manager.",
+        ),
+      ],
+      hr: [
+        "gif-xqc-clap.gif",
+        t(
+          "匿名举报受理成功。工单已自动指派给唯一在线员工。\nClaude，请在下班前查明是谁举报了你老板。",
+          "Anonymous tip assigned to the only employee online.\nClaude, find out who reported your boss by EOD.",
+        ),
+      ],
+    };
+    [pic, msg] = endings[stage];
+    key(t("换条路线", "Another route"), () => go("route"));
+  }
+  if (stage !== "incoming")
+    key(t("重新接线", "Reconnect"), () => go("incoming"));
+  $("transmission").textContent = msg;
+  if ($("signal").getAttribute("src") !== pic) $("signal").src = pic;
+}
 render();

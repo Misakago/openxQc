@@ -2,7 +2,7 @@
 
 **ROT RUN**　·　工程质量部　·　`QA-052`　·　[English](README.md)
 
-**[▶ 在线接管车库](https://openxqc.pages.dev/)**　·　[跨部门甩锅中心](https://openxqc.pages.dev/#office)　·　[45 件呈堂证供](https://openxqc.pages.dev/#vault)
+**[▶ 在线接管车库](https://openxqc.pages.dev/)**　·　[营救 Claude](https://openxqc.pages.dev/#escape)　·　[跨部门甩锅中心](https://openxqc.pages.dev/#office)　·　[45 件呈堂证供](https://openxqc.pages.dev/#vault)
 
 <details>
 <summary>批准派遣 49 辆拖车（预计解决 100% 的违停问题）</summary>
