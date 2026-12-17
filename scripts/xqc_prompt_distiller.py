@@ -125,12 +125,14 @@ def to_poteto_spec(prompt: str) -> str:
     return "\n".join(lines)
 
 
-def random_quote() -> str:
+def load_quotes() -> list[dict]:
     repo_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     quotes_path = os.path.join(repo_root, "memes", "quotes.json")
     with open(quotes_path, "r", encoding="utf-8") as f:
-        quotes = json.load(f)
-    q = random.choice(quotes)
+        return json.load(f)
+
+
+def format_quote(q: dict) -> str:
     return (
         f"[{q['category'].upper()} | Chaos {q['chaos_level']}/10]\n"
         f"{q['speaker']}: \"{q['quote']}\"\n"
@@ -145,15 +147,33 @@ def main() -> int:
     parser.add_argument("--mode", choices=["goblin", "poteto"], default="poteto", help="Translation mode")
     parser.add_argument("--asr-chaos", action="store_true", help="Inject xQc 340-WPM ASR glitches in goblin mode")
     parser.add_argument("--seed", type=int, default=None, help="Optional RNG seed for reproducible output")
-    parser.add_argument("--random-quote", action="store_true", help="Print a random xQc x AI quote")
+    lookup = parser.add_mutually_exclusive_group()
+    lookup.add_argument("--search", metavar="TERM", help="Search English and Chinese quotes and context")
+    lookup.add_argument("--random-quote", action="store_true", help="Print a random xQc x AI quote")
     args = parser.parse_args()
 
     if args.random_quote:
-        print(random_quote())
+        print(format_quote(random.choice(load_quotes())))
+        return 0
+
+    if args.search is not None:
+        terms = args.search.casefold().split()
+        if not terms:
+            parser.error("Search term cannot be blank")
+        matches = []
+        for quote in load_quotes():
+            fields = ("quote", "zh", "category", "speaker", "context", "id")
+            text = " ".join(quote[key] for key in fields).casefold()
+            if all(term in text for term in terms):
+                matches.append(format_quote(quote))
+        if not matches:
+            print("No matching quotes.", file=sys.stderr)
+            return 1
+        print("\n\n".join(matches))
         return 0
 
     if not args.prompt:
-        parser.error("Provide a prompt string or pass --random-quote")
+        parser.error("Provide a prompt string or pass --search TERM or --random-quote")
 
     if args.mode == "goblin":
         print(to_goblin(args.prompt, asr_chaos=args.asr_chaos, seed=args.seed))
