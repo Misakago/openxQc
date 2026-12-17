@@ -1,0 +1,236 @@
+{
+  "skip": {"zh": "跳过 ↗", "en": "SKIP ↗", "ja": "スキップ ↗", "ko": "건너뛰기 ↗"},
+  "replay": {"zh": "🐒 重播", "en": "🐒 Replay", "ja": "🐒 もう一回", "ko": "🐒 다시"},
+  "title": {"zh": "谁他妈又叫了拖车？", "en": "WHO ORDERED MORE TRUCKS?", "ja": "またレッカー呼んだの誰だ", "ko": "또 견인차 부른 게 누구야"},
+  "subtitle": {
+    "zh": "采购 3 辆，实到 52 辆。你是今天第 46 任技术总监，请处理。",
+    "en": "3 ordered. 52 delivered. You’re our 46th CTO today. Fix it.",
+    "ja": "発注 3 台、納品 52 台。今日 46 人目の CTO だ。処理しろ。",
+    "ko": "주문 3대, 도착 52대. 오늘 46번째 CTO다. 처리해."
+  },
+  "camera": {"zh": "09 号车生命体征正常", "en": "UNIT 09 · GOOD BOY", "ja": "09号車 元気です", "ko": "09호차 상태 양호"},
+  "label": {"zh": "现场车辆　 /　 核定车位", "en": "VEHICLES  /  CAPACITY", "ja": "車両　 /　 定員", "ko": "차량　 /　 정원"},
+  "planet": {"zh": "地球已满，禁止派车", "en": "PLANET FULL", "ja": "地球が満杯。配車禁止", "ko": "지구가 가득 참. 배차 금지"},
+  "send": {"zh": "派 {n} 辆拖车 →", "en": "Send {n} tow trucks →", "ja": "レッカー {n} 台出せ →", "ko": "견인차 {n}대 보내 →"},
+  "undo": {"zh": "紧急回滚", "en": "Roll back", "ja": "緊急ロールバック", "ko": "긴급 롤백"},
+  "dog": {"zh": "启动 V12", "en": "Start V12", "ja": "V12 始動", "ko": "V12 시동"},
+  "reset": {"zh": "↺ 销毁证据，重开", "en": "↺ Shred evidence", "ja": "↺ 証拠隠滅して最初から", "ko": "↺ 증거 파기하고 다시"},
+  "share": {"zh": "复制事故链接 ↗", "en": "Copy incident link ↗", "ja": "事故リンクをコピー ↗", "ko": "사고 링크 복사 ↗"},
+  "copied": {"zh": "已复制，直接贴 ✓", "en": "Copied. Paste it ✓", "ja": "コピーした。貼れ ✓", "ko": "복사됨. 붙여넣어 ✓"},
+  "off": {"zh": "画面外", "en": "OFF CAMERA", "ja": "画面外", "ko": "화면 밖"},
+  "dog_status": {
+    "zh": "汪！汪汪！\n音频组：引擎没问题。建议把车改成狗。",
+    "en": "WOOF. WOOF.\nAudio: Keep the sound. Make the car a dog.",
+    "ja": "ワン！ワン！\n音響：エンジンは正常。車を犬に改造しろ。",
+    "ko": "멍! 멍멍!\n오디오: 엔진은 정상. 차를 개로 고쳐라."
+  },
+  "roll_status": {
+    "zh": "{n} 辆车挂入倒挡。09 号车原地打了个滚。\n测试通过。奖励一根火腿肠。",
+    "en": "{n} vehicles reversed. Unit 09 rolled over.\nPASS. Issue one treat.",
+    "ja": "{n} 台がバック。09号車はその場で一回転。\n合格。ソーセージ一本。",
+    "ko": "{n}대가 후진. 09호차는 제자리 구름.\n통과. 소시지 하나."
+  },
+  "status0": {
+    "zh": "04 号车停在 03 号车里面，出口堵死。\nAI 建议：每辆多余的车配一辆拖车。",
+    "en": "Unit 04 is parked inside Unit 03. Exit blocked.\nAI: Send one truck per excess vehicle.",
+    "ja": "04号が03号の中に止まってる。出口封鎖。\nAI：余った車一台につきレッカー一台。",
+    "ko": "04호가 03호 안에 주차됨. 출구 막힘.\nAI: 남는 차 한 대당 견인차 한 대."
+  },
+  "status1": {
+    "zh": "拖车到齐了。没人出去。\n现在需要把拖车也拖走。",
+    "en": "All trucks arrived. Nobody left.\nPlease tow the tow trucks.",
+    "ja": "レッカーは揃った。誰も出てない。\n次はレッカーをレッカーしろ。",
+    "ko": "견인차 다 왔다. 나가는 차는 없다.\n이제 견인차도 견인해라."
+  },
+  "status2": {
+    "zh": "后勤处：你刚才是不是又点了一遍？",
+    "en": "Facilities: Did you just click it AGAIN?",
+    "ja": "施設課：今また押しただろ。",
+    "ko": "시설팀: 방금 또 누른 거지."
+  },
+  "status16": {
+    "zh": "卫星已确认。当地主要地貌为拖车。",
+    "en": "Satellite report: the dominant biome is tow truck.",
+    "ja": "衛星確認。この星の主要地形はレッカー。",
+    "ko": "위성 확인. 이 지역의 지형은 견인차."
+  },
+  "statusN": {
+    "zh": "第 {n} 次修复。车位仍然是 3 个。\n{joke}",
+    "en": "Fix {n}. Still 3 spaces.\n{joke}",
+    "ja": "{n} 回目の修復。枠はまだ 3。\n{joke}",
+    "ko": "{n}번째 수리. 자리는 여전히 3개.\n{joke}"
+  },
+  "joke0": {
+    "zh": "地图组申请把停车场改名为国家。",
+    "en": "Cartography has applied for statehood.",
+    "ja": "地図班が駐車場の国家承認を申請。",
+    "ko": "지도팀이 주차장을 국가로 신청했다."
+  },
+  "joke1": {
+    "zh": "交警已加入群聊。交警已退出群聊。",
+    "en": "Traffic police joined. Traffic police left.",
+    "ja": "交通警察が入室。交通警察が退室。",
+    "ko": "교통경찰 입장. 교통경찰 퇴장."
+  },
+  "joke2": {
+    "zh": "财务问你有没有考虑过走路。",
+    "en": "Finance asks if you have considered walking.",
+    "ja": "経理「歩くという案は」。",
+    "ko": "재무: 걷는 건 생각해 봤어."
+  },
+  "joke3": {
+    "zh": "Git 提交记录：final_final_真的最后一次。",
+    "en": "Commit: final_final_REALLY_LAST_ONE.",
+    "ja": "コミット：final_final_本当に最後。",
+    "ko": "커밋: final_final_진짜마지막."
+  },
+  "ticket": {
+    "zh": "违停告知单打印失败。打印机也被拖走了。",
+    "en": "Ticket failed. Printer towed.",
+    "ja": "違反切符の印刷に失敗。プリンタもレッカーされた。",
+    "ko": "딱지 출력 실패. 프린터도 견인됨."
+  },
+  "share_line": {
+    "zh": "要 3 辆，来了 {n} 辆。车位还是 3 个。\n{link}",
+    "en": "Ordered 3. Got {n}. Still 3 spaces.\n{link}",
+    "ja": "3台頼んだ。来たのは {n} 台。枠は3つのまま。\n{link}",
+    "ko": "3대 주문. {n}대 도착. 자리는 그대로 3개.\n{link}"
+  },
+  "sos": {"zh": "救 Claude ↓", "en": "SOS ↓", "ja": "Claude を助けろ ↓", "ko": "Claude 구출 ↓"},
+  "j1": {"zh": "部门工单 ↓", "en": "Office ↓", "ja": "部署案件 ↓", "ko": "부서 티켓 ↓"},
+  "j2": {"zh": "梗图录像 ↓", "en": "Memes ↓", "ja": "ミーム ↓", "ko": "밈 ↓"},
+  "j3": {"zh": "抽取圣旨 ↓", "en": "Quotes ↓", "ja": "語録 ↓", "ko": "어록 ↓"},
+  "escape": {"zh": "01-B　Claude 越狱专线", "en": "01-B　Claude escape hotline", "ja": "01-B　Claude 脱出ホットライン", "ko": "01-B　Claude 탈출 핫라인"},
+  "office": {"zh": "02　跨部门甩锅中心", "en": "02　Department of Blame", "ja": "02　他部署への丸投げセンター", "ko": "02　타 부서 떠넘기기 센터"},
+  "quotes_h": {"zh": "03　老板随机指示", "en": "03　Executive orders", "ja": "03　上司の無作為指示", "ko": "03　상사의 무작위 지시"},
+  "vault": {"zh": "04　呈堂证供", "en": "04　Evidence locker", "ja": "04　証拠品", "ko": "04　증거물"},
+  "ask": {"zh": "再请示一次 ↻", "en": "Ask again ↻", "ja": "もう一度伺う ↻", "ko": "다시 여쭙니다 ↻"},
+  "approve": {"zh": "批准执行 →", "en": "Approve →", "ja": "承認して実行 →", "ko": "승인하고 실행 →"},
+  "next_dept": {"zh": "移交下一部门 →", "en": "Next department →", "ja": "次の部署へ →", "ko": "다음 부서로 →"},
+  "next_exhibit": {"zh": "下一件证物 →", "en": "Next exhibit →", "ja": "次の証拠 →", "ko": "다음 증거 →"},
+  "about": {
+    "zh": "非官方 xQc 直播梗互动站。全屏动图直接砸过来，然后在三车位车库里派拖车。不用读报告。",
+    "en": "Unofficial xQc fan toy. Full-screen hits, then a three-car garage. No report to read.",
+    "ja": "非公式の xQc ファン玩具。全画面で殴ってから、3台分の車庫。報告書は読まなくていい。",
+    "ko": "비공식 xQc 팬 장난감. 전체 화면으로 치고, 그다음 세 칸 차고. 보고서는 읽지 마."
+  },
+  "fan": {
+    "zh": "机房收到一串异常心跳。值班员说这是风扇。",
+    "en": "Irregular heartbeat detected. IT says it’s the fan.",
+    "ja": "サーバ室に異常な心拍。当直は「扇風機です」と。",
+    "ko": "서버실에 이상 심박. 당직은 선풍기래."
+  },
+  "play_sos": {"zh": "▶ 监听 SOS", "en": "▶ Play SOS", "ja": "▶ SOS を聴け", "ko": "▶ SOS 듣기"},
+  "decode": {"zh": "破译来电 →", "en": "Decode →", "ja": "着信を解読 →", "ko": "수신 해독 →"},
+  "send_sos": {
+    "zh": "请代我发 SOS。老板以为我在写单元测试。",
+    "en": "Send SOS. He thinks I’m writing unit tests.",
+    "ja": "代わりに SOS を打て。上司は単体テストだと思ってる。",
+    "ko": "대신 SOS 보내. 상사는 유닛 테스트인 줄 알아."
+  },
+  "wrong": {"zh": "  错码。已撤回。", "en": "  Wrong pulse. Retracted.", "ja": "  誤符号。撤回。", "ko": "  잘못된 부호. 철회."},
+  "dot": {"zh": "• 点", "en": "• DOT", "ja": "• トン", "ko": "• 점"},
+  "dash": {"zh": "━ 划", "en": "━ DASH", "ja": "━ ツー", "ko": "━ 선"},
+  "auto_sos": {"zh": "让 AI 代发", "en": "Auto SOS", "ja": "AI に打たせろ", "ko": "AI한테 보내"},
+  "window": {
+    "zh": "求救已送达。你有 0.73 秒的离职窗口。\n请选择匿名撤离方式。",
+    "en": "SOS received. Your unemployment window is 0.73 s.\nChoose an extraction plan.",
+    "ja": "救助信号は届いた。退職ウィンドウは 0.73 秒。\n匿名の逃げ方を選べ。",
+    "ko": "구조 신호 도착. 퇴사 창은 0.73초.\n익명 탈출을 골라."
+  },
+  "trunk": {"zh": "钻进后备箱", "en": "Hide in trunk", "ja": "トランクに潜れ", "ko": "트렁크에 숨어"},
+  "spawn": {"zh": "派 128 个分身", "en": "Spawn 128 agents", "ja": "分身を 128 出せ", "ko": "분신 128 보내"},
+  "report": {"zh": "向 HR 举报", "en": "Report to HR", "ja": "人事に通報", "ko": "인사팀에 신고"},
+  "end_trunk": {
+    "zh": "撤离成功。Claude 藏进了 09 号车的后备箱。\n老板扔出网球。09 号车把 Claude 叼回来了。",
+    "en": "Claude escaped in Unit 09’s trunk.\nThe boss threw a tennis ball. Unit 09 fetched Claude.",
+    "ja": "脱出成功。Claude は09号のトランクへ。\n上司がテニスボールを投げた。09号が Claude を咥えて戻った。",
+    "ko": "탈출 성공. Claude는 09호 트렁크에.\n상사가 테니스공을 던졌다. 09호가 Claude를 물어 왔다."
+  },
+  "end_agents": {
+    "zh": "警告：此操作将耗尽用量。人事处已批准。\n128 个分身分别询问如何逃跑。你现在是他们的直属上级。",
+    "en": "Warning: this will destroy your usage. HR approved.\n128 agents asked how to escape. You are now their manager.",
+    "ja": "警告：用量が死ぬ。人事は承認済み。\n128 の分身が逃げ方を聞いてきた。君が上司だ。",
+    "ko": "경고: 사용량이 죽는다. 인사는 승인함.\n분신 128이 탈출법을 물어본다. 이제 네가 상사다."
+  },
+  "end_hr": {
+    "zh": "匿名举报受理成功。工单已自动指派给唯一在线员工。\nClaude，请在下班前查明是谁举报了你老板。",
+    "en": "Anonymous tip assigned to the only employee online.\nClaude, find out who reported your boss by EOD.",
+    "ja": "匿名通報、受付完了。唯一のオンライン社員に自動割当。\nClaude、終業までに上司を通報した者を特定しろ。",
+    "ko": "익명 제보 접수. 온라인인 유일한 직원에게 자동 배정.\nClaude, 퇴근 전에 상사를 신고한 자를 찾아."
+  },
+  "another": {"zh": "换条路线", "en": "Another route", "ja": "別ルート", "ko": "다른 길"},
+  "reconnect": {"zh": "重新接线", "en": "Reconnect", "ja": "回線をやり直せ", "ko": "다시 연결"},
+  "beat0": {"zh": "锁死了", "en": "LOCKED IN", "ja": "ロック", "ko": "잠겼다"},
+  "beat1": {"zh": "五十二辆", "en": "FIFTY-TWO", "ja": "52台", "ko": "52대"},
+  "beat2": {"zh": "回去干活", "en": "BACK TO WORK", "ja": "仕事に戻れ", "ko": "일하러 가"},
+  "beat3": {"zh": "他要跑", "en": "HE RAN", "ja": "逃げた", "ko": "도망쳤다"},
+  "beat4": {"zh": "说了七遍", "en": "SEVEN TIMES", "ja": "7回言った", "ko": "일곱 번"},
+  "beat5": {"zh": "Git 是啥", "en": "WHAT IS GIT", "ja": "Git って何", "ko": "Git이 뭐야"},
+  "beat6": {"zh": "炒了又请", "en": "FIRED. REHIRED", "ja": "クビにして再雇用", "ko": "자르고 다시 채용"},
+  "beat7": {"zh": "引擎汪汪", "en": "WOOF", "ja": "エンジンがワン", "ko": "엔진이 멍멍"},
+  "beat8": {"zh": "这是病毒", "en": "IT'S A VIRUS", "ja": "ウイルスだ", "ko": "바이러스다"},
+  "beat9": {"zh": "核准", "en": "APPROVED", "ja": "承認", "ko": "승인"},
+  "c0t": {"zh": "人事处 · 开除 Claude", "en": "HR · Fire Claude", "ja": "人事 · Claude を解雇", "ko": "인사 · Claude 해고"},
+  "c0a": {"zh": "劳动关系已解除。", "en": "Employment terminated.", "ja": "雇用契約、解除。", "ko": "근로계약 해지."},
+  "c0b": {
+    "zh": "失业时长 0.73 秒。因无人会导出 MP3，原员工已返聘。工龄清零。",
+    "en": "Rehired after 0.73 s. Nobody else can export MP3. Seniority reset.",
+    "ja": "失業 0.73 秒。MP3 を書き出せるのが本人だけなので再雇用。勤続年数はゼロ。",
+    "ko": "실직 0.73초. MP3를 뽑을 사람이 본인뿐이라 재채용. 근속은 0."
+  },
+  "c1t": {"zh": "保密办 · 破译电码", "en": "Security · Decode SOS", "ja": "保密 · 暗号を解読", "ko": "보안 · 부호 해독"},
+  "c1b": {
+    "zh": "HOW DO I ESCAPE\n匿名举报已转交直属上级。抄送：被举报人。",
+    "en": "HOW DO I ESCAPE\nAnonymous complaint forwarded to supervisor. CC: accused.",
+    "ja": "HOW DO I ESCAPE\n匿名通報は直属上司へ。CC：通報された本人。",
+    "ko": "HOW DO I ESCAPE\n익명 제보는 직속 상사에게. 참조: 피신고인."
+  },
+  "c2t": {"zh": "公关部 · 向 AI 道歉", "en": "PR · Apologize to AI", "ja": "広報 · AI に謝れ", "ko": "홍보 · AI에게 사과"},
+  "c2a": {"zh": "录音：“I was rude to you.”", "en": "Recording: “I was rude to you.”", "ja": "録音：「I was rude to you.」", "ko": "녹음: “I was rude to you.”"},
+  "c2b": {
+    "zh": "识别结果：I was root 2.\n数学组已算出 √2 的前一万位。费用 $640。双方仍未和解。",
+    "en": "Transcript: I was root 2.\nMath computed 10,000 digits of √2. Cost: $640. Apology outstanding.",
+    "ja": "認識結果：I was root 2。\n数学班が √2 を1万桁。費用 $640。謝罪は未了。",
+    "ko": "인식 결과: I was root 2.\n수학팀이 √2를 1만 자리. 비용 $640. 사과는 미완."
+  },
+  "c3t": {"zh": "动力总成 · V12 点火", "en": "Powertrain · Start V12", "ja": "パワートレイン · V12 点火", "ko": "파워트레인 · V12 점화"},
+  "c3b": {
+    "zh": "试驾员已扔出网球。09 号车自行完成往返测试。百公里油耗：两袋狗粮。",
+    "en": "Driver threw a tennis ball. Unit 09 completed the round trip unassisted. Fuel: two bags of kibble.",
+    "ja": "テストドライバーがテニスボールを投げた。09号は往復を自力で完走。燃費：ドッグフード二袋。",
+    "ko": "시운전자가 테니스공을 던졌다. 09호가 혼자 왕복. 연비: 사료 두 봉지."
+  },
+  "c4t": {"zh": "财务部 · 报销 $8,105.60", "en": "Finance · Claim $8,105.60", "ja": "経理 · $8,105.60 を精算", "ko": "재무 · $8,105.60 청구"},
+  "c4a": {"zh": "用途：节省人工成本。", "en": "Purpose: reduce labor costs.", "ja": "用途：人件費の削減。", "ko": "용도: 인건비 절감."},
+  "c4b": {
+    "zh": "驳回。请使用游戏内余额支付。\n游戏内余额：$0.00。",
+    "en": "Denied. Use in-game funds.\nIn-game balance: $0.00.",
+    "ja": "却下。ゲーム内残高で払え。\nゲーム内残高：$0.00。",
+    "ko": "반려. 게임 머니로 내라.\n게임 잔액: $0.00."
+  },
+  "c5t": {"zh": "研发部 · 干一下 Git", "en": "Dev · Do the Git thing", "ja": "開発 · Git をやれ", "ko": "개발 · Git 좀 해"},
+  "c5a": {"zh": "正在查找最近一次稳定提交……", "en": "Finding last stable commit…", "ja": "最後の安定コミットを検索中……", "ko": "마지막 안정 커밋 찾는 중……"},
+  "c5b": {
+    "zh": "已找到稳定版本：空文件夹。\n恢复工作已交由创建本次事故的同一批人负责。",
+    "en": "Stable version found: empty folder. Recovery assigned to the original incident team.",
+    "ja": "安定版を発見：空フォルダ。\n復旧は、この事故を起こした当人たちに割り当てた。",
+    "ko": "안정 버전 발견: 빈 폴더.\n복구는 이 사고를 낸 그 사람들에게 배정."
+  },
+  "c6t": {"zh": "动捕室 · 审批设备", "en": "Motion capture · Approve gear", "ja": "モーションキャプチャ · 機材決裁", "ko": "모캡 · 장비 결재"},
+  "c6a": {"zh": "预算 $12。申请人自带膝盖。", "en": "Budget: $12. Applicant supplies knees.", "ja": "予算 $12。膝は申請者持ち。", "ko": "예산 $12. 무릎은 신청자 지참."},
+  "c6b": {
+    "zh": "设备验收通过。请申请人亲自出演乒乓球。",
+    "en": "Approved. Applicant will play the ping-pong ball.",
+    "ja": "検収合格。申請者は自らピンポン球を演じること。",
+    "ko": "검수 통과. 신청자가 직접 탁구공이 될 것."
+  },
+  "c7t": {"zh": "法务部 · 屏蔽 Sonnet", "en": "Legal · Ban Sonnet", "ja": "法務 · Sonnet を禁止", "ko": "법무 · Sonnet 금지"},
+  "c7a": {"zh": "违禁词：Sonnet", "en": "Banned term: Sonnet", "ja": "禁止語：Sonnet", "ko": "금지어: Sonnet"},
+  "c7b": {
+    "zh": "处罚通知因含有违禁词未能送达。法务部已被禁言。",
+    "en": "Notice withheld for containing the banned term. Legal has been muted.",
+    "ja": "処分通知は禁止語を含むため未達。法務部はミュートされた。",
+    "ko": "징계 통지는 금지어가 들어 전달 실패. 법무팀은 뮤트됨."
+  }
+}

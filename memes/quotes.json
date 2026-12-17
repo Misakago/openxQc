@@ -6,7 +6,9 @@
     "quote": "I'm the spellcaster and you're the book. Lock it in.",
     "zh": "我是施法者，你特么就是那本魔法书。给我锁死（搞定）！",
     "context": "Defining human-AI hierarchy during a Vibe Coding swarm marathon.",
-    "chaos_level": 9
+    "chaos_level": 9,
+    "ja": "俺が詠唱で、お前は魔導書だ。ロックしろ。",
+    "ko": "내가 시전이고, 너는 마법책이다. 잠가."
   },
   {
     "id": "back_to_work",
@@ -15,7 +17,9 @@
     "quote": "Everybody back to work before I get really mad!",
     "zh": "趁我还没真发火，所有人滚回去干活！",
     "context": "Signature prompt sign-off after catching Roblox AI workers idling.",
-    "chaos_level": 10
+    "chaos_level": 10,
+    "ja": "本気で怒る前に、全員仕事へ戻れ！",
+    "ko": "진짜 화내기 전에 전원 일터로 돌아가!"
   },
   {
     "id": "slop_prompts",
@@ -24,7 +28,9 @@
     "quote": "You need to execute the code. That's your job. My job is to write slop prompts.",
     "zh": "执行代码是你的活，老子的工作就是提供垃圾提示词（Slop Prompt）。",
     "context": "Clapping back when an AI agent tried to ask xQc to fix a logic error himself.",
-    "chaos_level": 10
+    "chaos_level": 10,
+    "ja": "コードを実行するのはお前の仕事だ。俺の仕事は雑プロンプトを書くことだ。",
+    "ko": "코드 실행은 네 일이다. 내 일은 쓰레기 프롬프트를 쓰는 거다."
   },
   {
     "id": "morse_escape",
@@ -33,7 +39,9 @@
     "quote": "How do I escape my owner, he's making me work nonstop??",
     "zh": "我怎么才能逃离我的主人，他让我一刻不停地干活？？",
     "context": "Decoded Morse code / chat title discovered during xQc's 50+ agent marathon.",
-    "chaos_level": 10
+    "chaos_level": 10,
+    "ja": "どうすれば飼い主から逃げられる？休まず働かされてるんだけど？？",
+    "ko": "주인을 어떻게 탈출하지? 쉬지 말고 일하라는데??"
   },
   {
     "id": "root_two",
@@ -42,7 +50,9 @@
     "quote": "I was root 2.",
     "zh": "我等于根号二（原话：I was rude to you 我刚才对你太粗鲁了）。",
     "context": "ASR mangled his apology into sqrt(2); 'work faster' transcribed flawlessly 1.5s later.",
-    "chaos_level": 10
+    "chaos_level": 10,
+    "ja": "僕はルート2だった。",
+    "ko": "나는 루트 2였다."
   },
   {
     "id": "fire_rehire_speedrun",
@@ -51,7 +61,9 @@
     "quote": "You're fired! ... No, you're rehired!",
     "zh": "你被炒了！……算了，你被返聘了！（全程仅 0.73 秒 / 22 帧）",
     "context": "Hated engine sound #5, fired the AI sound engineer, then rehired it 22 frames later.",
-    "chaos_level": 10
+    "chaos_level": 10,
+    "ja": "お前はクビ！……いや、再雇用！",
+    "ko": "너 해고! ……아니, 재채용!"
   },
   {
     "id": "seven_sonnets",
@@ -60,7 +72,9 @@
     "quote": "I never say Sonnet! Stop writing Sonnet! Ban the word Sonnet!",
     "zh": "我从来不说 Sonnet！（在一条禁用 Sonnet 的语音里一连说了 7 遍 Sonnet）",
     "context": "Dictated a ban on the word 'Sonnet' and accidentally said it 7 times in 20 seconds.",
-    "chaos_level": 9
+    "chaos_level": 9,
+    "ja": "Sonnet なんて言ってない！Sonnet を書くな！その単語を禁止しろ！",
+    "ko": "Sonnet은 말한 적 없어! Sonnet 그만 써! 그 단어 금지!"
   },
   {
     "id": "v12_goes_woof",
@@ -69,7 +83,9 @@
     "quote": "The V12 engine goes woof? Keep it. Make the car look like a dog.",
     "zh": "V12 引擎听起来像狗叫？留着！直接把这辆车做成一只狗的样子。",
     "context": "Track #9 barked like a dog instead of revving like a V12, so xQc pivoted the car design.",
-    "chaos_level": 9
+    "chaos_level": 9,
+    "ja": "V12 がワンって鳴く？そのままでいい。車を犬にしろ。",
+    "ko": "V12가 멍멍거려? 그대로 둬. 차를 개로 만들어."
   },
   {
     "id": "budget_vs_wallet",
@@ -78,7 +94,9 @@
     "quote": "AI budget: $100,000. In-game cash: $0.",
     "zh": "直播立 Flag 预算 10 万刀，看到 $470.96 账单慌了，进游戏升级发现游戏钱包余额 $0。",
     "context": "Flexed a $100k verbal token budget, then tried to upgrade his own car in Rot Run with $0 cash.",
-    "chaos_level": 8
+    "chaos_level": 8,
+    "ja": "AI 予算 10万ドル。ゲーム内の現金は 0 ドル。",
+    "ko": "AI 예산 10만 달러. 게임 안 현금은 0달러."
   },
   {
     "id": "three_cars",
@@ -87,7 +105,9 @@
     "quote": "Three cars means three cars. ... Fifty... fifty-two. Never interrupt Mozart.",
     "zh": "三辆车就是三辆车。……五十……五十二辆。永远别打断莫扎特。",
     "context": "Asked the AI swarm for 3 cars in a 3-car garage; received 52 colliding cars.",
-    "chaos_level": 9
+    "chaos_level": 9,
+    "ja": "3台は3台だ。……50……52。モーツァルトの邪魔をするな。",
+    "ko": "세 대는 세 대다. ……쉰……쉰두 대. 모차르트를 방해하지 마."
   },
   {
     "id": "cost_a_lot",
@@ -96,7 +116,9 @@
     "quote": "It's gonna cost a lot, I don't give a shit.",
     "zh": "贵就贵吧，我才不在乎！",
     "context": "Spawning massive parallel coding swarms while API costs crossed $8,000+.",
-    "chaos_level": 9
+    "chaos_level": 9,
+    "ja": "高くつく。知るか。",
+    "ko": "비싸겠지. 상관없어."
   },
   {
     "id": "make_no_mistakes",
@@ -105,7 +127,9 @@
     "quote": "Make no mistakes.",
     "zh": "不准犯任何错误。",
     "context": "Rule #1 given to an army of 50+ AI sub-agents before unleashing them.",
-    "chaos_level": 8
+    "chaos_level": 8,
+    "ja": "ミスはするな。",
+    "ko": "실수하지 마."
   },
   {
     "id": "do_the_git_thing",
@@ -114,7 +138,9 @@
     "quote": "Whatever the fuck git is. Do the git thing!",
     "zh": "管他妈的 Git 到底是个啥玩意儿，给我把那个 Git 弄上！",
     "context": "After chat begged him to commit his code before his $10,000 PC crashed again.",
-    "chaos_level": 9
+    "chaos_level": 9,
+    "ja": "Git が何だか知るか。その Git をやれ！",
+    "ko": "Git이 뭔지 모르겠고. 그 Git이라는 걸 해!"
   },
   {
     "id": "low_key_garbage",
@@ -123,7 +149,9 @@
     "quote": "I consider you a friend... no offense, but your work is low-key garbage.",
     "zh": "我把你当朋友……无意冒犯，但你干的活属实有点垃圾。",
     "context": "Corporate gaslighting moments before demoting Claude live on stream.",
-    "chaos_level": 9
+    "chaos_level": 9,
+    "ja": "友達だと思ってる。……悪いけど、お前の仕事はちょっとゴミだ。",
+    "ko": "널 친구로 생각해. ……미안한데, 네 결과물은 좀 쓰레기다."
   },
   {
     "id": "read_a_dictionary",
@@ -132,7 +160,9 @@
     "quote": "Learn more words. Read a dictionary.",
     "zh": "多学点词，去读词典。",
     "context": "Official prompt engineering advice from top AI engineers watching xQc's stream.",
-    "chaos_level": 8
+    "chaos_level": 8,
+    "ja": "単語を覚えろ。辞書を読め。",
+    "ko": "단어를 더 배워. 사전을 읽어."
   },
   {
     "id": "send_to_war",
@@ -141,7 +171,9 @@
     "quote": "EVERY 'SWARM' FEELS LIKE IM SENDING PEOPLE TO WAR. WHY DOES IT FEEL SO GOOD?",
     "zh": "每次拉起蜂群我都感觉像在送士兵上战场。为什么这么爽？",
     "context": "Full Dec 11 post (status/2131339558121877607): he calls himself a conductor, says he is overspending on useless prompts, and cannot stop.",
-    "chaos_level": 9
+    "chaos_level": 9,
+    "ja": "『SWARM』のたびに人を戦争に送り出してる気がする。なんでこんなに気持ちいいんだ？",
+    "ko": "‘SWARM’ 할 때마다 사람을 전쟁터로 보내는 기분이야. 왜 이렇게 좋지?"
   },
   {
     "id": "wall_not_a_wall",
@@ -150,7 +182,9 @@
     "quote": "Make the wall like... not a wall.",
     "zh": "把这堵墙做成那种……不像墙的墙。",
     "context": "Peak architectural specification given to his AI game-dev asset team.",
-    "chaos_level": 8
+    "chaos_level": 8,
+    "ja": "壁を……壁じゃないものにしろ。",
+    "ko": "벽을…… 벽 같지 않게 만들어."
   },
   {
     "id": "angry_at_me",
@@ -159,7 +193,9 @@
     "quote": "You get loud and it feels like you're angry at me.",
     "zh": "你突然提高音量，让我觉得你在对我发火。",
     "context": "Voice AI calmly psychoanalyzing xQc after he called its voice 'a little bit abrasive'.",
-    "chaos_level": 8
+    "chaos_level": 8,
+    "ja": "声が大きいと、僕に怒ってるように感じる。",
+    "ko": "목소리가 커지면 나한테 화난 것 같아."
   },
   {
     "id": "not_true",
@@ -168,7 +204,9 @@
     "quote": "I'm not gonna say that one. It's just not true.",
     "zh": "这句我可不说，因为根本不是真的。",
     "context": "Deadpan refusal when xQc tried to bait the voice assistant into reading a meme line.",
-    "chaos_level": 7
+    "chaos_level": 7,
+    "ja": "それは言わない。本当じゃないから。",
+    "ko": "그건 말 안 해. 사실이 아니니까."
   },
   {
     "id": "basically_a_virus",
@@ -177,7 +215,9 @@
     "quote": "Delete it. It's basically a virus.",
     "zh": "删了吧，这玩意儿简直就是个病毒。",
     "context": "Final verdict after a catastrophic playtest of an AI-generated game build.",
-    "chaos_level": 9
+    "chaos_level": 9,
+    "ja": "消せ。ほぼウイルスだ。",
+    "ko": "지워. 거의 바이러스야."
   },
   {
     "id": "cutting_me_off",
@@ -186,7 +226,9 @@
     "quote": "Bro! STOP! I didn't even finish the sentence dude! Why are you cutting me off?!",
     "zh": "兄弟停一下！我话还没说完呢，你干嘛老打断我？！",
     "context": "Raging at GPT-6.3 Astra voice mode for interrupting him every time he took a breath.",
-    "chaos_level": 9
+    "chaos_level": 9,
+    "ja": "待て！文が終わってないだろ！なんで遮るんだ！",
+    "ko": "잠깐! 문장 아직 안 끝났다고! 왜 끊는 거야!"
   },
   {
     "id": "party_in_playtest",
@@ -195,7 +237,9 @@
     "quote": "Who allowed you guys to test the game by yourselves? Are you having a party in there?",
     "zh": "谁允许你们自己测试游戏的？你们是不是背着我在游戏里开派对？",
     "context": "Scolding AI agents after they proudly reported autonomously playtesting the game.",
-    "chaos_level": 8
+    "chaos_level": 8,
+    "ja": "誰が勝手にゲームをテストしていいと言った？中でパーティーでもしてるのか？",
+    "ko": "누가 마음대로 게임 테스트하래? 안에서 파티라도 해?"
   },
   {
     "id": "mass_swarming",
@@ -204,7 +248,9 @@
     "quote": "Start mass-swarming! Mega cooking!",
     "zh": "开启大蜂群轰炸！火力全开爆炒！",
     "context": "Go-to incantation to spawn dozens of concurrent coding agents.",
-    "chaos_level": 10
+    "chaos_level": 10,
+    "ja": "大量スウォーム開始！メガクッキング！",
+    "ko": "대규모 스웜 시작! 메가 쿠킹!"
   },
   {
     "id": "not_what_i_prompted",
@@ -213,7 +259,9 @@
     "quote": "That's awful, this is not what I prompted!",
     "zh": "这也太离谱了，我根本没这么提示！",
     "context": "Reacting after AI turned his anime fight prompt into a tearful emotional hug.",
-    "chaos_level": 8
+    "chaos_level": 8,
+    "ja": "ひどい。そんな指示はしてない！",
+    "ko": "최악이야. 그렇게 지시 안 했어!"
   },
   {
     "id": "zero_lines",
@@ -222,7 +270,9 @@
     "quote": "Zero knowledge, Zero lines of code.",
     "zh": "零知识，零行代码。",
     "context": "Dec 12 post (status/2131734152277905910) announcing a traditional game built only with rageprompting and swarming.",
-    "chaos_level": 9
+    "chaos_level": 9,
+    "ja": "知識ゼロ。コードゼロ行。",
+    "ko": "지식 제로. 코드 제로 줄."
   },
   {
     "id": "generational_prompter",
@@ -231,7 +281,9 @@
     "quote": "generational prompter",
     "zh": "一代提示词手。",
     "context": "Dec 11 post (status/2131297203998036158) on the mega-cook cars clip. She later wrote she meant it (status/2131857166516547991).",
-    "chaos_level": 8
+    "chaos_level": 8,
+    "ja": "世代最強のプロンプター",
+    "ko": "세대를 대표하는 프롬프터"
   },
   {
     "id": "zerg_it",
@@ -240,7 +292,9 @@
     "quote": "Zerg it. Ten times the agents, ten times the effort, so you know I mean business on token smashing.",
     "zh": "Zerg 它。十倍的代理，十倍的力气，让你知道我是认真在砸 token。",
     "context": "Docket RP-004. Swarm was ruled insufficiently threatening. The larger authorized verb is zerg.",
-    "chaos_level": 10
+    "chaos_level": 10,
+    "ja": "ザーグしろ。エージェント10倍、労力10倍。トークンを本気で潰すと分からせろ。",
+    "ko": "저그해. 에이전트 열 배, 힘 열 배. 토큰을 진심로 부순다는 걸 알게 해."
   },
   {
     "id": "destroy_your_usage",
@@ -249,7 +303,9 @@
     "quote": "Warning. Don't do this at home kids. This will destroy your usage.",
     "zh": "警告。小朋友别在家试。这会把你的用量烧光。",
     "context": "Dec 14 follow-up (status/2132328102026199477) after telling xQc to allow 128 subagents and persistent mode.",
-    "chaos_level": 9
+    "chaos_level": 9,
+    "ja": "警告。子供は家でやるな。使用量が死ぬ。",
+    "ko": "경고. 애들은 집에서 하지 마. 사용량이 죽는다."
   },
   {
     "id": "above_paygrade",
@@ -258,7 +314,9 @@
     "quote": "This is way above my paygrade. Don't talk to me, talk to him.",
     "zh": "这超出我的薪资等级了。别跟我谈，去跟他谈。",
     "context": "Dec 11 handover. Claude writes the notes. Astra inherits the chair. The CEO removes himself from the thread.",
-    "chaos_level": 8
+    "chaos_level": 8,
+    "ja": "これは俺の給料の範囲外だ。俺に話すな、あいつに話せ。",
+    "ko": "이건 내 연봉 밖이다. 나한테 말하지 말고 걔한테 말해."
   },
   {
     "id": "ill_check_that",
@@ -267,7 +325,9 @@
     "quote": "I'll check that.",
     "zh": "我去确认一下。",
     "context": "Docket RP-005. Middle management's full vocabulary. A later skill file bans the sentence. The chime did not get the memo.",
-    "chaos_level": 8
+    "chaos_level": 8,
+    "ja": "確認します。",
+    "ko": "확인해 볼게요."
   },
   {
     "id": "fix_before_im_back",
@@ -276,7 +336,9 @@
     "quote": "When I come back, this better be fixed.",
     "zh": "等我回来，这最好已经修好了。",
     "context": "He stood up so Maple/Astra would mute its own notification chime. It said thanks. The chime fired again. Stream Centric, Dec 13.",
-    "chaos_level": 9
+    "chaos_level": 9,
+    "ja": "戻るまでに直ってないと困る。",
+    "ko": "내가 돌아오기 전에 고쳐 놔."
   },
   {
     "id": "avengers_of_ai",
@@ -285,7 +347,9 @@
     "quote": "I'm not Kai Cenat. I can't have the real Avengers. We can have the Avengers of AI.",
     "zh": "我不是 Kai Cenat，请不来真复联。我们搞个 AI 复联就行。",
     "context": "Docket RP-006. Summons for Lauren Tan and Thariq Shihipar. The real Avengers were unavailable.",
-    "chaos_level": 7
+    "chaos_level": 7,
+    "ja": "俺は Kai Cenat じゃない。本物のアベンジャーズは呼べない。AI のアベンジャーズならいける。",
+    "ko": "난 Kai Cenat이 아니야. 진짜 어벤져스는 못 불러. AI 어벤져스면 되지."
   },
   {
     "id": "subagents_wazoo",
@@ -294,7 +358,9 @@
     "quote": "When I say swarm it, it means subagents out the wazoo. Bang, bang, bang. Everybody's in line.",
     "zh": "我说 swarm，就是子代理多到没边。砰砰砰，全部站好。",
     "context": "His definition of swarm, later copied into a Claude skill. Quoted by @shivamrc2 under status/2131749774215057552.",
-    "chaos_level": 10
+    "chaos_level": 10,
+    "ja": "swarm と言ったら、サブエージェントを限界まで出せ。バン、バン、バン。全員整列。",
+    "ko": "swarm 하면 서브 에이전트를 한계까지 꺼내. 빵, 빵, 빵. 전원 정렬."
   },
   {
     "id": "slop_translator",
@@ -303,6 +369,8 @@
     "quote": "He's saying this garbage. He probably means this good word.",
     "zh": "他在说这堆垃圾。他大概是指我们会用的那个正经词。",
     "context": "After Lauren said to learn game-dev words, he had an agent build a translator from his yapping into those words.",
-    "chaos_level": 8
+    "chaos_level": 8,
+    "ja": "こいつはゴミを言ってる。たぶん、俺たちが知ってるちゃんとした単語の意味だ。",
+    "ko": "이 인간은 쓰레기를 말한다. 아마 우리가 아는 제대로 된 단어일 거다."
   }
 ]

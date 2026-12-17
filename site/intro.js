@@ -1,46 +1,65 @@
 (() => {
   const el = document.querySelector("#intro"),
-    replay = document.querySelector("#replay"),
-    skip = document.querySelector("#skip");
-  const reduced = matchMedia("(prefers-reduced-motion: reduce)");
-  const pool = [
-    "🍌",
-    "🍌",
-    "404",
-    "🍌",
-    "$8,105.60",
-    "🍌",
-    "4 FPS",
-    "🍌",
-    "git???",
-    "🍌",
-    "√2",
-    "🍌",
-    "WOOF!",
-    "🍌",
-    "SONNET",
+    reel = document.querySelector("#reel"),
+    hit = document.querySelector("#hit"),
+    flash = document.querySelector("#flash"),
+    track = document.querySelector(".track"),
+    skip = document.querySelector("#skip"),
+    replay = document.querySelector("#replay");
+  const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const beats = [
+    "cover-xqc-locked-in.gif",
+    "gif-52-cars.gif",
+    "gif-xqc-rage-mic.gif",
+    "gif-claude-escape.gif",
+    "gif-sonnet-ban.gif",
+    "gif-no-git.gif",
+    "gif-xqc-shock.gif",
+    "gif-xqc-laugh.gif",
+    "gif-xqc-slam.gif",
+    "gif-xqc-clap.gif",
   ];
-  pool.forEach((text, i) => {
-    const node = document.createElement("span"),
-      a = i * 2.4;
-    node.textContent = text;
-    if (text !== "🍌") node.className = "ticket";
-    node.style.cssText =
-      "--life:" +
-      (1.1 + (i % 4) * 0.2) +
-      "s;--wait:" +
-      i * 0.12 +
-      "s;--x:" +
-      Math.cos(a) * 78 +
-      "cqw;--y:" +
-      Math.sin(a) * 65 +
-      "cqw;--r:" +
-      (node.className ? Math.cos(a) * 33 : i * 95) +
-      "deg";
-    document.querySelector("#shrapnel").append(node);
+  beats.forEach((src) => {
+    const img = new Image();
+    img.src = src;
   });
-  let timer,
-    closing = false;
+  let index = 0,
+    timer,
+    closing = false,
+    audio;
+  function thump() {
+    if (reduced || !window.AudioContext) return;
+    audio ??= new AudioContext();
+    audio.resume();
+    const time = audio.currentTime,
+      osc = audio.createOscillator(),
+      gain = audio.createGain();
+    osc.type = "square";
+    osc.frequency.setValueAtTime(90 + index * 18, time);
+    osc.frequency.exponentialRampToValueAtTime(40, time + 0.12);
+    gain.gain.setValueAtTime(0.09, time);
+    gain.gain.exponentialRampToValueAtTime(0.001, time + 0.14);
+    osc.connect(gain).connect(audio.destination);
+    osc.start(time);
+    osc.stop(time + 0.14);
+  }
+  function punch(node) {
+    node.classList.remove("slam");
+    void node.offsetWidth;
+    node.classList.add("slam");
+  }
+  function show(i) {
+    index = i;
+    const src = beats[i];
+    reel.src = src;
+    hit.textContent = t("beat" + i);
+    skip.textContent = t("skip");
+    track.style.transform = "scaleX(" + (i + 1) / beats.length + ")";
+    punch(reel);
+    punch(hit);
+    punch(flash);
+    thump();
+  }
   function close() {
     if (!el.open || closing) return;
     closing = true;
@@ -52,29 +71,41 @@
         el.classList.remove("exiting");
         closing = false;
       },
-      reduced.matches ? 0 : 260,
+      reduced ? 0 : 260,
     );
   }
-  function play() {
-    const en = document.documentElement.lang === "en";
-    skip.textContent = en ? "SKIP ↗" : "跳过 ↗";
-    document.querySelector("#stamp").textContent = en
-      ? "✓ APPROVED FOR PRODUCTION"
-      : "✓ 已批准直上生产环境";
-    el.showModal();
-    timer = setTimeout(close, 4500);
+  function arm() {
+    clearTimeout(timer);
+    timer = setTimeout(next, reduced ? 1600 : 900);
   }
-  replay.onclick = play;
-  el.onclick = close;
-  el.oncancel = (e) => {
-    e.preventDefault();
+  function next() {
+    if (index >= beats.length - 1) close();
+    else {
+      show(index + 1);
+      arm();
+    }
+  }
+  function play() {
+    if (el.open) return;
+    show(0);
+    el.showModal();
+    arm();
+  }
+  skip.onclick = (event) => {
+    event.stopPropagation();
     close();
   };
+  el.onclick = next;
+  el.oncancel = (event) => {
+    event.preventDefault();
+    close();
+  };
+  replay.onclick = play;
   window.addEventListener("hashchange", close);
   if (
     !location.hash &&
     !new URLSearchParams(location.search).has("fix") &&
-    !reduced.matches
+    !reduced
   )
     play();
 })();

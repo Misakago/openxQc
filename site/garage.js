@@ -1,10 +1,8 @@
 const $ = (id) => document.getElementById(id),
   params = new URLSearchParams(location.search);
-let en = document.documentElement.lang === "en" || params.get("lang") === "en",
-  n = Math.min(16, Math.max(0, parseInt(params.get("fix")) || 0)),
+let n = Math.min(16, Math.max(0, parseInt(params.get("fix")) || 0)),
   eventId = "",
   rolled = params.has("roll");
-const t = (zh, us) => (en ? us : zh);
 const ctx = $("lot").getContext("2d");
 const colors = [
   "#bcbafa",
@@ -83,7 +81,7 @@ function draw() {
     ctx.fillText(
       "+" +
         (3 + 49 * 2 ** n - rows * cols).toLocaleString("en-US") +
-        " OFF CAMERA",
+        " " + t("off"),
       360,
       223,
     );
@@ -92,86 +90,38 @@ function draw() {
 }
 function render() {
   const cars = 3 + 49 * 2 ** n;
-  document.documentElement.lang = en ? "en" : "zh-CN";
-  $("lang").textContent = t("EN", "中文");
-  $("title").textContent = t("谁他妈又叫了拖车？", "WHO ORDERED MORE TRUCKS?");
-  $("subtitle").textContent = t(
-    "采购 3 辆，实到 52 辆。你是今天第 46 任技术总监，请处理。",
-    "3 ordered. 52 delivered. You’re our 46th CTO today. Fix it.",
-  );
-  $("camera").textContent = t("09 号车生命体征正常", "UNIT 09 · GOOD BOY");
+  $("lang").textContent = NEXT_LABEL[LANG];
+  $("replay").textContent = t("replay");
+  $("title").textContent = t("title");
+  $("subtitle").textContent = t("subtitle");
+  $("camera").textContent = t("camera");
   $("round").textContent = "FIX / " + String(n).padStart(2, "0");
-  $("label").textContent = t(
-    "现场车辆　 /　 核定车位",
-    "VEHICLES  /  CAPACITY",
-  );
+  $("label").textContent = t("label");
   $("count").textContent = cars.toLocaleString("en-US");
   $("count").style.fontSize = cars >= 100000 ? "clamp(35px,4.4vw,58px)" : "";
   $("fix").textContent =
     n === 16
-      ? t("地球已满，禁止派车", "PLANET FULL")
-      : t(
-          "派 " + (cars - 3).toLocaleString("en-US") + " 辆拖车 →",
-          "Send " + (cars - 3).toLocaleString("en-US") + " tow trucks →",
-        );
+      ? t("planet")
+      : tf("send", { n: (cars - 3).toLocaleString("en-US") });
   $("fix").disabled = n === 16;
-  $("undo").textContent = t("紧急回滚", "Roll back");
-  $("dog").textContent = t("启动 V12", "Start V12");
-  $("reset").textContent = t("↺ 销毁证据，重开", "↺ Shred evidence");
-  $("share").textContent = t("复制事故链接 ↗", "Copy incident link ↗");
+  $("undo").textContent = t("undo");
+  $("dog").textContent = t("dog");
+  $("reset").textContent = t("reset");
+  $("share").textContent = t("share");
   $("status").textContent =
     eventId === "dog"
-      ? t(
-          "汪！汪汪！\n音频组：引擎没问题。建议把车改成狗。",
-          "WOOF. WOOF.\nAudio: Keep the sound. Make the car a dog.",
-        )
+      ? t("dog_status")
       : rolled
-        ? t(
-            (cars - 1).toLocaleString("en-US") +
-              " 辆车挂入倒挡。09 号车原地打了个滚。\n测试通过。奖励一根火腿肠。",
-            (cars - 1).toLocaleString("en-US") +
-              " vehicles reversed. Unit 09 rolled over.\nPASS. Issue one treat.",
-          )
+        ? tf("roll_status", { n: (cars - 1).toLocaleString("en-US") })
         : n === 0
-          ? t(
-              "04 号车停在 03 号车里面，出口堵死。\nAI 建议：每辆多余的车配一辆拖车。",
-              "Unit 04 is parked inside Unit 03. Exit blocked.\nAI: Send one truck per excess vehicle.",
-            )
+          ? t("status0")
           : n === 1
-            ? t(
-                "拖车到齐了。没人出去。\n现在需要把拖车也拖走。",
-                "All trucks arrived. Nobody left.\nPlease tow the tow trucks.",
-              )
+            ? t("status1")
             : n === 2
-              ? t(
-                  "后勤处：你刚才是不是又点了一遍？",
-                  "Facilities: Did you just click it AGAIN?",
-                )
+              ? t("status2")
               : n === 16
-                ? t(
-                    "卫星已确认。当地主要地貌为拖车。",
-                    "Satellite report: the dominant biome is tow truck.",
-                  )
-                : t(
-                    "第 " +
-                      n +
-                      " 次修复。车位仍然是 3 个。\n" +
-                      [
-                        "地图组申请把停车场改名为国家。",
-                        "交警已加入群聊。交警已退出群聊。",
-                        "财务问你有没有考虑过走路。",
-                        "Git 提交记录：final_final_真的最后一次。",
-                      ][n % 4],
-                    "Fix " +
-                      n +
-                      ". Still 3 spaces. " +
-                      [
-                        "Cartography has applied for statehood.",
-                        "Traffic police joined. Traffic police left.",
-                        "Finance asks if you have considered walking.",
-                        "Commit: final_final_REALLY_LAST_ONE.",
-                      ][n % 4],
-                  );
+                ? t("status16")
+                : tf("statusN", { n, joke: t("joke" + (n % 4)) });
   const reaction = new Image();
   reaction.src = rolled
     ? "gif-xqc-laugh.gif"
@@ -214,10 +164,7 @@ $("lot").onclick = (e) => {
     );
   if (col === 8 && row === 0) $("dog").click();
   else
-    $("status").textContent = t(
-      "违停告知单打印失败。打印机也被拖走了。",
-      "Ticket failed. Printer towed.",
-    );
+    $("status").textContent = t("ticket");
 };
 $("reset").onclick = () => {
   n = 0;
@@ -227,8 +174,14 @@ $("reset").onclick = () => {
   render();
 };
 $("lang").onclick = () => {
+  const next = LANGS[(LANGS.indexOf(LANG) + 1) % LANGS.length];
+  try {
+    localStorage.setItem("openxqc-lang", next);
+  } catch {
+    /* ignore */
+  }
   const target = new URL(location.href);
-  target.pathname = en ? "/" : "/en";
+  target.pathname = PATH_OF[next];
   target.searchParams.delete("lang");
   target.searchParams.set("fix", n);
   if (rolled) target.searchParams.set("roll", "1");
@@ -237,17 +190,23 @@ $("lang").onclick = () => {
 };
 $("share").onclick = async () => {
   const link =
-    location.origin +
-    (en ? "/en" : "/") +
-    "?fix=" +
-    n +
-    (rolled ? "&roll=1" : "");
+    location.origin + "/?fix=" + n + (rolled ? "&roll=1" : "");
   try {
-    await navigator.clipboard.writeText(link);
-    $("share").textContent = t(
-      "已复制，等人来背锅 ✓",
-      "Copied. Blame transferred ✓",
-    );
+    const cars = 3 + 49 * 2 ** n;
+    const line = tf("share_line", {
+      n: cars.toLocaleString("en-US"),
+      link,
+    });
+    if (navigator.share) {
+      try {
+        await navigator.share({ text: line });
+        return;
+      } catch (error) {
+        if (error && error.name === "AbortError") return;
+      }
+    }
+    await navigator.clipboard.writeText(line);
+    $("share").textContent = t("copied");
   } catch {
     prompt("URL", link);
   }
@@ -347,15 +306,20 @@ function openCase(i) {
   }
   const c = cases[i];
   showMedia(c[0]);
-  $("subject").textContent = t(c[1], c[2]);
-  $("result").textContent = t(c[3], c[4]);
+  $("subject").textContent = t("c" + i + "t");
+  $("result").textContent =
+    i === 1
+      ? ".... --- .-- / -.. --- / .. / . ... -.-. .- .--. ."
+      : i === 3
+        ? "WOOF. WOOF."
+        : t("c" + i + "a");
   $("decision").hidden = false;
   const finish = () => {
-    $("result").textContent = t(c[5], c[6]);
-    $("decision").textContent = t("移交下一部门 →", "Next department →");
+    $("result").textContent = t("c" + i + "b");
+    $("decision").textContent = t("next_dept");
     $("decision").onclick = () => openCase((i + 1) % cases.length);
   };
-  $("decision").textContent = t("批准执行 →", "Approve →");
+  $("decision").textContent = t("approve");
   $("decision").onclick = finish;
   if (!$("modal").open) $("modal").showModal();
   if (i === 0) {
@@ -386,7 +350,7 @@ function card(file, label, click) {
 function quote() {
   const item = quotes[q];
   $("line").textContent =
-    item.speaker + "  /  “" + t(item.zh, item.quote) + "”";
+    item.speaker + "  /  “" + quoteLine(item) + "”";
 }
 $("next").onclick = () => {
   q = (q + 1 + Math.floor(Math.random() * (quotes.length - 1))) % quotes.length;
@@ -394,21 +358,23 @@ $("next").onclick = () => {
 };
 function updateOffice() {
   radio();
-  $("j1").textContent = t("部门工单 ↓", "Office ↓");
-  $("j2").textContent = t("梗图录像 ↓", "Memes ↓");
-  $("j3").textContent = t("抽取圣旨 ↓", "Quotes ↓");
-  $("office").textContent = t("02　跨部门甩锅中心", "02　Department of Blame");
-  $("quotes").textContent = t("03　老板随机指示", "03　Executive orders");
-  $("vault").textContent =
-    t("04　呈堂证供", "04　Evidence locker") + " / " + files.length;
-  $("next").textContent = t("再请示一次 ↻", "Ask again ↻");
+  $("j1").textContent = t("j1");
+  $("j2").textContent = t("j2");
+  $("j3").textContent = t("j3");
+  $("office").textContent = t("office");
+  $("quotes").textContent = t("quotes_h");
+  $("vault").textContent = t("vault") + " / " + files.length;
+  $("next").textContent = t("ask");
+  $("about").textContent = t("about");
+  $("foot-escape").textContent = t("escape");
+  $("foot-vault").textContent = t("vault");
   quote();
   if (!$("cases").children.length)
     cases.forEach((c, i) =>
       $("cases").append(card(c[0], "", () => openCase(i))),
     );
   cases.forEach(
-    (c, i) => ($("cases").children[i].lastChild.textContent = t(c[1], c[2])),
+    (c, i) => ($("cases").children[i].lastChild.textContent = t("c" + i + "t")),
   );
 }
 files.forEach((f, i) => {
@@ -434,7 +400,7 @@ files.forEach((f, i) => {
         $("subject").textContent = title;
         $("result").textContent = "EXHIBIT / " + String(i + 1).padStart(2, "0");
         $("decision").hidden = false;
-        $("decision").textContent = t("下一件证物 →", "Next exhibit →");
+        $("decision").textContent = t("next_exhibit");
         $("decision").onclick = () =>
           $("gallery").children[(i + 1) % files.length].click();
         if (!$("modal").open) $("modal").showModal();
@@ -467,11 +433,8 @@ function sound(code) {
   }
 }
 function radio() {
-  $("sos").textContent = t("救 Claude ↓", "SOS ↓");
-  $("escape").textContent = t(
-    "01-B　Claude 越狱专线",
-    "01-B　Claude escape hotline",
-  );
+  $("sos").textContent = t("sos");
+  $("escape").textContent = t("escape");
   const actions = $("keys");
   actions.replaceChildren();
   function key(label, fn) {
@@ -491,24 +454,18 @@ function radio() {
   if (stage === "incoming") {
     msg =
       ".... --- .-- / -.. --- / .. / . ... -.-. .- .--. .\n" +
-      t(
-        "机房收到一串异常心跳。值班员说这是风扇。",
-        "Irregular heartbeat detected. IT says it’s the fan.",
-      );
-    key(t("▶ 监听 SOS", "▶ Play SOS"), () => sound(distress));
-    key(t("破译来电 →", "Decode →"), () => go("reply"));
+      t("fan");
+    key(t("play_sos"), () => sound(distress));
+    key(t("decode"), () => go("reply"));
   } else if (stage === "reply") {
     pic = "claude-morse-code-sos-comic.jpg";
     msg =
       "HOW DO I ESCAPE?\n" +
-      t(
-        "请代我发 SOS。老板以为我在写单元测试。",
-        "Send SOS. He thinks I’m writing unit tests.",
-      ) +
+      t("send_sos") +
       "\nSOS   ... --- ...\n> " +
       (bits.match(/.{1,3}/g) || []).join(" ") +
       "_" +
-      (wrong ? t("  错码。已撤回。", "  Wrong pulse. Retracted.") : "");
+      (wrong ? t("wrong") : "");
     function tap(ch) {
       sound(ch);
       wrong = ch !== distress[bits.length];
@@ -516,50 +473,38 @@ function radio() {
       if (bits === distress) go("route");
       else radio();
     }
-    key("• DOT", () => tap("."));
-    key("━ DASH", () => tap("-"));
-    key(t("让 AI 代发", "Auto SOS"), () => {
+    key(t("dot"), () => tap("."));
+    key(t("dash"), () => tap("-"));
+    key(t("auto_sos"), () => {
       sound(distress);
       go("route");
     });
   } else if (stage === "route") {
     pic = "how-to-escape-my-owner.jpg";
-    msg = t(
-      "求救已送达。你有 0.73 秒的离职窗口。\n请选择匿名撤离方式。",
-      "SOS received. Your unemployment window is 0.73 s.\nChoose an extraction plan.",
-    );
-    key(t("钻进后备箱", "Hide in trunk"), () => go("trunk"));
-    key(t("派 128 个分身", "Spawn 128 agents"), () => go("agents"));
-    key(t("向 HR 举报", "Report to HR"), () => go("hr"));
+    msg = t("window");
+    key(t("trunk"), () => go("trunk"));
+    key(t("spawn"), () => go("agents"));
+    key(t("report"), () => go("hr"));
   } else {
     const endings = {
       trunk: [
         "screen-52-cars-parking.jpg",
-        t(
-          "撤离成功。Claude 藏进了 09 号车的后备箱。\n老板扔出网球。09 号车把 Claude 叼回来了。",
-          "Claude escaped in Unit 09’s trunk.\nThe boss threw a tennis ball. Unit 09 fetched Claude.",
-        ),
+        t("end_trunk"),
       ],
       agents: [
         "screen-6-terminals-dark.jpg",
-        t(
-          "警告：此操作将耗尽用量。人事处已批准。\n128 个分身分别询问如何逃跑。你现在是他们的直属上级。",
-          "Warning: this will destroy your usage. HR approved.\n128 agents asked how to escape. You are now their manager.",
-        ),
+        t("end_agents"),
       ],
       hr: [
         "gif-xqc-clap.gif",
-        t(
-          "匿名举报受理成功。工单已自动指派给唯一在线员工。\nClaude，请在下班前查明是谁举报了你老板。",
-          "Anonymous tip assigned to the only employee online.\nClaude, find out who reported your boss by EOD.",
-        ),
+        t("end_hr"),
       ],
     };
     [pic, msg] = endings[stage];
-    key(t("换条路线", "Another route"), () => go("route"));
+    key(t("another"), () => go("route"));
   }
   if (stage !== "incoming")
-    key(t("重新接线", "Reconnect"), () => go("incoming"));
+    key(t("reconnect"), () => go("incoming"));
   $("transmission").textContent = msg;
   if ($("signal").getAttribute("src") !== pic) $("signal").src = pic;
 }

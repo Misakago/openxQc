@@ -335,3 +335,89 @@
 body:has(#intro[open]) {
   overflow: hidden;
 }
+#intro[open] {
+  display: block;
+  background: #050505;
+  cursor: pointer;
+}
+#intro[open]::before,
+#intro[open]::after {
+  display: none;
+}
+#reel {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  max-height: none;
+  object-fit: cover;
+  background: #000;
+}
+#reel.slam {
+  animation: reel-punch 0.28s cubic-bezier(0.15, 0.9, 0.2, 1) both;
+}
+#flash {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background: white;
+  opacity: 0;
+  pointer-events: none;
+}
+#flash.slam {
+  animation: reel-flash 0.22s linear both;
+}
+#hit {
+  position: absolute;
+  z-index: 3;
+  left: 0;
+  right: 0;
+  bottom: 11vh;
+  margin: 0;
+  padding: 0.04em 0 0.08em;
+  background: #d6ff2f;
+  color: #101114;
+  text-align: center;
+  font:
+    1000 clamp(64px, 12vw, 148px) / 0.86 Arial,
+    sans-serif;
+  letter-spacing: -0.045em;
+  pointer-events: none;
+}
+#hit.slam {
+  animation: reel-caption 0.26s cubic-bezier(0.1, 0.8, 0.2, 1) both;
+}
+#intro .track {
+  animation: none;
+  transform-origin: left;
+  transform: scaleX(0.1);
+  height: 8px;
+  z-index: 3;
+}
+@keyframes reel-punch {
+  from {
+    transform: scale(1.14);
+    filter: contrast(1.35) brightness(1.7);
+  }
+  to {
+    transform: none;
+    filter: none;
+  }
+}
+@keyframes reel-flash {
+  from {
+    opacity: 0.9;
+  }
+  to {
+    opacity: 0;
+  }
+}
+@keyframes reel-caption {
+  from {
+    transform: translateY(46%) scale(1.18);
+  }
+  to {
+    transform: none;
+  }
+}

@@ -8,18 +8,14 @@
   <!-- SEO -->
   <body>
     <dialog id="intro" aria-label="openxQc intro">
-      <div id="scene">
-        <!-- MASCOT -->
-        <div id="brand">
-          <small>★ VIBE CODING DIVISION</small>open<span>xQc</span>
-        </div>
-        <div id="shrapnel" aria-hidden="true"></div>
-        <div id="stamp">✓ 已批准直上生产环境</div>
-      </div>
+      <img id="reel" alt="" />
+      <div id="flash" aria-hidden="true"></div>
+      <div id="hit"></div>
       <button id="skip">跳过 ↗</button>
       <div class="track"></div>
     </dialog>
-    <script defer src="intro.js"></script>
+    <script src="i18n.js"></script>
+    <script src="intro.js"></script>
     <header>
       <strong><i>///</i> openxQc</strong>
       <nav>
@@ -95,13 +91,9 @@
       </dialog>
       <div class="about">
         <h2>openxQc · xQc Vibe Coding</h2>
-        <p>
-          非官方 xQc 直播梗互动站。在三车位车库里调度拖车，破解 Claude
-          的摩斯电码，体验 0.73 秒返聘、V12 狗叫和「I was root 2」。收录 Roblox
-          直播切片、反应 GIF 和中英双语语录。
-        </p>
-        <a href="#escape">Claude 越狱专线</a> ·
-        <a href="#vault">梗图与视频</a> · <a href="/en">English</a>
+        <p id="about"></p>
+        <a href="#escape" id="foot-escape"></a> ·
+        <a href="#vault" id="foot-vault"></a>
       </div>
       <footer>
         openxQc　 /　 UNOFFICIAL FAN SIMULATOR　 ·　
